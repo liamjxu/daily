@@ -1,0 +1,113 @@
+{
+  "date": "2026-11-29",
+  "headline_en": "Production agents expose the gap between model intelligence and reliable outcomes, while evaluation methods and infrastructure evolve to close it.",
+  "headline_zh": "生产环境中的 agent 凸显了模型智能与可靠成果之间的差距，评估方法和基础设施也在持续演进，以缩小这一差距。",
+  "items": [
+    {
+      "section": "X",
+      "category": null,
+      "source": "Thariq",
+      "role": "OpenAI; formerly Claude Code, Anthropic",
+      "title": null,
+      "url": "https://x.com/trq212/status/2126714529098658114",
+      "en": "OpenAI's Thariq, formerly on Claude Code at Anthropic, argues that replacing an entire job requires much more than being smarter than its human incumbent: AI must also overcome a much smaller allowance for mistakes. He describes the tolerance gap as 100-fold and suggests that delegating business outcomes demands extraordinary capability before users will trust an agent's unconventional strategic decisions.",
+      "zh": "现任职于 OpenAI、此前参与 Anthropic Claude Code 的 Thariq 认为，要完整接手一份工作，仅仅比从事这份工作的人更聪明还远远不够，AI 还必须面对低得多的容错空间。他将这种容错差距形容为 100 倍，并认为，当用户把商业成果交给 agent 时，只有极强的能力才能让他们信任那些看似反常的战略决策。",
+      "tags": [
+        "agents",
+        "AI industry strategy",
+        "reliability"
+      ]
+    },
+    {
+      "section": "Podcasts",
+      "category": null,
+      "source": "Latent Space",
+      "role": null,
+      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+      "url": "https://www.youtube.com/watch?v=qjPcaZf_plo",
+      "en": "The Takeaway: Clay is betting that durable agent value comes from expressive tools, integrated customer context, and reliable infrastructure, with its Head of AI Jeff Barg explicitly saying, “we explicitly don't want our agent to be markedly better than just using Clay and Claude Code.” Clay rebuilt Sculptor from a constrained tool loop into a coding agent using its public CLI in a cloud sandbox, backed by an Audiences context layer that brings together CRM and Gong data; its earlier evaluations checked tool calls and column creation but missed customer demand for analysis and failures on enterprise tables containing millions of records. Barg says routine qualification evaluations have largely saturated while frontier intelligence still matters for orchestration and creative prospecting, making task-level model routing and eventual post-training on smaller models attractive for reducing costs, provided inference spending is substantial enough to justify the investment. Operationally, spiky batches require throttling, pause-and-resume execution, and fairness between large and small customers; the harder research gaps remain measuring whether generated campaigns actually work and getting agents to diagnose their own failed traces accurately, since automated trace analysis and prompt improvement still perform poorly enough that Clay continues to handwrite many skills.",
+      "zh": "核心启示：Clay 押注 agent 的持久价值来自表达能力强的工具、整合后的客户上下文，以及可靠的基础设施，其 Head of AI Jeff Barg 明确表示：“我们明确不希望自家 agent 比直接搭配使用 Clay 和 Claude Code 强出一大截。” Clay 将 Sculptor 从受限的工具循环重构为在 cloud sandbox 中使用公开 CLI 的 coding agent，并以 Audiences 上下文层整合 CRM 和 Gong 数据；早期评估主要检查工具调用和列创建，却遗漏了客户的数据分析需求，也没有覆盖包含数百万条记录的企业表格中的故障。Barg 表示，常规客户筛选任务的评估已基本饱和，但流程编排和有创意的客户开拓仍受益于前沿模型，因此按任务进行 model routing，以及未来对更小模型做 post-training，都有望降低成本，前提是推理支出足够大，值得投入。实际运行中，突发批量任务需要限流、暂停与恢复机制，以及大小客户之间的资源公平分配；更难的研究问题仍是衡量生成的营销活动是否真正有效，以及让 agent 准确诊断自身失败的 trace，因为自动 trace 分析和 prompt 改进的效果仍然不佳，Clay 还需要手写许多 skills。",
+      "tags": [
+        "agents",
+        "evaluation",
+        "post-training",
+        "tool use"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "Robustness check of METR’s time horizon trend",
+      "url": "https://www.lesswrong.com/posts/Z5tdetbhe33dZGtk6/robustness-check-of-metr-s-time-horizon-trend",
+      "en": "LessWrong: Robustness check of METR’s time horizon trend finds that estimated capability doubling times remain stable when uncertainty in human task-completion times is propagated through the analysis, shifting by less than 10% across the tested variations. Absolute time horizons are more sensitive: confidence intervals widen by 14%, accounting for failed human attempts raises horizons by 28–47%, and a systematic error comparable to between-person variation shifts horizons by a factor of 2.3 in either direction. The central distinction is “The doubling time is robust, though the exact time horizons are not”; whether harder tasks received stronger human baseliners remains an untested potential bias that could affect the doubling trend.",
+      "zh": "LessWrong：Robustness check of METR’s time horizon trend 将人类完成任务所需时间的不确定性传递到整体分析中，发现估计的能力翻倍时间依然稳定，在各项已测试变体中变化均不到 10%。绝对时间跨度则更敏感：置信区间扩大 14%，计入人类失败尝试后，时间跨度提高 28–47%；若系统性误差与不同人之间的差异相当，估计值可向上或向下偏移至原值的 2.3 倍或其倒数。核心区别是“翻倍时间稳健，但具体时间跨度并不稳健”；更难的任务是否由更强的人类基准测试者完成，仍是尚未检验、且可能影响翻倍趋势的潜在偏差。",
+      "tags": [
+        "evaluation",
+        "benchmarks",
+        "agents"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "科学空间|Scientific Spaces",
+      "role": null,
+      "title": "Bytepiece 0.8.0：更高效的Unigram Tokenizer",
+      "url": "https://spaces.ac.cn/archives/12024",
+      "en": "Scientific Spaces: Bytepiece 0.8.0：更高效的Unigram Tokenizer introduces a release focused on a more efficient Unigram tokenizer. The post frames BPE's current dominance partly around the higher compression ratios it typically achieves in mainstream implementations such as SentencePiece, providing context for revisiting Unigram.",
+      "zh": "Scientific Spaces：Bytepiece 0.8.0：更高效的Unigram Tokenizer 介绍了一个着重提升 Unigram tokenizer 效率的新版本。文章指出，BPE 目前占据主流，部分原因在于 SentencePiece 等常见实现中，BPE 通常能达到更高的压缩率，这也构成了重新审视 Unigram 的背景。",
+      "tags": [
+        "Chinese ML/NLP community",
+        "tokenization",
+        "Unigram"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "Why I support prosaic alignment",
+      "url": "https://www.lesswrong.com/posts/jpDva4kCBJXvRn8id/why-i-support-prosaic-alignment",
+      "en": "LessWrong: Why I support prosaic alignment argues that practical alignment work on today's models remains essential even if its methods do not transfer to superintelligence driven by recursive self-improvement. The author's proposed bridge is to keep successive LLM generations safe enough to help solve theoretical alignment, while making their proposed solutions trustworthy and verifiable. For theoretical researchers, the suggested priority is to decompose alignment into concrete mathematical questions that stronger models can tackle.",
+      "zh": "LessWrong：Why I support prosaic alignment 认为，即使现有方法无法迁移到由递归自我改进驱动的超级智能，针对当下模型开展实用 alignment 工作仍然至关重要。作者提出的衔接路径是，让后续几代 LLM 保持足够安全，从而协助解决理论 alignment 问题，同时确保它们提出的方案值得信任且能够验证。对于理论研究者，文章建议优先把 alignment 拆解成具体的数学问题，供更强的模型求解。",
+      "tags": [
+        "alignment",
+        "LLM reasoning"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "20天来一些不错的blog推荐",
+      "url": "https://www.rednote.com/explore/6b0ac461000000002a00f697?xsec_token=AB2snS1LW1Hi27Il4O1paH8P7nS_uiK_WAZWel4YI0kBE%3D&xsec_source=pc_user",
+      "en": "tabris recommends recent blogs including two pieces by Wenhao Chai, a looped-transformers explainer in 图7, technical reading connected to FewStepRL in 图10, and the new Dive into Deep Learning in 图12, whose PDF exceeds 4,000 pages and is recommended as supplementary teaching material. Other highlights include 图4's four paths from AGI to ASI, xinjie's practically meaningful research and comprehensive blog in 图9, and jiaxin's argument in 图15 that human sample efficiency favors collaboration with AI over complete reliance on it in the near term. Bottom line: 图7 (looped-transformers explainer), 图10 (FewStepRL technical details), 图15 (human sample efficiency and AI collaboration).",
+      "zh": "tabris 推荐了近 20 天一些不错的 blog，包括 Wenhao Chai 的两篇文章、图7 关于 looped-transformers 的介绍、图10 对应的 FewStepRL 技术阅读，以及图12 新版 Dive into Deep Learning，PDF 共 4000 多页，非常适合作为教学补充材料。其他亮点包括图4 给出的从 AGI 通往 ASI 的四条路、图9 xinjie 很有实际意义的研究和写得非常完整的 blog，以及图15 jiaxin 的观点：sample efficiency 是人的优势，在可预见的短期内，与 AI 合作而非完全依靠 AI 依然会是最优解。一句话推荐: 图7（了解 looped-transformers），图10（FewStepRL 技术细节），图15（人的 sample efficiency 与 AI 合作）。",
+      "tags": [
+        "LLM reasoning",
+        "Chinese ML/NLP community",
+        "FewStepRL",
+        "sample efficiency"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "看看最近三周有哪些不错的paper",
+      "url": "https://www.rednote.com/explore/6b0b0277000000002501d548?xsec_token=ABDeJFoC5kmOdU2uy6ZnRcZfvLob5zTuNw01MbjYoKqLE%3D&xsec_source=pc_user",
+      "en": "tabris rounds up papers from the past three weeks, particularly favoring 图1 and also liking 图8 and 图9; a friend recommends 图4. Bottom line: tabris recommends 图1, 图8, 图9.",
+      "zh": "tabris 盘点了最近三周一些不错的 paper，个人非常喜欢图1，图8 和图9 也比较对胃口；朋友觉得图4 也很不错。一句话推荐: tabris 推荐图1、图8、图9。",
+      "tags": [
+        "Chinese ML/NLP community",
+        "research roundup"
+      ]
+    }
+  ],
+  "generatedAt": "2026-11-29T13:26:43.330Z"
+}

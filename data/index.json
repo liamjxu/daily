@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-11-29",
+    "count": 7,
+    "headline_en": "Production agents expose the gap between model intelligence and reliable outcomes, while evaluation methods and infrastructure evolve to close it.",
+    "generatedAt": "2026-11-29T13:26:43.330Z"
+  },
+  {
     "date": "2026-11-28",
     "count": 6,
     "headline_en": "AI progress increasingly depends on better evaluation, carefully designed post-training data, and deliberate choices about agent autonomy.",
