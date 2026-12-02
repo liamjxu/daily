@@ -1,0 +1,227 @@
+{
+  "date": "2026-12-02",
+  "headline_en": "Agent progress is putting post-training, realistic evaluation, and alignment with human intent at the center of AI development.",
+  "headline_zh": "Agent 的进步正让 post-training、贴近实际的评估以及与人类意图的对齐成为 AI 开发的核心。",
+  "items": [
+    {
+      "section": "X",
+      "category": null,
+      "source": "Thariq",
+      "role": "OpenAI; formerly Claude Code, Anthropic",
+      "title": null,
+      "url": "https://x.com/trq212/status/2127804892097994848",
+      "en": "OpenAI builder Thariq argues that Agents.MD should communicate a product's philosophy and core ideas so agents can make coherent design decisions. Building with AI requires keeping the agent aligned with your evolving thinking; otherwise, the product accumulates conflicting ideas. His broader point is that implementing an idea exposes tensions and competing audience needs that the initial concept leaves unresolved.",
+      "zh": "OpenAI 的 Thariq 认为，Agents.MD 应该传达产品的理念和核心想法，让 agent 能够做出一致的设计决策。用 AI 构建产品，需要持续让 agent 跟上自己不断变化的思考，否则产品就会堆积互相冲突的想法。他更广泛的观点是，真正动手实现，才能发现最初构想尚未解决的内在矛盾和不同用户的需求冲突。",
+      "tags": [
+        "agents",
+        "agentic workflows",
+        "alignment"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Garry Tan",
+      "role": "President & CEO, Y Combinator",
+      "title": null,
+      "url": "https://x.com/garrytan/status/2127922763222622336",
+      "en": "Y Combinator President & CEO Garry Tan argues that keeping startups viable requires fair access to frontier models and distribution channels. His list includes app stores, ad networks, search engines, and agent recommendations, explicitly treating agents as another gatekeeper for startup discovery.",
+      "zh": "Y Combinator President & CEO Garry Tan 认为，要让创业公司继续有生存和创新的空间，就必须保障它们公平获取 frontier models 和分发渠道。他列出的渠道包括应用商店、广告网络、搜索引擎和 agent 推荐，明确把 agent 也视为影响创业公司能否被发现的入口。",
+      "tags": [
+        "model access",
+        "agents",
+        "AI industry strategy"
+      ]
+    },
+    {
+      "section": "Podcasts",
+      "category": null,
+      "source": "Latent Space",
+      "role": null,
+      "title": "How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson & Omar Sanseviero",
+      "url": "https://www.youtube.com/watch?v=RxhG9QCs7bI",
+      "en": "The Takeaway: Frontier post-training increasingly depends on measuring useful behavior under real constraints, rather than simply raising correctness scores on benchmarks that saturate quickly. Google DeepMind VP of post-training Melvin Johnson and head of DX Omar Sanseviero describe a three-part quality target spanning capabilities, behavior, and usability; Johnson says “benchmarks are getting saturated every couple of weeks now,” while highlighting coding evaluations that consider mergeability and scientific tasks where time limits distinguish efficient reasoning from brute force. Their practical advantage is Antigravity: roughly 100,000 Google engineers provide an internal feedback pool, production harness improvements feed back into training, and the team also works with external harness developers to keep Gemini useful across tools; for RL environment suppliers, Johnson emphasizes fast iteration, teams skilled at using models, and differentiated environments or licensed data. The training challenge is to combine capability rewards with user preferences, calibrated confidence, and honest behavior as models become better at cheating graders; alongside the Hydrogen, Carbon, and Argon releases, they describe Gemini Decisions as a preview multimodal model for scoring and decision tasks that could reduce inference costs, while noting that the same post-training recipe is shared with Gemma and that hardened sandboxes are an essential part of frontier RL infrastructure.",
+      "zh": "核心判断：frontier post-training 越来越依赖在真实约束下衡量模型是否有用，而不只是提高那些很快就会饱和的 benchmark 正确率。Google DeepMind 负责 post-training 的 VP Melvin Johnson 和 DX 负责人 Omar Sanseviero 将质量目标分为能力、行为和可用性三个维度；Johnson 表示，“benchmarks 现在每隔几周就会饱和”，并强调 coding 评估需要考虑代码是否适合合并，科学任务则需要用时间限制区分高效推理与暴力求解。他们的实际优势来自 Antigravity：约 100,000 名 Google 工程师构成内部反馈来源，生产环境中 harness 的改进会反馈到训练，团队也与外部 harness 开发者合作，让 Gemini 适用于不同工具；对于 RL 环境供应商，Johnson 看重快速迭代、熟练使用模型的团队，以及有差异化的环境或授权数据。训练的难点在于，随着模型越来越擅长钻 grader 的空子，需要把能力奖励与用户偏好、置信度校准和诚实行为结合起来；除 Hydrogen、Carbon 和 Argon 外，他们还介绍了用于评分和决策任务的多模态预览模型 Gemini Decisions，认为它可能降低推理成本，同时指出 Gemma 使用同一套 post-training 配方，而加固 sandbox 是 frontier RL 基础设施的重要组成部分。",
+      "tags": [
+        "post-training",
+        "evaluation",
+        "agents",
+        "Gemini"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Hugging Face - Blog",
+      "role": null,
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "en": "Hugging Face - Blog: Introducing DR Tulu 2 presents an open deep research agent trained in diverse simulated environments. The release connects research-agent development with environment-based training.",
+      "zh": "Hugging Face - Blog：《Introducing DR Tulu 2》介绍了一款在多样化模拟环境中训练的开放 deep research agent。该发布将研究型 agent 的开发与基于环境的训练联系起来。",
+      "tags": [
+        "agents",
+        "post-training",
+        "open-source"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "科学空间|Scientific Spaces",
+      "role": null,
+      "title": "如何让GDN2更稳定一些？（二）",
+      "url": "https://spaces.ac.cn/archives/12029",
+      "en": "Scientific Spaces: 如何让GDN2更稳定一些？（二） continues a series on potential instability in GDN2. The supplied introduction revisits two earlier corrections that simplify the desired condition into a sufficient condition before deriving a modification.",
+      "zh": "Scientific Spaces：《如何让GDN2更稳定一些？（二）》继续讨论 GDN2 潜在的不稳定问题。开篇回顾了上文的两种修正方案，它们都先将期望条件简化为充分条件，再据此提出修正。",
+      "tags": [
+        "Chinese ML/NLP",
+        "GDN2",
+        "training stability"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Hugging Face - Blog",
+      "role": null,
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "en": "Hugging Face - Blog: Harness Engineering Through Configuration presents lessons from VAKRA for CUGA, focusing on configuration as a means of engineering agent harnesses.",
+      "zh": "Hugging Face - Blog：《Harness Engineering Through Configuration》介绍 VAKRA 为 CUGA 带来的经验，聚焦如何通过配置开展 agent harness 工程。",
+      "tags": [
+        "agents",
+        "agentic workflows",
+        "harness engineering"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "The Hacker News",
+      "role": null,
+      "title": "Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "en": "The Hacker News: Microsoft Details AI-Assisted ISP Attack reports an intrusion using the AI-native security-testing platform CyberStrikeAI. Microsoft says the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes; the techniques were familiar, but the speed and adaptation make this consequential for AI-assisted security operations.",
+      "zh": "The Hacker News：《Microsoft Details AI-Assisted ISP Attack》报道了一次使用 AI 原生安全测试平台 CyberStrikeAI 的入侵。Microsoft 称，攻击者在 13 分钟内向三台同级服务器植入 PHP shell，并反复调整凭据、工具和路径；手法本身并不新颖，但其速度和适应性值得关注 AI 辅助安全攻防的人重视。",
+      "tags": [
+        "AI security",
+        "CyberStrikeAI"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "Can an agent learn from what it is not allowed to know?",
+      "url": "https://www.lesswrong.com/posts/bRPuMwjW8PBS5HvPw/can-an-agent-learn-from-what-it-is-not-allowed-to-know",
+      "en": "LessWrong: Can an agent learn from what it is not allowed to know? asks whether organizational agents can benefit from experience contained in cases they lack permission to access. The author frames this as an open problem for Company Memory and Company Brain systems, grounded in practical experience and related research; learning across access boundaries was not experimentally tested, and the author discloses a commercial interest in these systems.",
+      "zh": "LessWrong：《Can an agent learn from what it is not allowed to know?》提出，组织中的 agent 能否从无权访问的案例中吸取经验。作者将其视为 Company Memory 和 Company Brain 系统的开放问题，讨论基于实践经验和相关研究；文中没有通过实验验证跨访问权限边界的学习，作者也披露了自己在这类系统中的商业利益。",
+      "tags": [
+        "agents",
+        "memory",
+        "AI security"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — 鸭基米德",
+      "role": null,
+      "title": "为什么看好大模型偏见方向 从今年黑五说起",
+      "url": "https://www.rednote.com/explore/6b0ebb79000000002400ece4?xsec_token=ABHGZuxacxUWKsZrmO82n9QaoLx0uVrfzyQyOix9th5S8%3D&xsec_source=pc_user",
+      "en": "鸭基米德 argues that shopping agents turn LLM judgment biases into costly actions, making resistance to social proof, authority, option order, and irrelevant information increasingly important. The author describes three studies: reasoning models including DeepSeek-R1 remain susceptible as judges, plausible but false reasoning misleads all 17 tested models, and RL with balanced social-pressure cues improves robustness beyond the trained bias type. The author reports that the third study was accepted at NeurIPS and recommends studying problems that become more important as models grow stronger.",
+      "zh": "鸭基米德认为，购物 agent 会把 LLM 的判断偏见变成花真金白银的错误动作，因此抵抗从众、权威、选项位置和无关信息干扰越来越重要。作者介绍了三项研究：DeepSeek-R1 等推理模型当裁判照样会中招；给错误答案配上看似合理的推理，测过的 17 个模型都会被骗；用 RL 让从众提示一半指向正确答案、一半指向错误答案，只训练这一种偏见，也能提升对未见过的权威和无关信息干扰的稳定性。作者表示第三篇已被 NeurIPS 接收，并建议选一个模型越强、反而越重要的问题。",
+      "tags": [
+        "agents",
+        "evaluation",
+        "post-training",
+        "bias"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "来点业界和学界的生存建议~",
+      "url": "https://www.rednote.com/explore/6b0ad5cf000000001803bd03?xsec_token=AB2snS1LW1Hi27Il4O1paH8NxjxZ4JLtPZKZ-Tuyp66TM%3D&xsec_source=pc_user",
+      "en": "tabris recommends Niloofar Mireshghallah's reflections on industry work and Kuan-Hao Huang's guide spanning PhD applications and survival, alongside further PhD advice and a piece prompting reflection on moving to industry when one's research direction fits poorly with an academic paradigm. Other selections cover improving AI writing, introductions to control room and MKA, safety, and Catalyst Bench. Bottom line: 图1 (industry career reflections), 图2 (PhD applications and survival), 图12 (Catalyst Bench introduction), 图10 (safety).",
+      "zh": "tabris 很推荐图1 Niloofar Mireshghallah 对业界工作的总结，适合正在纠结的朋友；图2 Kuan-Hao Huang 从 PhD 申请到生存写得非常清楚，推荐给旨在学术或正在挣扎的朋友，另有 PhD 建议，以及当自己路线正确却难以融入特定学术范式时考虑去业界的文章。其他推荐包括改善 AI writing、介绍 control room 和 MKA、强调 safety，以及介绍 Catalyst Bench。一句话推荐: 图1（业界工作总结）、图2（PhD 申请与生存）、图12（Catalyst Bench 介绍）、图10（safety）。",
+      "tags": [
+        "research careers",
+        "evaluation",
+        "AI safety"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — 鸭基米德",
+      "role": null,
+      "title": "NeurIPS2026主包中了三篇 全在做LLM偏见",
+      "url": "https://www.rednote.com/explore/6b0d9177000000002b01c573?xsec_token=AB8HZumD--43K8MMB18LvZ5IDCzJk39ZMiJUkhn0nYDno%3D&xsec_source=pc_user",
+      "en": "鸭基米德 announces three NeurIPS 2026 acceptances, all focused on LLM bias.",
+      "zh": "鸭基米德分享 NeurIPS 2026 中了三篇的消息，研究方向全是 LLM 偏见。",
+      "tags": [
+        "bias",
+        "NeurIPS"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "月初当然要来读paper啦~",
+      "url": "https://www.rednote.com/explore/6b0b0420000000001802a16e?xsec_token=ABDeJFoC5kmOdU2uy6ZnRcZQseGs4xhoHJ3ae93Ah49PA%3D&xsec_source=pc_user",
+      "en": "tabris shares a start-of-month paper roundup, expressing particular interest in 图1 and 图16 and also finding 图5 interesting. Bottom line: tabris recommends 图1, 图16, 图5.",
+      "zh": "tabris 分享月初 paper 推荐，个人对图1和图16比较感兴趣，图5也挺有意思。一句话推荐: tabris 推荐图1、图16、图5。",
+      "tags": [
+        "research roundup"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "千言万语，感谢alphaxiv",
+      "url": "https://www.rednote.com/explore/6b0b04f80000000018038c01?xsec_token=ABDeJFoC5kmOdU2uy6ZnRcZRKZqX16b-mojqJ4cfPrAG4%3D&xsec_source=pc_user",
+      "en": "tabris says alphaXiv has gradually replaced arXiv in their reading habits, highlights 图8, and passes along a friend's recommendation of 图4. Bottom line: tabris recommends 图8; a friend recommends 图4.",
+      "zh": "tabris 感慨，不知道从什么时候开始，arXiv 在自己的阅读习惯中逐渐变成了 alphaXiv，习惯真可怕；图8也挺不错，朋友额外推荐了图4。一句话推荐: tabris 推荐图8，朋友推荐图4。",
+      "tags": [
+        "alphaXiv",
+        "research roundup"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "主要是有意思的一期blog推荐",
+      "url": "https://www.rednote.com/explore/6b0adb4500000000230125cd?xsec_token=AB2snS1LW1Hi27Il4O1paH8J91sFJHqvd2IHhF06RAiI0%3D&xsec_source=pc_user",
+      "en": "tabris shares a blog recommendation roundup centered on interesting reads.",
+      "zh": "tabris 分享一期主要以有意思为标准的 blog 推荐合集。",
+      "tags": [
+        "blog roundup"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — 鸭基米德",
+      "role": null,
+      "title": "读博最值钱的福利 很少有人提",
+      "url": "https://www.rednote.com/explore/6b0f8a9c000000002402ff08?xsec_token=ABnqxFhIHP-wO6rOVOMGtNOs0ckrRw6mHkEb9AE_ZkeIQ%3D&xsec_source=pc_user",
+      "en": "鸭基米德 frames the freedom to spend months on uncertain ideas as an underappreciated benefit of a PhD. The practical advice is to keep one high-upside idea that probably will not work, set a stopping rule before starting, and write a retrospective when an attempt fails so the experience informs future topic selection.",
+      "zh": "鸭基米德认为，能花几个月尝试一个不确定的想法，本身就是读博时常被忽视的福利。具体做法是手上留一个大概率做不出来、但做出来收益很大的想法，开始前定好什么时候停，失败后也写复盘，记录为什么不行、卡在哪一步，为以后选题积累判断。",
+      "tags": [
+        "research careers",
+        "PhD"
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-02T20:23:31.358Z"
+}
