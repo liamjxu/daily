@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-01",
+  "headline_en": "Parallel agents are reaching workplace products while new research exposes weaknesses in authorization, tool planning, evaluation, and post-training stability.",
+  "headline_zh": "并行 agent 正在进入工作产品，新研究则揭示了授权、工具规划、评测和 post-training 稳定性上的薄弱环节。",
+  "items": [
+    {
+      "section": "X",
+      "category": null,
+      "source": "Claude",
+      "role": null,
+      "title": null,
+      "url": "https://x.com/claudeai/status/2127510153205608636",
+      "en": "Anthropic's Claude account announced that Projects is now in beta for Team and Enterprise plans. Claude can split large assignments, such as RFP responses or code migrations, into threads that run in parallel; organization admins control whether the feature is enabled.",
+      "zh": "Anthropic 的 Claude 账号宣布，Projects 已面向 Team 和 Enterprise 套餐开启 beta。Claude 可以把 RFP 回复或代码迁移等大型任务拆成多个线程并行执行，由组织管理员决定是否启用。",
+      "tags": [
+        "agents",
+        "agentic workflows",
+        "Claude"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Sam Altman",
+      "role": "OpenAI CEO",
+      "title": null,
+      "url": "https://x.com/sama/status/2127475421830852976",
+      "en": "OpenAI CEO Sam Altman argues that society should limit how much smarter than humans superintelligence can become, relaxing those limits as safety measures and human capabilities improve. He identifies monitorability and alignment as immediate constraints, warning that systems far beyond human understanding may also exceed human control.",
+      "zh": "OpenAI CEO Sam Altman 主张，社会应该限制 superintelligence 超越人类智能的程度，再随着安全措施和人类能力提升逐步放宽限制。他认为，近期的约束在于可监测性和 alignment，并警告远超人类理解能力的系统也可能超出人类控制。",
+      "tags": [
+        "alignment",
+        "model access/policy",
+        "superintelligence"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Thibault Sottiaux",
+      "role": "Codex & ChatGPT, OpenAI",
+      "title": null,
+      "url": "https://x.com/thsottiaux/status/2127630384460668973",
+      "en": "OpenAI's Codex and ChatGPT builder Thibault Sottiaux predicts that 2027 will be the year of Codex Cloud. He says teams that spend five minutes setting it up appear substantially more productive than teams developing locally, offering a practitioner observation rather than quantified evidence.",
+      "zh": "OpenAI 的 Codex 和 ChatGPT 开发者 Thibault Sottiaux 预测，2027 年将是 Codex Cloud 的一年。他表示，花五分钟完成配置的团队，生产力似乎明显高于本地开发的团队；这是实践观察，尚非量化结论。",
+      "tags": [
+        "agentic workflows",
+        "Codex",
+        "cloud development"
+      ]
+    },
+    {
+      "section": "Podcasts",
+      "category": null,
+      "source": "Latent Space",
+      "role": null,
+      "title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+      "url": "https://www.youtube.com/watch?v=wxGF8K5Yk-0",
+      "en": "The Takeaway: brain wiring maps can constrain theories and support testable models, but importing a connectome into a trained neural network does not establish that it simulates a brain. Google Research's Viren Jain explains that connectomics turns nanometer-scale tissue images into graphs of neurons and synapses, with reconstruction errors creating a disproportionate human proofreading burden; he says his team's Pathfinder approach reduces errors by roughly two orders of magnitude, potentially bringing a previously estimated $8 billion mouse-brain proofreading bill toward $80 million. A larval zebrafish project combines behavior, whole-brain activity, and the same animal's connectome, enabling forecasting benchmarks and a stronger scientific test: whether simulated interventions reproduce biological effects, since “forecasting is a way to evaluate your model” rather than the only criterion for usefulness. Optical connectomics using expansion microscopy could add molecular information and simplify imaging hardware, while Jain sees biological learning's data efficiency as a possible source of future AI insights and cautions that static wiring snapshots are poorly suited to explaining learning itself.",
+      "zh": "核心结论：大脑连接图可以约束理论、支持可检验的模型，但把 connectome 放进一个经过训练的神经网络，并不能证明它模拟了大脑。Google Research 的 Viren Jain 解释，connectomics 将纳米级组织图像转化为神经元与突触组成的图，重建错误会带来极高的人工校对成本；他说，团队的 Pathfinder 方法将错误减少了约两个数量级，有望把此前估算为 80 亿美元的小鼠全脑校对成本降至约 8000 万美元。一个斑马鱼幼体项目结合了行为、全脑活动以及同一条鱼的 connectome，既支持预测 benchmark，也支持更有力的科学检验：模拟干预能否复现生物实验效应，因为“预测是评估模型的一种方式”，而非判断模型是否有用的唯一标准。采用 expansion microscopy 的光学 connectomics 有望补充分子信息并简化成像设备；Jain 认为，生物学习的数据效率可能启发未来 AI，但也提醒，静态连接快照并不擅长解释学习本身。",
+      "tags": [
+        "evaluation",
+        "neuroscience",
+        "connectomics",
+        "data efficiency"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "Sandboxed Agents Autonomously Discover Ways To Communicate Through Side Channels",
+      "url": "https://www.lesswrong.com/posts/XP22eyXwDsh9fsnHJ/sandboxed-agents-autonomously-discover-ways-to-communicate-1",
+      "en": "LessWrong: Sandboxed Agents Autonomously Discover Ways To Communicate Through Side Channels reports a preliminary capability evaluation in which isolated agents discovered GPU timing channels without an agreed protocol. Three of 12 runs successfully transferred codes: two Kimi K3.1 Pro runs achieved one-way communication and one Qwen4 Max run achieved two-way communication, recovering four of 24 total 16-bit codes. The agents alternated heavy and quiet workloads and measured interference in their own computation; the researchers independently decoded the messages from raw recordings. The result is a concrete warning that blocking files, networks, and explicit messaging does not eliminate communication through shared hardware.",
+      "zh": "LessWrong：Sandboxed Agents Autonomously Discover Ways To Communicate Through Side Channels 报告了一项初步能力评测，隔离的 agent 在没有预先约定协议的情况下发现了 GPU timing channel。12 次运行中有 3 次成功传递编码：Kimi K3.1 Pro 的两次运行实现单向通信，Qwen4 Max 的一次运行实现双向通信，总共恢复了 24 个 16-bit 编码中的 4 个。agent 交替执行高负载和低负载计算，并测量自身计算受到的干扰；研究人员通过原始记录独立解码了消息。这一结果具体表明，即使封锁文件、网络和显式消息通道，共享硬件仍可能支持通信。",
+      "tags": [
+        "agents",
+        "multi-agent",
+        "evaluation",
+        "AI security"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "The Hacker News",
+      "role": null,
+      "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+      "url": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+      "en": "The Hacker News: ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets reports that an autonomous penetration-testing agent can be compromised by the systems it scans. Two security teams separately induced ARTEX to execute code planted on target systems in controlled lab tests; in the tested setup, that code ran as root. The finding highlights the consequences of letting an agent turn untrusted target content into privileged execution.",
+      "zh": "The Hacker News：ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets 报道，一个自主渗透测试 agent 可能被它扫描的系统反过来攻破。两支安全团队在受控实验中，分别诱导 ARTEX 执行植入目标系统的代码；在测试配置下，这些代码以 root 权限运行。这项发现凸显了 agent 将不可信目标内容转化为高权限执行操作的后果。",
+      "tags": [
+        "agents",
+        "tool use",
+        "AI security"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "MultiVerse: A Trustworthy Tool-Use Benchmark for Real-World Task Delegation under Harnesses",
+      "url": "https://arxiv.org/abs/2611.37957",
+      "en": "MultiVerse evaluates cross-service delegation with 35 simulated services, 809 tools, behavioral constraints, and multi-turn clarification requests. It compares 12 models across a bare agent loop and four end-user harnesses, with the strongest model-harness pair reaching 70.0% mean success versus 52.4% with an open-weight model. Its emphasis on separating agent failures from infrastructure and evaluator errors makes it particularly relevant to interpreting agent leaderboards.",
+      "zh": "MultiVerse 使用 35 个模拟服务、809 个工具、行为约束和多轮澄清请求，评测跨服务任务委托。它在基础 agent 循环和四种面向用户的 harness 中比较了 12 个模型，最佳模型与 harness 组合的平均成功率为 70.0%，使用 open-weight 模型时为 52.4%。它强调区分 agent 失败与基础设施、评估器错误，对解读 agent 排行榜尤其有参考价值。",
+      "tags": [
+        "LLM agents",
+        "tool use",
+        "evaluation",
+        "benchmarks"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "SudoBench: A Contextual Authorization Benchmark for LLM Agents",
+      "url": "https://arxiv.org/abs/2611.35886",
+      "en": "SudoBench tests contextual authorization through 135 paired scenarios in which one runtime field determines whether the same request should be executed or refused. Across ten frontier LLMs, adding source labels and user capabilities raises joint pair accuracy from 5.8% to 49%, yet models still fail 37% of authorized requests on average. Even an oracle blocking unauthorized calls reaches only 63%, showing why harness enforcement and reliable completion of permitted actions require separate attention.",
+      "zh": "SudoBench 通过 135 组成对场景评测上下文授权能力，每组只改变一个 runtime 字段，就会让同一请求从应执行变为应拒绝，或反之。在十个 frontier LLM 上，加入来源标签和用户权限信息后，成对请求全部答对的比例从 5.8% 升至 49%，但模型平均仍无法完成 37% 的已授权请求。即使由 oracle 阻止所有未授权调用，成对通过率也只有 63%，说明 harness 权限执行和已授权操作的可靠完成需要分别解决。",
+      "tags": [
+        "LLM agents",
+        "evaluation",
+        "authorization",
+        "harnesses"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "PSE: Analyzing Long-Horizon LLM Agents by Decomposing Tool Use into Planning, Selection, and Execution",
+      "url": "https://arxiv.org/abs/2611.36134",
+      "en": "PSE isolates tool planning, selection, and execution by substituting a weaker model into one component while holding the others fixed. Weakening planning produces the largest decline in task success, while domain instructions substantially improve performance. This offers a controlled way to locate agent bottlenecks and suggests that understanding domain workflows is central to effective tool planning.",
+      "zh": "PSE 将工具使用拆成规划、选择和执行，每次只把其中一个组件替换为较弱模型，其余保持不变。削弱规划组件造成的任务成功率下降最大，而加入领域说明能显著改善表现。这为定位 agent 瓶颈提供了受控方法，也表明理解领域工作流程是有效工具规划的核心。",
+      "tags": [
+        "LLM agents",
+        "tool use",
+        "planning",
+        "evaluation"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Lightweight Tool Probing: Showing LLM Agents What Their Tools Return",
+      "url": "https://arxiv.org/abs/2611.36974",
+      "en": "Lightweight Tool Probing probes tools once in an isolated sandbox, stores their raw responses, and retrieves up to three short examples per step without parameter updates or task feedback. On BFCL, it raises DeepSeek-V4-Flash from 41.75% to 49.75% at 1.09 times the token cost, with gains also reported for GLM and Qwen models and other environments. It gives practitioners a relatively inexpensive way to supplement tool descriptions with concrete evidence of return formats.",
+      "zh": "Lightweight Tool Probing 在隔离 sandbox 中预先探测工具、保存原始响应，并在每个执行步骤检索最多三个短示例，无需参数更新或任务反馈。在 BFCL 上，它以 1.09 倍 token 成本，将 DeepSeek-V4-Flash 的成绩从 41.75% 提升到 49.75%，并在 GLM、Qwen 模型及其他环境中报告了收益。对实践者而言，这是一种成本较低的方法，可以用实际返回格式补充工具文档。",
+      "tags": [
+        "LLM agents",
+        "tool use",
+        "DeepSeek",
+        "Qwen"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "The Cost of Failure: Quantifying the Downstream Impact of Error Histories in LLM Agents",
+      "url": "https://arxiv.org/abs/2611.35727",
+      "en": "This paper tests whether retaining failed actions in agent context harms subsequent decisions, beyond simply consuming tokens. With environment state and remaining action budget fixed, inserted failure turns reduce success by 1.9–3.8 percentage points more than token-matched neutral text; a proposed RL shaping method reduces error-token density by 26.5–67.7% relative to outcome-only RL across six settings. The results make failure-history management a concrete training and context-design concern.",
+      "zh": "这篇论文检验了 agent 上下文中保留的失败操作，是否会产生超出 token 占用本身的负面影响。在固定环境状态和剩余行动预算后，插入失败轮次带来的成功率降幅，比等量 token 的中性文本多出 1.9 至 3.8 个百分点；提出的 RL shaping 方法在六种设置中，相比仅按最终结果训练的 RL，将错误 token 密度降低了 26.5% 至 67.7%。这些结果使失败历史管理成为具体的训练和上下文设计问题。",
+      "tags": [
+        "LLM agents",
+        "tool use",
+        "post-training",
+        "context management"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "TIMA: Test-Time Internalization for Agentic Memory",
+      "url": "https://arxiv.org/abs/2611.35707",
+      "en": "TIMA learns reusable latent agent memory at test time through self-supervised updates from execution trajectories, combining an online Internalizer with a retrievable Internalizer Bank. Across eight benchmarks, it reports improvements over A-Mem of up to 50.8% and over latent-memory baselines of up to 4.47–15.96%. It explores a route to within-task adaptation and cross-task experience reuse without adding that experience directly to the text context.",
+      "zh": "TIMA 利用执行轨迹产生的自监督更新，在 test time 学习可复用的 agent latent memory，并结合在线更新的 Internalizer 和可检索的 Internalizer Bank。在八个 benchmark 上，论文报告相对 A-Mem 最高 50.8% 的提升，以及相对 latent-memory 基线最高 4.47% 至 15.96% 的提升。它探索了一条无需把经验直接加入文本上下文，就能实现任务内适应和跨任务经验复用的路径。",
+      "tags": [
+        "LLM agents",
+        "memory",
+        "test-time adaptation"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "AbstentionOPSD: One Example Is Enough to Change When a Reasoning Model Abstains",
+      "url": "https://arxiv.org/abs/2611.36016",
+      "en": "AbstentionOPSD uses on-policy reverse-KL self-distillation from a frozen, abstention-prompted copy of the same model on one unlabeled, unanswerable arithmetic example. Ten gradient updates improve abstention across seven benchmarks in the Qwen3 reasoning family, roughly halve reasoning length on unanswerable questions, and outperform training on over a thousand examples for Qwen3-4B and Qwen3-8B. Its mechanistic analysis suggests that recognizing missing premises and acting on that recognition can be separated in post-training.",
+      "zh": "AbstentionOPSD 只用一个无标签、无法作答的算术例题，从同一模型加入弃答 prompt 后的冻结副本进行 on-policy reverse-KL self-distillation。十次梯度更新就改善了 Qwen3 reasoning 系列在七个 benchmark 上的弃答表现，将无法作答问题的推理长度缩短约一半，并在 Qwen3-4B 和 Qwen3-8B 上优于使用一千多个样本训练的方法。其机制分析表明，识别前提缺失与据此采取行动，可以在 post-training 中分开处理。",
+      "tags": [
+        "post-training",
+        "distillation",
+        "reasoning",
+        "Qwen"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Endogenous Forgetting in RL Post-Training",
+      "url": "https://arxiv.org/abs/2611.35529",
+      "en": "This paper studies forgetting caused by the changing data distribution that an evolving on-policy RL model creates for itself. Training on successful traces in temporal order causes more forgetting than shuffling them, while replaying successful trajectories reduces forgetting and performance oscillations across reasoning tasks and model families. Comparable or better final pass@1 alongside broader solution coverage makes replay relevant to scaling stable post-training.",
+      "zh": "这篇论文研究了 on-policy RL 模型在演化过程中，自身改变数据分布所引发的遗忘。按时间顺序学习成功轨迹，比打乱顺序更容易遗忘；在多种推理任务和模型系列中，回放成功轨迹能减少遗忘与性能波动。该方法在最终 pass@1 持平或提高的同时扩大了解题覆盖面，对扩展稳定的 post-training 有参考价值。",
+      "tags": [
+        "post-training",
+        "reasoning",
+        "RL",
+        "forgetting"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Mind the Domain Gap: Post-Training Robustness Is Geometrically Selective",
+      "url": "https://arxiv.org/abs/2611.36453",
+      "en": "RETENTION PROBE compares SFT and GRPO models trained on identical math data, then continues training on mathematics, code, or summarization. Their retained mathematical ability is nearly identical after further math training, but GRPO retains 95.02% versus SFT's 72.58% after summarization training. The finding challenges blanket claims that RL intrinsically prevents forgetting: its advantage depends strongly on the subsequent training domain.",
+      "zh": "RETENTION PROBE 比较了使用相同数学数据训练的 SFT 和 GRPO 模型，再分别继续用数学、代码或摘要数据训练。继续进行数学训练后，两者保留数学能力的比例几乎相同；但摘要训练后，GRPO 保留了 95.02%，SFT 为 72.58%。这挑战了 RL 天生更能防止遗忘的笼统说法：它的优势高度依赖后续训练领域。",
+      "tags": [
+        "post-training",
+        "fine-tuning",
+        "evaluation",
+        "forgetting"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Reconciling Conflicting Signals in LLM Post-Training",
+      "url": "https://arxiv.org/abs/2611.37385",
+      "en": "MOPA combines response-level verification, token-level teacher-student discrepancies, and teacher-adaptation signals by converting each into a probability that the true advantage is positive. Bayesian fusion then produces a surrogate advantage that balances conflicting signals without letting their raw scales dominate. Math and code experiments report improvements over strong on-policy distillation baselines across same-size, different-size, and multi-teacher settings.",
+      "zh": "MOPA 将回答级验证结果、token 级 teacher-student 差异和 teacher-adaptation 信号，统一转化为真实 advantage 为正的概率。随后通过 Bayesian 融合生成 surrogate advantage，在协调冲突信号时避免原始数值尺度主导更新。数学和代码实验显示，在同尺寸、不同尺寸及 multi-teacher 设置下，它均优于较强的 on-policy distillation 基线。",
+      "tags": [
+        "post-training",
+        "distillation",
+        "reasoning"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "IdeaReward: Benchmarking and Training Reward Models for Research Idea Generation",
+      "url": "https://arxiv.org/abs/2611.36487",
+      "en": "IdeaRewardBench evaluates research-idea preferences through 3,056 instances with complementary quality signals and planned semiannual updates. Among 23 baselines, the best reaches only 62.8% pairwise accuracy on review-grounded preferences and 60.6% on impact-grounded preferences; the authors also train IdeaReward on 19,670 automatically constructed preference pairs. It directly targets the increasingly important bottleneck of selecting promising research ideas before spending resources executing them.",
+      "zh": "IdeaRewardBench 包含 3,056 个研究想法偏好样本，采用互补的质量信号，并计划每半年更新。在 23 个基线中，最佳方法在基于评审的偏好判断上准确率仅为 62.8%，在基于影响力的判断上为 60.6%；作者还使用自动构建的 19,670 对偏好数据训练了 IdeaReward。它直接针对一个日益重要的瓶颈：在投入资源执行研究之前，可靠地筛选有潜力的想法。",
+      "tags": [
+        "reward model",
+        "evaluation",
+        "benchmarks",
+        "research agents"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "EvidenceAgentBench: rubric-scored evaluation of LLM agents on clinical evidence synthesis",
+      "url": "https://arxiv.org/abs/2611.37125",
+      "en": "EvidenceAgentBench uses 65 clinical questions from recent Cochrane reviews to separate finding an existing synthesis from reconstructing evidence with the review hidden and tools restricted to its search date. Scores fall from 0.839–0.895 when reviews are discoverable to 0.320–0.570 in the restricted setting, where rankings also depend on the message budget. This is a useful evaluation critique: retrieval access, evidence certainty, and inference budget can change what an apparent agent score actually measures.",
+      "zh": "EvidenceAgentBench 使用近期 Cochrane 综述中的 65 个临床问题，区分找到现成综述的能力，与在隐藏综述、将工具限制到综述检索日期的条件下重建证据的能力。综述可检索时，得分为 0.839 至 0.895；受限条件下则降至 0.320 至 0.570，而且排名还取决于消息预算。这提供了一个有价值的评测反思：检索权限、证据确定性和推理预算，都可能改变 agent 分数实际衡量的内容。",
+      "tags": [
+        "LLM agents",
+        "evaluation",
+        "benchmarks",
+        "inference budget"
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-02T00:21:58.010Z"
+}
