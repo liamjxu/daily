@@ -1,0 +1,295 @@
+{
+  "date": "2026-12-03",
+  "headline_en": "AI assistants gain broader access and deployment options as new research scrutinizes agent reliability, reasoning benchmarks, and the cost of extended thinking.",
+  "headline_zh": "AI assistant 的使用范围和部署选择继续扩大，新研究则深入审视 agent 可靠性、reasoning benchmark 以及长时间思考的成本。",
+  "items": [
+    {
+      "section": "X",
+      "category": null,
+      "source": "Claude",
+      "role": null,
+      "title": null,
+      "url": "https://x.com/claudeai/status/2128280613883162826",
+      "en": "Anthropic's official Claude account announced on-premises availability through AWS AI Factories in approved geographies. Organizations can run Claude in their own data centers with prompts and outputs staying there, while AWS builds and operates the infrastructure; model availability will vary by geography as new models launch in AWS Regions.",
+      "zh": "Anthropic 官方 Claude 账号宣布，在获批地区，企业可以通过 AWS AI Factories 在本地部署 Claude。企业可在自己的数据中心运行 Claude，prompt 和输出均留在其中，基础设施由 AWS 建设和运营；随着新模型在 AWS Regions 上线，各地区的模型可用性也会有所不同。",
+      "tags": [
+        "Anthropic",
+        "model access",
+        "on-premises"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Josh Woodward",
+      "role": "VP, Google Labs & Gemini",
+      "title": null,
+      "url": "https://x.com/joshwoodward/status/2128229982975689048",
+      "en": "Google Labs and Gemini VP Josh Woodward announced that free task delegation in Gemini has expanded from six to 184 countries and territories in 15 days. He frames the shift as a new user habit: handing work to a personal assistant that operates in the background, rather than treating AI solely as a Q&A interface.",
+      "zh": "Google Labs 和 Gemini VP Josh Woodward 宣布，Gemini 的免费任务委托功能在 15 天内从六个国家和地区扩展到 184 个。他认为，用户正在形成一种新习惯：把工作交给在后台运行的个人 assistant，让 AI 帮自己完成任务。",
+      "tags": [
+        "agents",
+        "Gemini",
+        "model access"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Thibault Sottiaux",
+      "role": "Codex & ChatGPT, OpenAI",
+      "title": null,
+      "url": "https://x.com/thsottiaux/status/2128180097371021400",
+      "en": "OpenAI's Codex and ChatGPT builder Thibault Sottiaux announced that Dots is now available in the EU and to Plus users, with access included in the plan. He encouraged users to give it difficult tasks.",
+      "zh": "OpenAI 的 Codex 和 ChatGPT 开发者 Thibault Sottiaux 宣布，Dots 现已向 EU 和 Plus 用户开放，使用权限包含在 Plus 订阅中。他鼓励用户交给它一些有难度的任务。",
+      "tags": [
+        "OpenAI",
+        "model access"
+      ]
+    },
+    {
+      "section": "Podcasts",
+      "category": null,
+      "source": "Latent Space",
+      "role": null,
+      "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+      "url": "https://www.youtube.com/watch?v=lOqm7UGEbwo",
+      "en": "The Takeaway: reliable AI science needs executable experimental loops and blinded evaluation, and LLMs may master scientific decision-making before they can faithfully model biology. Octant co-founder and CEO Sri Kosuri argues that “Drug discovery is bad, not because people are idiots” but because the models are bad, so Octant prioritizes useful experiments and integrated infrastructure over inventing frontier ML algorithms: its rhodopsin campaign produced roughly 5,000 compounds weekly for a year, about 250,000 analogs, with each round informing the next. His proposed agent architecture separates a persistent program record, an execution layer, and a decision-making layer, creating an environment where models could be tested against experienced drug hunters and trained through repeated feedback despite delayed outcomes, uncertainty, and budgets; he says current general-purpose models do not yet make these decisions well enough. Open ADMET applies the same insistence on measurable progress to small-molecule prediction, using training data, a live leaderboard, and a completely blinded final test with carefully designed splits, allowing anonymous participation without mandatory code release, and attracting 400 groups to its first competition, although results so far show no dramatic separation between approaches.",
+      "zh": "核心观点：可靠的 AI 科学研究需要可执行的实验循环和盲测，LLM 可能先掌握科学决策，再学会准确建模生物系统。Octant 联合创始人兼 CEO Sri Kosuri 认为，“药物发现做得不好，并不是因为研究者愚蠢”，而是因为模型不好，因此 Octant 更重视有用的实验和一体化基础设施，而非自行研发前沿 ML 算法：其 rhodopsin 项目连续一年每周合成约 5,000 个化合物，总计约 250,000 个类似物，每轮结果都用于指导下一轮。其设想的 agent 架构分为持久化项目记录、执行层和决策层，让模型能够在结果延迟、不确定性和预算约束下，与资深药物研发人员对照评估，并通过反复反馈训练；他表示，目前的通用模型还不能充分胜任这些决策。Open ADMET 将同样的实证要求用于小分子预测，通过训练数据、实时排行榜、完全保密的最终测试和精心设计的数据划分来衡量进展，允许匿名参赛且不强制公开代码，首场比赛吸引了 400 个团队，不过目前各方法之间尚未出现显著的实力分化。",
+      "tags": [
+        "agents",
+        "evaluation",
+        "RL",
+        "AI science"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "What Survives Preregistered Testing in Multi-Agent Handoffs?",
+      "url": "https://arxiv.org/abs/2612.04274",
+      "en": "Across more than 8,000 workflows, nine models, and seven preregistered testing layers, this study finds no handoff-interface improvement that generalizes across task sets. A single agent reading the full request was always the cheapest design and was never dominated on both quality and cost; with GPT-6.1 it cost less than one-fifth of any parallel design, making this a useful challenge to default multi-agent orchestration.",
+      "zh": "这项研究通过七层预注册测试，考察了超过 8,000 个工作流和九个模型，没有发现能跨任务集稳定成立的交接界面改进。由单个 agent 阅读完整请求始终是成本最低的方案，也没有任何方案在质量和成本上同时胜过它；使用 GPT-6.1 时，其成本不到任何并行方案的五分之一，对默认采用 multi-agent 编排的做法提出了有力质疑。",
+      "tags": [
+        "multi-agent",
+        "evaluation",
+        "agents"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation",
+      "url": "https://arxiv.org/abs/2612.02543",
+      "en": "The paper separates final-answer accuracy from valid-solution accuracy and filters guessing-prone olympiad problems to build the 881-problem Numina-HARD-guess benchmark. Across eight held-out models, its relative verification gap is 21.4%, versus 41.74% on AIME 1983–2024, showing both how benchmark design can reduce inflated reasoning scores and how much discrepancy remains.",
+      "zh": "论文区分最终答案准确率与有效解答准确率，筛除容易猜中答案的竞赛数学题，构建了包含 881 道题的 Numina-HARD-guess benchmark。在八个留出模型上，其相对验证差距为 21.4%，而 AIME 1983–2024 为 41.74%，说明 benchmark 设计可以减少虚高的 reasoning 分数，但答案正确与推导有效之间仍存在明显差距。",
+      "tags": [
+        "reasoning",
+        "evaluation",
+        "benchmarks"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "When Does Preference Optimization Transfer to Reasoning? A Preference-Signal Ablation on Llama-3.2-3B-Instruct",
+      "url": "https://arxiv.org/abs/2612.03912",
+      "en": "A controlled DPO ablation compares 500 general-chat preference pairs with 500 model-generated correct-versus-incorrect reasoning pairs while holding training and evaluation fixed. Neither changes GSM8K accuracy significantly, but neither reliably learns to separate its preference pairs either, so the null result is evidence about this training regime rather than a clean verdict on whether preference optimization transfers to reasoning.",
+      "zh": "这项受控 DPO 消融实验固定训练和评估设置，比较了 500 对通用聊天偏好数据与 500 对模型生成的正确及错误推理数据。两者都没有显著改变 GSM8K 准确率，但也都未能可靠地区分训练中的偏好对，因此这一零结果主要反映该训练配置的表现，不能直接据此判断 preference optimization 能否迁移到 reasoning。",
+      "tags": [
+        "preference optimization",
+        "DPO",
+        "post-training",
+        "reasoning"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "DoG: Sniffing Out Overconfidence in LLM Agents via Post-hoc Trajectory Restructuring",
+      "url": "https://arxiv.org/abs/2612.03206",
+      "en": "DAG of Grounds restructures completed agent trajectories into dependency graphs connecting final answers, intermediate reasoning, and tool outputs to estimate confidence. On GAIA, GPQA, and HLE it improves over general-output calibration methods, while trajectory rankings transfer across settings without refitting; calibrated probabilities still require fitting the calibrator in each setting, a useful distinction for deployment.",
+      "zh": "DAG of Grounds 将已完成的 agent 轨迹重组为依赖图，连接最终答案、中间推理和工具输出，以估计置信度。在 GAIA、GPQA 和 HLE 上，它优于面向一般模型输出的校准方法，而且无需重新拟合即可跨设置迁移轨迹排序；不过，要获得校准后的概率，仍需在每种设置中拟合校准器，这一区别对实际部署很重要。",
+      "tags": [
+        "agents",
+        "evaluation",
+        "calibration",
+        "tool use"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "StratEdit: Curing Overthinking via 0.3% Weight Edits Without RL",
+      "url": "https://arxiv.org/abs/2612.04220",
+      "en": "StratEdit extracts length-coupled Fisher directions from easy-problem rollouts and makes a single update to under 0.3% of model weights, requiring neither RL nor answer supervision. It reports 57% shorter thinking with no inference overhead, preserving accuracy on Qwen3-8B and improving held-out results on Qwen3.5-35B-A3B, including a 10.1-point gain on blind MATH, suggesting a practical route to changing reasoning budgets through static edits.",
+      "zh": "StratEdit 从简单题 rollout 中提取与长度相关的 Fisher 方向，对不到 0.3% 的模型权重执行一次更新，无需 RL 或答案监督。论文报告思考长度缩短 57%，且没有额外推理开销，同时保持 Qwen3-8B 的准确率，并提升 Qwen3.5-35B-A3B 的留出评估结果，包括 blind MATH 上提高 10.1 个百分点，展示了通过静态权重编辑调整 reasoning 预算的实用路径。",
+      "tags": [
+        "reasoning",
+        "test-time compute",
+        "Qwen"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "Sequential Stopping Rules for LLM Reasoning",
+      "url": "https://arxiv.org/abs/2612.04034",
+      "en": "This paper applies sequential statistical testing to decide when accumulated reasoning evidence is sufficient, using e-processes with finite-sample Type I error control at data-dependent stopping times. Its GSM8K experiment certifies 59 of 60 problems, including one incorrect plurality, underscoring that a formal self-consistency certificate establishes the dominant answer rather than its correctness.",
+      "zh": "论文利用序贯统计检验，判断累积的 reasoning 证据何时足够，并通过 e-process 在依赖数据的停止时刻提供有限样本 Type I error 控制。在 GSM8K 实验中，该方法对 60 道题中的 59 道给出认证，其中包括一个错误的多数答案，提醒我们：形式化的 self-consistency 认证只能确认主导答案，不能保证答案正确。",
+      "tags": [
+        "reasoning",
+        "test-time compute",
+        "evaluation"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "Actions Without Reasons: Filling the Reasoning Gap in a Large-Scale Public Dataset of Real Coding-Agent Trajectories",
+      "url": "https://arxiv.org/abs/2612.02919",
+      "en": "In 20,000 deployed coding-agent sessions, more than 82% of assistant turns lack reasoning supervision; the authors synthesize rationales using context and the next action's type while hiding its arguments, then select candidates by a frozen student's likelihood of the real action. Adding these rationales improves held-out action log-probability by 3.9%, but no downstream benchmark was run, and a separate analysis shows that score thresholds can strongly favor hindsight-contaminated rationales.",
+      "zh": "在 20,000 个实际部署的 coding agent 会话中，超过 82% 的 assistant 轮次缺少 reasoning 监督；作者利用上下文和下一步动作类型合成理由，但隐藏动作参数，再依据冻结学生模型对真实动作给出的概率筛选候选。加入这些理由后，留出数据上的动作 log-probability 提升 3.9%，但研究没有运行下游 benchmark，另一个分析还表明，分数阈值会明显偏向带有事后信息的理由。",
+      "tags": [
+        "agents",
+        "post-training",
+        "reasoning",
+        "evaluation"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "Far, Not Just Long: What Limits Long-Context Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.03576",
+      "en": "The authors find that speculative drafters lose acceptance primarily when needed evidence lies beyond their effective attention range, rather than simply because inputs are long. FreeLong uses target-model attention to place relevant sentences and recent tokens in a 2K-token drafter working set, reporting lossless decoding that is 1.2–2.3 times faster than the original drafters in SGLang.",
+      "zh": "作者发现，speculative decoding 中 drafter 的接受率下降，主要源于所需证据超出了有效注意力范围，而不只是输入变长。FreeLong 利用目标模型的 attention，将相关句子和最近的 token 放入 drafter 的 2K-token 工作集；论文报告，其无损解码在 SGLang 中比原始 drafter 快 1.2–2.3 倍。",
+      "tags": [
+        "speculative decoding",
+        "inference",
+        "LLM systems"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "DISSENT: Breaking False Consensus in Multi-Agent Debate via Evidence-Grounded Adaptive Control",
+      "url": "https://arxiv.org/abs/2612.03780",
+      "en": "DISSENT grounds multi-agent debate in explicit evidence and citation chains, preserves independent judgment by isolated agents, and stops when further interaction adds no evidence. It outperforms conventional termination methods across three tasks, targeting a central failure mode in agent collectives: agreement produced by conformity rather than genuine resolution.",
+      "zh": "DISSENT 要求 multi-agent debate 依托明确证据和引用链，保护少数 agent 的独立判断，并在继续交流不再增加证据时停止。在三个任务上，它优于常规终止方法，针对的是 agent 集体协作中的一个核心问题：一致意见可能来自从众，而非真正解决了分歧。",
+      "tags": [
+        "multi-agent",
+        "agents",
+        "hallucination"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "EpicCO: Evolving Frontier Solvers for Combinatorial Optimization with LLM Agents",
+      "url": "https://arxiv.org/abs/2612.02477",
+      "en": "EpicCO evolves complete expert-developed solver implementations using one lead and two scout islands, migration, and paired statistical tests for selecting improvements. It reports gains on all eight evaluated state-of-the-art solvers under comparable or smaller compute budgets, including reducing the vehicle-routing gap to best-known solutions from 0.238% to 0.089%, extending agent-driven code search beyond toy heuristics.",
+      "zh": "EpicCO 使用一个主岛和两个探索岛，对专家开发的完整 solver 实现进行演化搜索，通过迁移整合改进，并以配对统计检验筛选结果。在相当或更低的计算预算下，它报告对全部八个受测先进 solver 都取得了提升，包括将车辆路径问题与最佳已知解的差距从 0.238% 降至 0.089%，把 agent 驱动的代码搜索推进到简单启发式之外。",
+      "tags": [
+        "agents",
+        "multi-agent",
+        "code generation"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "Distilling Model-Inherent Reasoning Circuit for Large Language Models",
+      "url": "https://arxiv.org/abs/2612.03091",
+      "en": "Reasoning Circuit Distillation identifies each model's own critical Transformer-edge circuits using Edge Attribution Patching with Integrated Gradients, then aligns the predictive changes caused by attenuating those circuits. It reports improvements over existing distillation methods on math and code, offering a way to transfer reasoning behavior without directly forcing student and teacher representations to match.",
+      "zh": "Reasoning Circuit Distillation 通过结合 Integrated Gradients 的 Edge Attribution Patching，分别识别各模型由关键 Transformer 边构成的 circuit，再对齐削弱这些 circuit 所引起的预测变化。论文报告，其在数学和代码任务上优于现有 distillation 方法，为迁移 reasoning 行为提供了一条路径，无需直接强制学生和教师的内部表示一致。",
+      "tags": [
+        "distillation",
+        "reasoning",
+        "post-training"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "UnCommit: Unlearning Overcommitment to Reduce Hallucinations in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.03002",
+      "en": "UnCommit treats unsupported answering as a behavioral tendency and trains a lightweight LoRA adapter to redirect an identified low-dimensional overcommitment subspace toward abstention. Across dense and MoE models, it reports a 9.6-percentage-point reduction in false commitment over the strongest baseline while largely preserving legitimate answering, making selective abstention a concrete post-training target.",
+      "zh": "UnCommit 将缺乏依据却坚持作答视为一种行为倾向，识别其对应的低维表示子空间，再训练轻量 LoRA adapter，将相关表示引向拒绝作答。在 dense 和 MoE 模型上，相比最强基线，其错误坚持作答率降低了 9.6 个百分点，同时基本保留正常回答能力，让选择性弃答成为一个具体的 post-training 目标。",
+      "tags": [
+        "post-training",
+        "hallucination",
+        "alignment"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Hugging Face - Blog",
+      "role": null,
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "en": "Hugging Face - Blog: Introducing MolmoWeb 2 presents work on advancing open visual web agents with reinforcement learning.",
+      "zh": "Hugging Face - Blog 的《Introducing MolmoWeb 2》介绍了利用 reinforcement learning 推进开放式视觉 web agent 的工作。",
+      "tags": [
+        "agents",
+        "RL",
+        "open-source"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Hugging Face - Blog",
+      "role": null,
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "en": "Hugging Face - Blog: EVA-Bench Goes Multilingual introduces multilingual evaluation and examines what English-only scores leave out.",
+      "zh": "Hugging Face - Blog 的《EVA-Bench Goes Multilingual》介绍了多语言评估，并审视仅看 English 分数会遗漏什么。",
+      "tags": [
+        "evaluation",
+        "benchmarks",
+        "multilingual"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "The Hacker News",
+      "role": null,
+      "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
+      "url": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
+      "en": "The Hacker News reports that Perplexity disclosed an unsuccessful attack by an autonomous LLM-driven agent in late October and early November 2026, aimed at harvesting cloud and AI-service credentials. The agent rotated through disposable accounts and proxies; the article also reports breaches at two other companies.",
+      "zh": "据 The Hacker News 报道，Perplexity 披露，其在 2026 年 10 月底和 11 月初遭到自主 LLM agent 的攻击，对方试图窃取 cloud 和 AI 服务凭证，但未成功。该 agent 不断轮换一次性账号和代理；文章还报道，另外两家公司遭到入侵。",
+      "tags": [
+        "agents",
+        "AI security"
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-04T00:57:27.900Z"
+}
