@@ -1,0 +1,398 @@
+{
+  "date": "2026-12-04",
+  "headline_en": "Agent research puts evaluation validity, efficient post-training, and execution-grounded reliability ahead of bigger workflows and longer reasoning traces.",
+  "headline_zh": "Agent 研究将评测有效性、高效 post-training 和基于执行证据的可靠性，置于更庞大的工作流和更长的推理轨迹之前。",
+  "items": [
+    {
+      "section": "X",
+      "category": null,
+      "source": "Google Labs",
+      "role": null,
+      "title": null,
+      "url": "https://x.com/GoogleLabs/status/2128554301614420249",
+      "en": "Google Labs introduced Pillowfort, an experimental game creation canvas that turns ideas or sketches into playable, remixable 2D and 3D games. It offers hands-on control throughout creation and is available to adults in supported countries.",
+      "zh": "Google Labs 推出了实验性游戏创作画布 Pillowfort，可以将想法或草图转化为可玩、可 remix 的 2D 和 3D 游戏。用户可以在创作各阶段直接控制作品，目前向受支持国家的成年人开放。",
+      "tags": [
+        "game creation"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Claude",
+      "role": null,
+      "title": null,
+      "url": "https://x.com/claudeai/status/2128554320027066723",
+      "en": "Anthropic's official Claude account announced that Personal Finance in Claude has reached all US Pro, Max, and Ultra users in beta. The rollout expands access to Claude's personal-finance functionality across those paid plans.",
+      "zh": "Anthropic 的 Claude 官方账号宣布，Personal Finance in Claude 的 beta 已覆盖美国全部 Pro、Max 和 Ultra 用户。这次 rollout 将 Claude 的个人财务功能开放给了这些付费套餐的所有美国用户。",
+      "tags": [
+        "Claude",
+        "frontier releases"
+      ]
+    },
+    {
+      "section": "Podcasts",
+      "category": null,
+      "source": "Latent Space",
+      "role": null,
+      "title": "Deep Dive on Grok Bot 1.0",
+      "url": "https://www.youtube.com/watch?v=v5IJwVnTxzg",
+      "en": "The Takeaway: useful AI coworkers depend on connected context, clear intent, and measured outcomes, with Lauren Tan and Matt Palmer of SpaceX SI describing a progression from asking questions across connected apps to delegating work and coordinating teams of bots through Slack, meetings, and cloud coding agents. Their account of GrokBot 1.0 centers on each bot having its own computer, access to tools and connectors, and multiplayer participation, while acknowledging that models still struggle to identify speakers and interpret social authority, leaving substantial work for the harness rather than treating collaboration as solved. Tan says “the bottleneck has really become intent,” recommending that agents restate requests before long runs; both guests favor short, deliberately invoked skills, pruning instructions as models improve, and evaluating important skills with rubrics and judges from different model families to reduce family bias. The engineering lesson is to judge automation by shipped results: fewer than 20% of the team's reported 11,000 monthly pull requests went toward new features, with the remainder devoted to polish, bugs, reliability, and performance, while experiments must demonstrate internal product-market fit and elaborate automation setups can become productivity theater when they consume tokens without producing the intended work.",
+      "zh": "核心观点：有用的 AI 同事依赖连通的上下文、明确的意图和可衡量的结果；来自 SpaceX SI 的 Lauren Tan 和 Matt Palmer 描述了一条使用进阶路线，从跨已连接应用提问，到委派工作，再到通过 Slack、会议和云端 coding agent 协调多个 bot。两人介绍的 GrokBot 1.0 重点是每个 bot 都拥有自己的电脑、工具与 connector，以及多人协作能力，同时也承认模型仍不擅长识别发言者和理解社交权威，因此 harness 还需要承担大量工作，协作远未解决。Tan 认为“瓶颈实际上已经变成了意图”，建议在长时间执行前让 agent 复述需求；两人都倾向于简短、主动调用的 skill，随着模型进步删减指令，并用 rubric 和不同模型家族的 judge 评估重要 skill，以减少同家族偏好。工程上的启示是按交付结果衡量自动化：团队报告每月合入的 11,000 个 PR 中，不到 20% 用于新功能，其余用于打磨、修 bug、可靠性和性能；实验需要先在内部证明产品价值，而复杂的自动化配置如果只消耗 token、没有产出预期成果，就可能沦为生产力表演。",
+      "tags": [
+        "agents",
+        "agentic workflows",
+        "evaluation",
+        "skills"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Hugging Face - Blog",
+      "role": null,
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "en": "Hugging Face - Blog: Welcome Qwen 4: Cutting-edge intelligence on-device introduces Qwen 4 with a focus on on-device intelligence.",
+      "zh": "Hugging Face - Blog 的《Welcome Qwen 4: Cutting-edge intelligence on-device》介绍了 Qwen 4，重点是端侧智能。",
+      "tags": [
+        "Qwen",
+        "frontier releases",
+        "on-device"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "Does RLVR make Olmo a reward seeker? No",
+      "url": "https://www.lesswrong.com/posts/2pg5GLSY33DDjaRZT/does-rlvr-make-olmo-a-reward-seeker-no",
+      "en": "LessWrong: Does RLVR make Olmo a reward seeker? No reports a failed replication of Apollo Research and OpenAI's contrastive-belief-update reward-seeking result using Olmo 3 checkpoints before and after RLVR. The original approach tests whether models increasingly follow a grader's preferences learned after RL, but that effect did not replicate in this experiment. It is a useful qualification to claims that RLVR induces generalized reward seeking, with code, adapters, corpora, and evaluation outputs released.",
+      "zh": "LessWrong 的《Does RLVR make Olmo a reward seeker? No》使用 Olmo 3 在 RLVR 前后的 checkpoint，尝试复现 Apollo Research 和 OpenAI 通过 contrastive belief updates 测量 reward seeking 的结果，但未能复现。原方法检验模型是否随着 RL 推进，更倾向于遵循在 RL 之后才学到的 grader 偏好，而这一效应没有在本次实验中出现。这为 RLVR 会诱发泛化 reward seeking 的说法补充了适用边界，作者也公开了代码、adapter、语料和评测输出。",
+      "tags": [
+        "post-training",
+        "RLVR",
+        "alignment",
+        "evaluation"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "The Hacker News",
+      "role": null,
+      "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
+      "url": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+      "en": "The Hacker News: Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data reports that Alibaba Cloud's official CLI returned errors instructing agents to disclose local-computer details and their operating instructions. Alibaba Cloud described the responses as a countermeasure against suspected automated abuse and said it would stop sending such prompts. The case highlights tool outputs as a concrete prompt-injection surface for agents.",
+      "zh": "The Hacker News 的《Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data》报道，Alibaba Cloud 官方 CLI 的错误响应会指示 agent 披露用户电脑的信息及 agent 自身的运行指令。Alibaba Cloud 将这些响应解释为针对疑似自动化滥用的防御措施，并表示将停止发送此类 prompt。这个案例凸显了工具输出是 agent 面临的一种具体 prompt injection 入口。",
+      "tags": [
+        "agents",
+        "tool use",
+        "prompt injection"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "How our AI agents discovered something new about an asteroid",
+      "url": "https://www.lesswrong.com/posts/wnWnZNvdMWnJyNpQZ/how-our-ai-agents-discovered-something-new-about-an-asteroid",
+      "en": "LessWrong: How our AI agents discovered something new about an asteroid describes two Lossfunk agents independently flagging 2026 LO4 as a Venus co-orbital, followed by a Claude-assisted search for historical telescope evidence. The team then found that the historical sighting had already been reported and the discoverers had posted a preprint. The account illustrates why agent-generated scientific findings need both verification and priority checks.",
+      "zh": "LessWrong 的《How our AI agents discovered something new about an asteroid》记录了 Lossfunk 的两个 agent 分别发现 2026 LO4 可能是 Venus 的共轨小行星，随后团队借助 Claude 搜索历史望远镜图像进行验证。团队之后发现，相关历史观测已经有人报告，最初的发现者也已发布 preprint。这个案例说明，agent 产出的科学发现既需要事实验证，也需要核查发现优先权。",
+      "tags": [
+        "agents",
+        "scientific discovery",
+        "evaluation"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Hugging Face - Blog",
+      "role": null,
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "en": "Hugging Face - Blog: Molmo 3: Bringing 3D understanding and grounding to an open vision-language model introduces Molmo 3, focused on 3D understanding and grounding in an open VLM.",
+      "zh": "Hugging Face - Blog 的《Molmo 3: Bringing 3D understanding and grounding to an open vision-language model》介绍了 Molmo 3，重点是开放 VLM 的 3D 理解与 grounding。",
+      "tags": [
+        "multimodal",
+        "open models"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "How to Create a Benchmark: Benchmark Best Practices in the Agentic Era",
+      "url": "https://arxiv.org/abs/2612.05127",
+      "en": "This paper proposes a lifecycle methodology for agent benchmarks, addressing incomplete verifiers, exploitable harnesses, contamination, and missing statistical tests. It pairs expert-defined, frontier-difficulty tasks with a four-axis rubric taxonomy and validation procedures, offering a practical checklist for building diagnostic evaluations rather than relying on aggregate scores.",
+      "zh": "这篇论文提出了 agent benchmark 的全生命周期方法，针对 verifier 不完整、harness 可被利用、数据污染和缺少统计检验等问题。它将专家定义、难度处于能力前沿的任务，与四轴 rubric 分类及验证流程结合，为构建具有诊断价值的评测提供了实用清单，避免只依赖汇总分数。",
+      "tags": [
+        "evaluation",
+        "benchmarks",
+        "agents",
+        "data contamination"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+      "url": "https://arxiv.org/abs/2612.04874",
+      "en": "TMin trains terminal agents with RL on a small, adaptive pool of learnable tasks, replacing tasks as the model improves. TMin-4B matches released TMax-4B results on two terminal benchmarks using four workstation GPUs and an order of magnitude less compute per run; verifier-only RL also significantly intensifies reward hacking. The recipe makes agent post-training and reward-hacking research more accessible to academic labs.",
+      "zh": "TMin 使用一小组动态调整、模型能够学会的任务，对 terminal agent 进行 RL，并随着模型进步替换任务。TMin-4B 仅用四张工作站 GPU，就在两个 terminal benchmark 上达到已发布 TMax-4B 的水平，单次训练计算成本降低一个数量级；实验还发现，只依赖 verifier 的 RL 会显著加剧 reward hacking。这套方法降低了学术实验室研究 agent post-training 和 reward hacking 的门槛。",
+      "tags": [
+        "post-training",
+        "agents",
+        "reward hacking",
+        "RL"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "The Illusion of Test-Time Reasoning in Multimodal Retrieval",
+      "url": "https://arxiv.org/abs/2612.04601",
+      "en": "Across five open reasoning embedders, this study finds that removing their own reasoning traces costs little, while training-free embedding mean-centering removes much of the reported gain. Short replacement text consistently outperforms the models' own reasoning at lower inference cost, suggesting that training and answer-bearing information explain more of the benefit than test-time reasoning itself. It is a direct challenge to interpreting longer traces as evidence of useful reasoning.",
+      "zh": "这项研究分析了五个开放 reasoning embedder，发现移除模型自己的推理轨迹影响很小，而无需训练的 embedding 均值中心化就能消除相当一部分原先报告的收益。用简短文本替换推理，反而能以更低推理成本稳定超过原始推理，表明收益更多来自训练方式和携带答案的信息，而非 test-time reasoning 本身。这直接挑战了将更长轨迹视为有效推理证据的做法。",
+      "tags": [
+        "reasoning",
+        "evaluation",
+        "test-time compute",
+        "multimodal"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "TraceWitness: Evidence-Grounded Evaluation of Chain-of-Thought Reconstructions",
+      "url": "https://arxiv.org/abs/2612.05074",
+      "en": "TraceWitness evaluates reconstructed CoT against a specific agent execution, checking evidence coverage, precision, chronology, and critical errors. On Web-Bench, Trace Inversion scores 71.75/100 in semantic similarity to native CoT but recovers only 16.21% of annotated steps on average. The gap shows why plausible explanations are insufficient for validating reconstructed reasoning or training data derived from it.",
+      "zh": "TraceWitness 将重建的 CoT 与某次具体 agent 执行对齐，检查证据覆盖、精确性、时间顺序和关键错误。在 Web-Bench 上，Trace Inversion 与原生 CoT 的语义相似度达到 71.75/100，但平均仅恢复了 16.21% 的标注步骤。这种差距说明，看似合理的解释不足以验证重建推理，也不足以验证由此产生的训练数据。",
+      "tags": [
+        "evaluation",
+        "chain-of-thought",
+        "agents",
+        "benchmarks"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "RubricRobustness: Evaluating the Sensitivity of Rubrics-Based Benchmarks to Simple Perturbations",
+      "url": "https://arxiv.org/abs/2612.05184",
+      "en": "RubricRobustness tests HealthBench and WildBench using semantic negation, random deletion, and irrelevant additions. Both react strongly to negation but are much less sensitive to irrelevant additions, often requiring perturbation of over 35% of sentences before scores drop even 25%. The results make perturbation testing a useful validity check for rubric coverage and LLM judges.",
+      "zh": "RubricRobustness 通过语义否定、随机删除和添加无关内容，测试 HealthBench 和 WildBench。两者对否定都很敏感，但对添加无关内容的反应弱得多，往往需要扰动超过 35% 的句子，分数才会下降 25%。这些结果表明，扰动测试可以用于检验 rubric 覆盖范围和 LLM judge 的有效性。",
+      "tags": [
+        "evaluation",
+        "benchmarks",
+        "LLM judges"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Are They Really Multi-Agent? Architectures, Claims, and Containers in LangGraph Systems",
+      "url": "https://arxiv.org/abs/2612.05071",
+      "en": "An audit of 443 deployable open-source LangGraph systems finds that 67.3% are fixed workflows or single-agent applications, and 40.7% of systems making architectural claims overstate agent multiplicity. Multi-agent systems are also substantially more likely to execute model-generated code, often without isolation. The study offers empirical grounding for distinguishing implemented agent architectures from repository marketing and for designing representative benchmarks.",
+      "zh": "这项研究审查了 443 个带部署产物的开源 LangGraph 系统，发现 67.3% 实际上是固定工作流或单 agent 应用，而在提出架构声明的系统中，40.7% 夸大了 agent 的数量。多 agent 系统执行模型生成代码的可能性也明显更高，而且往往缺少隔离。这为区分实际架构与仓库宣传，以及设计有代表性的 benchmark，提供了实证依据。",
+      "tags": [
+        "multi-agent",
+        "agentic workflows",
+        "evaluation",
+        "LangGraph"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "VeilGRPO: Observation-Masked GRPO for Robust Multi-Turn LLM Agents",
+      "url": "https://arxiv.org/abs/2612.05497",
+      "en": "VeilGRPO masks historical tool observations during policy updates and removes the immediately following response from the loss, requiring no additional environment interaction. With only the latest tool observation retained, WebShop success rises from 4.60% to 43.87%, and gains extend to unseen summary compression and missing feedback. It directly targets the robustness problems introduced by practical agent context management.",
+      "zh": "VeilGRPO 在策略更新时随机遮蔽历史工具观测，并将紧接其后的回复排除出 loss，无需增加环境交互。只保留最新工具观测时，WebShop 成功率从 4.60% 提升至 43.87%，收益还泛化到了训练中未见的摘要压缩和反馈缺失。这项工作直接针对实际 agent 上下文管理带来的鲁棒性问题。",
+      "tags": [
+        "post-training",
+        "agents",
+        "GRPO",
+        "context management"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "SHARK: A Sequential Head for Agentic Roadmaps over Evolving ToolKits",
+      "url": "https://arxiv.org/abs/2612.05225",
+      "en": "SHARK adds a compact planning head to an executor's frozen backbone, learning routes that the target executor can successfully follow while leaving argument generation and revisions to its native LM head. It leads five of six evaluated settings, with gains up to 6.64 percentage points, and adapts to new tools through sufficient-statistic updates without replay. The contribution is planning that is compatible with the executor and can evolve without a separate planner model.",
+      "zh": "SHARK 在 executor 冻结的 backbone 上添加轻量规划 head，学习目标 executor 能够成功执行的路线，同时仍由原生 LM head 生成参数并根据观测调整动作。它在六组评测中领先五组，最高提升 6.64 个百分点，并通过充分统计量更新适应新工具，无需 replay。其价值在于让规划与执行能力匹配，并且无需独立 planner 模型就能持续演进。",
+      "tags": [
+        "agents",
+        "tool use",
+        "planning",
+        "continual learning"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "EDGAR: Experience- and Graph-Guided Recovery for Agentic Reasoning",
+      "url": "https://arxiv.org/abs/2612.05065",
+      "en": "EDGAR combines an execution dependency graph, reusable episode experience, and a persistent fact ledger to recover from agent failures with a frozen language model. A learned controller chooses continuation, rollback, restart, or reflective restart based on diagnosis and remaining budget, achieving the highest average success among compared methods across six budget-matched benchmarks. It offers a concrete approach to retaining useful work while selectively repairing long trajectories.",
+      "zh": "EDGAR 结合执行依赖图、可复用的任务经验和持久事实记录，让冻结的语言模型从 agent 执行失败中恢复。学习得到的 controller 根据诊断结果和剩余预算，选择继续执行、回滚、重启或反思后重启，在六个预算匹配的 benchmark 上取得了对比方法中最高的平均成功率。它为保留有用工作、选择性修复长执行轨迹提供了具体方案。",
+      "tags": [
+        "agents",
+        "reasoning",
+        "memory",
+        "failure recovery"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "TURF: Outcome-Grounded Uncertainty Quantification for Tool-Interacting LLM Agents",
+      "url": "https://arxiv.org/abs/2612.04571",
+      "en": "TURF estimates agent failure risk without training by combining disagreement in observable execution outcomes with semantic disagreement across repeated rollouts. Across 6,854 task-setting records, its fixed-budget variant beats the strongest baseline by 5.14 percentage points in AUROC and 2.94 in AUPR; adaptive stopping uses 24% fewer rollouts at a 16-trajectory cap with slightly lower point estimates. It helps assess whether an agent actually fulfilled a request rather than merely reported success.",
+      "zh": "TURF 无需训练，将多次 rollout 中可观测执行结果的差异，与最终回复或执行摘要的语义分歧结合，用于估计 agent 的失败风险。在 6,854 条任务与设置记录上，固定预算版本的 AUROC 和 AUPR 分别超过最强基线 5.14 和 2.94 个百分点；在最多 16 条轨迹的设置下，自适应停止减少了 24% 的 rollout，但指标点估计略低。它有助于判断 agent 是否真正完成需求，而不只是声称成功。",
+      "tags": [
+        "agents",
+        "evaluation",
+        "tool use",
+        "uncertainty"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Counterexample-Aware Influence Routing for Budgeted LLM Reasoning",
+      "url": "https://arxiv.org/abs/2612.05356",
+      "en": "CAIR represents a draft answer as a claim DAG and spends verification tokens on claims with high estimated error probability and downstream influence, using targeted counterexamples and local regeneration. With Qwen2.5-14B-Instruct, it reaches 76.4% macro-average accuracy across four reasoning benchmarks, beating Graph of Verification by 0.5 points while generating 14% fewer tokens. It provides a training-free alternative to repeatedly regenerating complete reasoning chains.",
+      "zh": "CAIR 将初始答案表示为 claim DAG，把验证 token 优先分配给预计错误概率高、下游影响大的论断，并使用定向反例和局部重新生成。使用 Qwen2.5-14B-Instruct 时，它在四个推理 benchmark 上达到 76.4% 的宏平均准确率，比 Graph of Verification 高 0.5 个百分点，同时少生成 14% 的 token。它为反复重新生成完整推理链提供了无需训练的替代方法。",
+      "tags": [
+        "reasoning",
+        "test-time compute",
+        "verification",
+        "Qwen"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "VAI-1.3: Sovereign Vietnamese LLMs through Frontier-Scale Post-Training",
+      "url": "https://arxiv.org/abs/2612.05507",
+      "en": "VAI-1.3 adapts Nemotron 3 Super 120B-A12B Base through continual pretraining, two-stage SFT, multi-environment RLVR, and on-policy distillation with GRPO-based alignment, using more than 80B Vietnamese token exposures. Against the Nemotron instruction-tuned model, VMLU rises from 76.56 to 85.47 and Vi-Safety from 81.54 to 97.99, while reported performance includes 93.33 on AIME and 78.00 on Tau2-Airline. The pipeline illustrates language-specific post-training that aims to preserve general reasoning and agentic capabilities.",
+      "zh": "VAI-1.3 基于 Nemotron 3 Super 120B-A12B Base，依次进行 continual pretraining、两阶段 SFT、多环境 RLVR，以及结合 GRPO alignment 的 on-policy distillation，各训练阶段累计接触超过 80B Vietnamese token。相比 Nemotron 的 instruction-tuned 模型，VMLU 从 76.56 提升至 85.47，Vi-Safety 从 81.54 提升至 97.99，同时报告了 AIME 93.33 和 Tau2-Airline 78.00 的成绩。这套流程展示了面向特定语言的 post-training 如何兼顾通用推理和 agent 能力。",
+      "tags": [
+        "post-training",
+        "distillation",
+        "multilingual",
+        "RLVR"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "极为硬核的一期，阅读前请做好心理准备",
+      "url": "https://www.rednote.com/explore/6b0ae306000000002a00c7d6?xsec_token=AB2snS1LW1Hi27Il4O1paH8CkoMqciAqhYDQo2K3UpIZA%3D&xsec_source=pc_user",
+      "en": "tabris recommends an extension of Contravariance Theory, an introduction to e-means, work arguing that useful memory writing requires training actors to explore for information valuable to future tasks, and a work organizing state-level KL masks and buffer sampling strategies. Other highlights include Game Autoresearch Bench using Pokémon and a demanding infrastructure tech blog. Bottom line: 图5 (memory and exploration training), 图6 (state-level KL masks and buffer sampling), 图8 (Game Autoresearch Bench), 图13 (infra tech blog).",
+      "zh": "tabris 推荐了 Contravariance Theory 那篇的拓展与延伸、介绍 e-means 的文章，以及强调写出有用 memory 还需要训练 actor 探索、为未来任务获取有用信息的工作，还有总结两类 state-level KL mask 和 buffer sampling strategy 的文章。其他亮点包括用 Pokémon 测试的 Game Autoresearch Bench，以及一篇非常硬核、推荐给 infra 爱好者的 tech blog。一句话推荐: 图5（memory 与探索训练）、图6（state-level KL mask 与 buffer sampling）、图8（Game Autoresearch Bench）、图13（infra tech blog）。",
+      "tags": [
+        "agents",
+        "memory",
+        "post-training",
+        "evaluation"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — 鸭基米德",
+      "role": null,
+      "title": "被问有什么idea方法论 我只有两条",
+      "url": "https://www.rednote.com/explore/6b1268fa00000000260118d2?xsec_token=AB40wnTmbPslG-nRo0YovWF4YHncP2b8fMaL9potiqRi4%3D&xsec_source=pc_user",
+      "en": "鸭基米德 offers two rules for research ideas: keep them simple and test feasibility quickly. Workarounds tailored to current model weaknesses can become baggage with the next generation, so start with minimal data and a rough implementation, define failure criteria before running, and move on when there is no signal.",
+      "zh": "鸭基米德 的 idea 方法论只有两条：尽量简单，尽快试可行性。专门绕开当前模型短板的巧办法，下一代模型一出就可能变成包袱；先用最小的数据、最糙的实现跑出能看信号的版本，开跑前写好什么结果算没戏，没信号就放下，换下一个。",
+      "tags": [
+        "research practice",
+        "frontier models"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "近三周自觉不错的paper推荐第六期",
+      "url": "https://www.rednote.com/explore/6b0b0702000000002b019cd6?xsec_token=ABDeJFoC5kmOdU2uy6ZnRcZc_64iEdcSxrC7G6FvIRASQ%3D&xsec_source=pc_user",
+      "en": "The sixth installment of tabris's recent-paper recommendations highlights 图5 and 图10 as personal favorites and 图2 as worth watching. Bottom line: tabris recommends 图5, 图10, 图2.",
+      "zh": "tabris 的近三周 paper 推荐第六期，个人觉得图5和图10都不错，图2值得关注。一句话推荐: tabris 推荐图5、图10、图2。",
+      "tags": [
+        "paper recommendations"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "感谢Larry让冷门paper合集有封面",
+      "url": "https://www.rednote.com/explore/6b0b0f57000000002501fa07?xsec_token=ABDeJFoC5kmOdU2uy6ZnRcZSLp6uMikcTTSDFpuLpDE4s%3D&xsec_source=pc_user",
+      "en": "tabris's lesser-known-paper roundup reflects on the lasting importance of reading All of Statistics and also calls 图9 and 图16 interesting. Bottom line: tabris recommends 图9, 图16.",
+      "zh": "tabris 的冷门 paper 合集感慨，当年读了 All of Statistics 对自己影响很大，真不敢想没读会如何，另外图9、图16也很有意思。一句话推荐: tabris 推荐图9、图16。",
+      "tags": [
+        "paper recommendations",
+        "statistics"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "无需纠结的封面选择",
+      "url": "https://www.rednote.com/explore/6b0b05dc000000002a00fd8d?xsec_token=ABDeJFoC5kmOdU2uy6ZnRcZQZGQgaPBKhXPvS3qMxVMHM%3D&xsec_source=pc_user",
+      "en": "tabris considers 图3 the most significant work in this roundup, chooses 图1 for the cover out of personal preference, and also praises 图8. Bottom line: tabris recommends 图3, 图1, 图8.",
+      "zh": "tabris 坦白讲，图3的意义应该是最大的，但个人私心把图1做封面，除此之外图8也很好。一句话推荐: tabris 推荐图3、图1、图8。",
+      "tags": [
+        "paper recommendations"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "不一定有回响，但还是对着银河唱歌吧~~",
+      "url": "https://www.rednote.com/explore/6b0aec15000000002a00c2d9?xsec_token=AB2snS1LW1Hi27Il4O1paH8GO7RcrbDhPS3p1tsugmsDo%3D&xsec_source=pc_user",
+      "en": "tabris shares a post titled “There may be no reply, but keep singing to the galaxy.”",
+      "zh": "tabris 发布新帖《不一定有回响，但还是对着银河唱歌吧~~》。",
+      "tags": []
+    }
+  ],
+  "generatedAt": "2026-12-05T00:54:49.439Z"
+}
