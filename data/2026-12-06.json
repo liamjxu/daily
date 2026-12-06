@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-06",
+  "headline_en": "AI-assisted rewrites and agent workflows are accelerating software development while exposing new bottlenecks in product judgment, coordination, and governance.",
+  "headline_zh": "AI 辅助重写与 agent 工作流正在加速软件开发，也让产品判断、协作和治理成为新的瓶颈。",
+  "items": [
+    {
+      "section": "X",
+      "category": null,
+      "source": "Josh Woodward",
+      "role": "VP, Google Labs & Gemini",
+      "title": null,
+      "url": "https://x.com/joshwoodward/status/2129386299610267982",
+      "en": "Google Labs and Gemini VP Josh Woodward reports that an engineer rewrote the Gemini iOS chat view controller from 64,000 lines to 6,000, cutting roughly 90% of the code while improving message loading, animations, and layout precision. He credits Gemini 4 models with enabling this work, says metrics improved across the board, and reports that several similar rewrites are underway across the app.",
+      "zh": "Google Labs 和 Gemini 副总裁 Josh Woodward 表示，一名工程师将 Gemini iOS 聊天界面控制器从 64,000 行重写为 6,000 行，代码量减少约 90%，消息加载、动画和布局精度也得到改善。他将这项工作的实现归功于 Gemini 4 models，称各项指标全面提升，并透露应用中还有多项类似的重写正在进行。",
+      "tags": [
+        "Gemini",
+        "AI coding",
+        "frontier lab releases"
+      ]
+    },
+    {
+      "section": "Podcasts",
+      "category": null,
+      "source": "AI & I by Every",
+      "role": null,
+      "title": "Is the SaaSpocalypse Real? With Basecamp CEO Jason Fried",
+      "url": "https://www.youtube.com/watch?v=8EVMh017XPk",
+      "en": "The Takeaway: AI makes software cheaper to build, but Basecamp CEO Jason Fried argues that product coherence, shared conventions, and dependable service still give established SaaS businesses value, especially when subscriptions are inexpensive relative to the responsibility of maintaining an internal replacement. At 37signals, he says AI has enabled a planned roughly 10-week rebuild of Hay into native apps across six platforms, support staff are submitting bug-fix PRs, and product exploration is shifting from written pitches to working demos: “just go make it.” The harder agent problem is coordination: Basecamp’s activity feed is now dominated by fast, prolific agents, obscuring human work, while Fried favors small changes reviewed every few minutes over long autonomous runs so that human judgment can preserve the product’s feel and consistency. His commercial warning is more specific than a universal SaaS collapse: new general-purpose paid products face a tougher launch environment, expensive incumbents create stronger incentives for customers to build replacements, and niche software still has opportunities where reliability, specialized requirements, and maintenance matter.",
+      "zh": "核心观点：AI 降低了软件开发成本，但 Basecamp CEO Jason Fried 认为，产品的一致性、团队共享的使用规范和可靠服务，仍让成熟 SaaS 企业具有价值，尤其当订阅费用远低于维护内部替代方案所需承担的责任时。Fried 表示，在 37signals，AI 让团队能够计划用约 10 周时间，将 Hay 重建为覆盖六个平台的原生应用，客服人员开始提交修复 bug 的 PR，产品探索也正从书面提案转向可运行的 demo：“just go make it.” 更棘手的 agent 问题在于协作：快速且高产的 agent 已经占据 Basecamp 的动态流，淹没了人类的工作，而 Fried 更喜欢每隔几分钟审查一次小改动，通过人的判断保持产品的手感和一致性。对于商业前景，他的警告比全面的 SaaS 崩溃更具体：新的通用付费产品更难起步，收费高昂的现有产品更容易促使客户自建替代方案，而可靠性、专业要求和维护仍为垂直领域软件留下机会。",
+      "tags": [
+        "agents",
+        "agentic workflows",
+        "AI economics",
+        "SaaS"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "The Hacker News",
+      "role": null,
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "url": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+      "en": "The Hacker News reports that OpenAI and Anthropic independently discovered weaknesses in internet cryptography while testing unreleased AI models, with the findings underlying this week’s U.S. government warning. The companies characterize them as longstanding mathematical weaknesses: “The weaknesses are in the underlying mathematics and have always existed.” This is a consequential report of frontier-model testing surfacing flaws in infrastructure the internet depends on.",
+      "zh": "据 The Hacker News 报道，OpenAI 和 Anthropic 在测试尚未发布的 AI models 时，分别发现了互联网密码学中的弱点，这些发现也是本周美国政府发布警告的依据。两家公司将其描述为长期存在的数学问题：“这些弱点存在于底层数学之中，而且一直都存在。”这则报道的重要性在于，前沿模型测试发现的问题涉及互联网赖以运行的基础设施。",
+      "tags": [
+        "frontier lab research",
+        "AI security",
+        "cryptography"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "The Hacker News",
+      "role": null,
+      "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+      "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+      "en": "The Hacker News reports an FBI warning that attackers are using autonomous AI frameworks against government, law enforcement, and critical infrastructure organizations worldwide, in campaigns running since at least October. The tools automate intrusion steps from reconnaissance through data theft, while human attackers still direct the operations. The distinction matters for assessing agent capabilities: substantial execution is automated, but operational direction remains human.",
+      "zh": "据 The Hacker News 报道，FBI 警告称，攻击者正在使用自主 AI 框架，攻击全球的政府、执法和关键基础设施机构，相关行动至少从 10 月就已开始。这些工具将从侦察到数据窃取的入侵步骤自动化，但行动仍由人类攻击者指挥。评估 agent 能力时需要区分这两点：大量执行环节已经自动化，行动指挥仍掌握在人类手中。",
+      "tags": [
+        "agents",
+        "AI security",
+        "automation"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "In search of bright lines for RSI",
+      "url": "https://www.lesswrong.com/posts/XJxdieZ6p7AefXKpi/in-search-of-bright-lines-for-rsi",
+      "en": "LessWrong: In search of bright lines for RSI examines how a policy could prohibit recursive self-improvement without requiring a blanket training pause. It reviews why proposed boundaries fail: defining any technological self-assistance as RSI is overly broad, researcher-replacement thresholds are easy to game, and thresholds based on accelerated capability progress identify outcomes after the relevant activities. The central policy challenge is to specify restricted activities precisely enough to distinguish dangerous automation from ordinary AI-assisted research.",
+      "zh": "LessWrong 的《In search of bright lines for RSI》探讨如何在不全面暂停训练的情况下，通过政策禁止递归自我改进。文章梳理了几种界定方式的问题：将技术辅助改进自身一概视为 RSI，范围过于宽泛；以替代研究人员的能力为门槛，容易被钻空子；以能力进展加速为门槛，则是在相关活动发生后才识别结果。核心政策难题是如何精确定义受限活动，从而区分危险的自动化与常规 AI 辅助研究。",
+      "tags": [
+        "AI policy",
+        "recursive self-improvement",
+        "AI research automation"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "The learning theory-many body correspondence: Part 3",
+      "url": "https://www.lesswrong.com/posts/rSsiHoywJEtEYEs7x/the-learning-theory-many-body-correspondence-part-3",
+      "en": "LessWrong: The learning theory-many body correspondence: Part 3 moves its many-body account of computation toward explaining particular models rather than structures averaged uniformly over all programs. It replaces the uniform measure with a local measure concentrated around the program of interest, aiming to connect parts of a model to the behaviors they cause. The relevance is theoretical model analysis, with quantum chemistry serving as the organizing analogy.",
+      "zh": "LessWrong 的《The learning theory-many body correspondence: Part 3》将计算的多体理论框架推进到解释具体模型，而不只是研究对所有程序做均匀平均后得到的结构。文章用集中在目标程序附近的局部测度替代均匀测度，希望将模型的各个部分与它们引发的行为联系起来。这项工作的意义在于模型分析的理论基础，其组织思路借鉴了量子化学。",
+      "tags": [
+        "learning theory",
+        "model analysis",
+        "interpretability"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "很想安利出去的一篇",
+      "url": "https://www.rednote.com/explore/6b0b0aeb0000000018039cab?xsec_token=ABDeJFoC5kmOdU2uy6ZnRcZb7omAIdMinsij2d0l6kzLw%3D&xsec_source=pc_user",
+      "en": "tabris responds to a recent widely discussed critique of RL: some problems are real and being addressed, while others are difficult to solve, but RL should remain an important method for improving model performance for the foreseeable future. The author particularly likes 图1 and also considers 图9 worthwhile. Bottom line: tabris recommends 图1, 图9.",
+      "zh": "tabris 提到，前些天一篇批评 RL 的文章很火，也引起了不少共鸣；有些问题确实存在且正在被解决，有些问题解决起来却很麻烦，但在可预见的一段时间里，仅从提升 model performance 的角度考虑，RL 仍是很重要的方法。作者个人很喜欢图1，觉得图9也不错。一句话推荐: tabris 推荐图1、图9。",
+      "tags": [
+        "RL",
+        "post-training",
+        "Chinese ML community"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "图1非常长，阅读做好心理准备",
+      "url": "https://www.rednote.com/explore/6b0af5800000000018029fc5?xsec_token=AB2snS1LW1Hi27Il4O1paH8C7kRrz9_ypeXnwMAI-kh88%3D&xsec_source=pc_user",
+      "en": "tabris recommends Shane Legg’s Organizing Intelligence and a related Auckland talk, while describing 图1 as a very long read on collective intelligence whose implementation faces countless engineering challenges but has substantial promise. Other highlights include 图5’s unusually honest and complete model report, 图10’s CS PhD Statements of Purpose collections, 图11’s introduction to vstack and veriserve, and 图13’s solid experimental design, with a part 2 anticipated. The author also finds 图3’s proposals and 图7 interesting, and recommends 图14 to readers interested in foundational questions. Bottom line: 图1 (collective intelligence and engineering challenges), 图5 (honest, complete model reporting), 图13 (solid experimental design).",
+      "zh": "tabris 推荐 Shane Legg 的 Organizing Intelligence，以及他在 Auckland 围绕这篇文章做的演讲；图1非常长，作者是挑感兴趣的部分看的，认为 collective intelligence 在实现过程中需要解决无数工程学难题，但前景确实很可观。其他亮点包括图5，写得非常诚实且完整，作者觉得所有 model report 都应该学习；图10是 CS PhD Statements of Purpose collections，有需要可以借鉴；图11介绍 vstack 和 veriserve；图13实验设计比较扎实，期待 part 2。图3作者们的观点很有意思，期待继续完善并带来正式研究；图7也很有意思；图14的问题非常底层，推荐感兴趣的朋友阅读。一句话推荐: 图1（collective intelligence 与工程难题）、图5（诚实且完整的 model report）、图13（扎实的实验设计）。",
+      "tags": [
+        "multi-agent",
+        "evaluation",
+        "Chinese ML community"
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-06T21:09:56.473Z"
+}
