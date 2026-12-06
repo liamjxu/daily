@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-05",
+  "headline_en": "Frontier capability measurement and practical agent deployment put evaluation, monitorability, and organizational adoption in focus.",
+  "headline_zh": "前沿能力测量与 agent 的实际部署，让 evaluation、可监测性和组织采用成为焦点。",
+  "items": [
+    {
+      "section": "X",
+      "category": null,
+      "source": "Google Labs",
+      "role": null,
+      "title": null,
+      "url": "https://x.com/GoogleLabs/status/2128938416318677249",
+      "en": "Google Labs, Google's home for experimental AI tools, says Project Genie is available to Google AI Ultra subscribers. Google AI Pro members can join the waitlist, with more users being admitted.",
+      "zh": "Google 的实验性 AI 工具部门 Google Labs 表示，Google AI Ultra 订阅用户现已可以使用 Project Genie。Google AI Pro 用户可以加入候补名单，目前正有更多用户陆续获得访问权限。",
+      "tags": [
+        "Project Genie",
+        "model access"
+      ]
+    },
+    {
+      "section": "Podcasts",
+      "category": null,
+      "source": "Latent Space",
+      "role": null,
+      "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+      "url": "https://www.youtube.com/watch?v=KpqDOP3YoTo",
+      "en": "The Takeaway: enterprise AI succeeds when small engineering teams acquire tacit domain knowledge, prove improvements with task-specific evals, and fit automation into existing workflows, which Ode's Eddie Siegel and Hugh Wimberly describe as the core of their applied AI services business. Ode, formerly Fractional, became an independent joint venture with Anthropic and an investor consortium involving Blackstone and Hellman & Friedman; its strategy is to capture measurable business outcomes through fees, outcome-based pricing, or equity, while avoiding the hourly billing incentives that penalize faster delivery, although delayed measurement and changing project scope make outcome contracts difficult in practice. Their deployment examples include an agent that configures complex compliance software through internal APIs, replacing months of manual setup with a few half-hour working sessions, and medical-coding assistance that helps less experienced reviewers perform more like experts; keeping familiar interfaces and onboarding new employees can matter as much as model capability for adoption. Technically, they moved from tightly constrained pipelines to tool-using agents only when project evals favored the latter, summarize their platform philosophy as “The model is the platform,” and caution that legacy-system rewrites remain risky because undocumented business semantics cannot be recovered merely by generating replacement code, making domain understanding and stakeholder alignment persistent bottlenecks even as coding becomes cheaper.",
+      "zh": "核心结论：企业 AI 要取得成效，需要小型工程团队挖掘隐性的领域知识，用任务专属 evals 验证改进，并把自动化融入现有工作流程，Ode 的 Eddie Siegel 和 Hugh Wimberly 将这些视为其应用 AI 服务业务的核心。Ode 前身为 Fractional，如今是与 Anthropic 及涉及 Blackstone、Hellman & Friedman 的投资者联盟共同成立的独立合资公司；其策略是通过服务费、按成果付费或股权分享可量化的业务收益，避免按小时收费对提效形成的激励冲突，但成果衡量滞后和项目范围变化，也让这类合同在实践中难以执行。他们的部署案例包括通过内部 API 配置复杂合规软件的 agent，将数月的手工设置压缩为几轮半小时的操作，以及帮助经验较少的审核人员向专家水平靠拢的医疗编码辅助系统；保留熟悉的界面、让新员工从入职起使用工具，对采用效果的影响可能与模型能力同样大。在技术选择上，他们直到项目 evals 显示工具调用 agent 优于受限 pipeline 后才转向前者，并用“The model is the platform”概括其平台理念；他们同时提醒，旧系统重写仍有风险，因为生成替代代码并不能直接还原未被记录的业务语义，因此即使写代码越来越便宜，领域理解和利益相关方之间的共识仍是持续存在的瓶颈。",
+      "tags": [
+        "LLM agents",
+        "evaluation",
+        "AI economics",
+        "Anthropic"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Anthropic Research",
+      "role": null,
+      "title": "Measuring model capabilities for pacing the frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "en": "Anthropic Research: Measuring model capabilities for pacing the frontier shares Anthropic’s pretraining loss curve through Jared Kaplan and weighs the advantages and drawbacks of using loss to pace frontier AI. It addresses a central measurement question: how useful is pretraining loss as a guide to frontier development?",
+      "zh": "Anthropic Research 的《Measuring model capabilities for pacing the frontier》由 Jared Kaplan 分享 Anthropic 的 pretraining loss 曲线，并权衡用 loss 来调节前沿 AI 发展节奏的利弊。文章关注一个核心测量问题：pretraining loss 究竟能在多大程度上指导前沿模型的发展？",
+      "tags": [
+        "evaluation",
+        "Anthropic",
+        "pretraining"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "Hillclimbing perplexity is bad for chain-of-thought monitorability",
+      "url": "https://www.lesswrong.com/posts/ejgo6gdbGiZoyjqQZ/hillclimbing-perplexity-is-bad-for-chain-of-thought",
+      "en": "LessWrong: Hillclimbing perplexity is bad for chain-of-thought monitorability argues that better base-model perplexity reliably accompanies stronger capabilities without verbalized reasoning, weakening the coverage of chain-of-thought monitoring. The post also argues that architectural changes can increase these capabilities even if perplexity improvements stop, and calls on frontier labs to publish relationships between base-model perplexity and no-CoT task horizons. For evaluation and safety work, the implication is that visible reasoning traces may cover a shrinking share of what models can do.",
+      "zh": "LessWrong 的《Hillclimbing perplexity is bad for chain-of-thought monitorability》认为，base model 的 perplexity 改善，会稳定地伴随无需将推理表达出来的能力提升，从而削弱 chain-of-thought 监测的覆盖范围。文章还指出，即使 perplexity 不再改善，架构变化仍可能增强这类能力，并呼吁前沿实验室公开 base model perplexity 与 no-CoT 任务时间跨度之间的关系。对 evaluation 和 safety 工作而言，这意味着可见的推理轨迹可能只能覆盖模型能力中越来越小的一部分。",
+      "tags": [
+        "reasoning",
+        "evaluation",
+        "monitorability",
+        "alignment"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "RSI含量略高",
+      "url": "https://www.rednote.com/explore/6b0af0d100000000180287f9?xsec_token=AB2snS1LW1Hi27Il4O1paH8OHb3Rjib0gK0MmOAkfw-Nk%3D&xsec_source=pc_user",
+      "en": "tabris's RSI-heavy roundup highlights RSI-Infra Bench in 图8 and the Attention Latent Feedback blog in 图9, and recommends BEYOND STATE-WISE MIRROR DESCENT for more technical detail on 图4. The author strongly recommends 图1, praises 图3 as an exceptionally long and complete “everything you need to know” treatment, and considers 图12 essential reading for both agent and safety researchers. 图14 is described as long, comprehensive, and solid, while 图6 merits only a look. Bottom line: 图1 (strong author recommendation), 图3 (comprehensive treatment), 图8 (RSI-Infra Bench), 图12 (agent and safety relevance).",
+      "zh": "tabris 这期推荐合集 RSI 含量略高，图8介绍 RSI-Infra Bench，图9是 Attention Latent Feedback 的 blog；图4如果想看更多技术细节，建议读 BEYOND STATE-WISE MIRROR DESCENT。作者认为图1写得非常好，推荐找来读；图3确实是 everything you need to know，篇幅极长且极其完整；图12无论做 agent 还是做 safety 都应该看。图14很长、很全面，是一篇四平八稳、很规矩的好文章，图6看看就好。一句话推荐: 图1（作者强烈推荐）、图3（内容极其完整）、图8（RSI-Infra Bench）、图12（agent 和 safety 都应该看）。",
+      "tags": [
+        "LLM agents",
+        "evaluation",
+        "safety",
+        "RSI"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "写blog有助于提升研究的封面率~",
+      "url": "https://www.rednote.com/explore/6b0b0a310000000018039ac4?xsec_token=ABDeJFoC5kmOdU2uy6ZnRcZV7NVo591QUuQ5r81DAwXyQ%3D&xsec_source=pc_user",
+      "en": "tabris explains that choosing a roundup cover is difficult because it receives the most exposure, and selected 图1 partly because its author regularly writes blogs that tabris has read. The author's personal interests this time are 图7 and 图8. Bottom line: tabris recommends 图7, 图8.",
+      "zh": "tabris 说，每期选封面都很纠结，因为封面会获得最大的曝光量，选某篇就意味着对其他研究相对不公平。这期选择图1，是因为作者经常写 blog，而且其中很多自己都读过；个人对图7、图8感兴趣。一句话推荐: tabris 推荐图7、图8。",
+      "tags": [
+        "research communication"
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-06T01:58:57.829Z"
+}
