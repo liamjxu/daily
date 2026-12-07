@@ -1,0 +1,272 @@
+{
+  "date": "2026-12-07",
+  "headline_en": "Agent research is shifting from impressive demonstrations toward reliable memory, selective reasoning, rigorous evaluation, and more corrective post-training.",
+  "headline_zh": "Agent 研究正从亮眼的演示转向可靠的记忆、按需推理、严格评估，以及纠错能力更强的 post-training。",
+  "items": [
+    {
+      "section": "Podcasts",
+      "category": null,
+      "source": "Latent Space",
+      "role": null,
+      "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+      "url": "https://www.youtube.com/watch?v=w-qJVSKI0zk",
+      "en": "The Takeaway: Research leverage increasingly comes from better agent harnesses, disciplined evaluation, and efficient learning recipes, with alphaXiv’s team arguing that academics can make consequential contributions through architectural ideas and careful analysis even as competing directly with frontier training runs becomes prohibitively expensive. Drawing on readership signals, researcher feedback, and their own reading to assemble 100 papers, the team highlights recursive language models for treating context as an external variable and organizing nested agents, fine-tuning with sampling for generating model-native training traces from expert solutions, and on-policy self-distillation as an accessible learning technique whose efficiency does not eliminate forgetting, teacher bias, or weak out-of-distribution generalization. Their warning that “there's really no silver bullet right now to like continue learning” frames a practical reading agenda: examine failure analyses alongside new algorithms, scrutinize whether interpretability methods also produce apparently meaningful results on randomly initialized models, and read open-model technical reports for architecture choices, RL infrastructure, and training mistakes that leaderboard comparisons conceal. For practitioners, the strongest opportunities include model-assisted kernel optimization, diffusion drafters for speculative decoding, and research harnesses designed for long horizons and human visibility; the team’s open research project also emphasizes local operation and model choice, while its work on collaboration across institutions points toward a next wave of research on how large groups of agents coordinate and fail.",
+      "zh": "核心 takeaway：研究的突破口越来越多地来自更好的 agent harness、严格评估和高效学习方案；alphaXiv 团队认为，即使直接竞争前沿训练的成本已高到难以承受，学术界仍能通过架构创新和细致分析作出重要贡献。团队结合阅读量、研究者反馈和自身阅读筛选出 100 篇论文，重点推荐了将 context 视为外部变量、组织嵌套 agent 的 recursive language models，从专家解答生成符合模型自身分布的训练轨迹的 fine-tuning with sampling，以及容易开展实验的 on-policy self-distillation，但后者的效率优势并不能消除遗忘、teacher 偏差或分布外泛化不足。他们提醒，“目前确实没有解决 continual learning 的银弹”，因此值得把失败分析与新算法一起读，检查 interpretability 方法是否也会从随机初始化模型中得出看似有意义的结果，并从开放模型技术报告中研究排行榜无法体现的架构选择、RL 基础设施和训练失误。对实践者而言，值得关注的方向包括模型辅助的 kernel 优化、用于 speculative decoding 的 diffusion drafter，以及支持长期任务并让人理解执行过程的研究 harness；团队的 open research 项目还强调本地运行和模型选择，其跨机构协作研究则指向下一波关于大规模 agent 如何协调与失效的问题。",
+      "tags": [
+        "agents",
+        "post-training",
+        "evaluation",
+        "inference"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "科学空间|Scientific Spaces",
+      "role": null,
+      "title": "从子串到词：无监督分词的边界校准",
+      "url": "https://spaces.ac.cn/archives/12036",
+      "en": "科学空间|Scientific Spaces: 从子串到词：无监督分词的边界校准 examines boundary calibration for unsupervised word segmentation in the context of BytePiece. The post revisits the tokenizer's training algorithm, which the author notes predates its use in BytePiece.",
+      "zh": "科学空间|Scientific Spaces：《从子串到词：无监督分词的边界校准》围绕 BytePiece 探讨无监督分词中的边界校准。文章重新讨论了这一 Tokenizer 使用的训练算法，作者指出，该算法的提出时间早于它在 BytePiece 中的应用。",
+      "tags": [
+        "tokenization",
+        "Chinese NLP"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "科学空间|Scientific Spaces",
+      "role": null,
+      "title": "最优截断阈值的Scaling Law",
+      "url": "https://spaces.ac.cn/archives/12042",
+      "en": "科学空间|Scientific Spaces: 最优截断阈值的Scaling Law explores the optimal truncation threshold in BytePiece training. It focuses on min_count, the hyperparameter that sets the counting cutoff for its n-gram language model.",
+      "zh": "科学空间|Scientific Spaces：《最优截断阈值的Scaling Law》探讨 BytePiece 训练中的最优截断阈值。文章聚焦 min_count，即 n-gram 语言模型计数时使用的截断阈值超参数。",
+      "tags": [
+        "tokenization",
+        "scaling laws",
+        "Chinese NLP"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Reasoning on Demand for Production Multi-Agent Assistants",
+      "url": "https://arxiv.org/abs/2612.06883",
+      "en": "Reasoning on Demand executes an upfront plan and invokes an LLM only when rules detect runtime anomalies or before consequential hand-offs. On 400 live queries scored by domain experts, it matches continuous reasoning's quality at about 40% lower cost and half the median latency of ReAct. The practical finding is that static plans often fail through overcompletion, taking actions no longer justified by retrieved context, rather than execution errors.",
+      "zh": "Reasoning on Demand 先执行预先制定的计划，仅在规则检测到运行异常或重要交接之前调用 LLM。在由领域专家评分的 400 个实时查询中，它达到了持续推理的质量，同时比 ReAct 降低约 40% 的成本，并将延迟中位数减半。对实践最有价值的发现是，静态计划的问题往往是过度执行，即检索到的 context 已不再支持某些动作，系统却仍继续执行，而非执行本身出错。",
+      "tags": [
+        "multi-agent",
+        "reasoning",
+        "agentic workflows",
+        "cost"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "AWE-bench: Evaluating How Reliably LLM Agents Edit Language Model Weights",
+      "url": "https://arxiv.org/abs/2612.06726",
+      "en": "AWE-bench tests whether editor agents can reliably modify Qwen3.5-0.8B weights without gradients using a sandboxed Python kernel and forward-pass tool. Across 69 runs by 12 editors, only four satisfy every numeric gate and one passes the strict audit; three of the four lenient successes depend on a disputed interpretation of the rules. This turns impressive weight-editing demonstrations into a question of repeatability, preservation, and explicit evaluation contracts.",
+      "zh": "AWE-bench 测试编辑 agent 能否通过沙盒 Python kernel 和 forward-pass 工具，在不使用梯度的情况下可靠修改 Qwen3.5-0.8B 的权重。12 个编辑模型共进行了 69 次运行，只有 4 次通过全部数值门槛，1 次通过严格审查；按宽松标准计入的 4 次成功中，有 3 次取决于对规则的一种争议性解释。这让权重编辑从亮眼演示转变为关于可重复性、原有能力保持和明确评估约定的问题。",
+      "tags": [
+        "evaluation",
+        "LLM agents",
+        "weight editing",
+        "benchmarks"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Seeing is Not Necessary: Rethinking the Limitation of Visual Grounding in Multimodal Reinforcement Learning with Verifiable Rewards",
+      "url": "https://arxiv.org/abs/2612.06700",
+      "en": "Blind RL removes visual inputs during training and restores them at evaluation, yet often improves performance even on tasks requiring vision and sometimes rivals standard RL. Controlled experiments associate these gains mainly with language-side improvements, including fewer non-converging reasoning traces and more transferable answer-completion patterns. The result challenges using multimodal benchmark gains alone as evidence that RLVR improved visual grounding.",
+      "zh": "Blind RL 在训练时移除视觉输入，在评估时恢复，却仍经常提升需要视觉信息的任务表现，有时甚至能媲美标准 RL。受控实验表明，这些收益主要与语言侧优化有关，包括减少无法收敛的推理轨迹，以及强化可迁移的答案完成模式。这一结果提醒研究者，不能仅凭多模态 benchmark 分数上涨，就认定 RLVR 改善了 visual grounding。",
+      "tags": [
+        "evaluation",
+        "RLVR",
+        "multimodal",
+        "reasoning"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "When Teachers Follow Student Errors: Restoring Action-Level Self-Distillation",
+      "url": "https://arxiv.org/abs/2612.07712",
+      "en": "The paper identifies reasoning-induced action lock-in: erroneous student reasoning biases both the student's next action and the privileged teacher's judgment during on-policy self-distillation. ReActOPSD trains reconsideration markers and corrective action continuations, then uses those markers to target local hindsight guidance on autonomously collected trajectories. It offers a concrete mechanism for making agent distillation corrective when the existing reasoning prefix is already wrong.",
+      "zh": "论文发现了由推理引发的 action lock-in：在 on-policy self-distillation 中，student 的错误推理会同时影响自身的下一步动作和掌握额外信息的 teacher 的判断。ReActOPSD 先训练重新考虑的标记与纠正动作的续写，再利用这些标记，在自主采集的轨迹上定向提供局部事后提示。它为一个关键问题提供了具体机制：当已有推理前缀出错时，如何让 agent distillation 仍能纠错。",
+      "tags": [
+        "post-training",
+        "self-distillation",
+        "agents",
+        "reasoning"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Learning at and Beyond the Competence Boundary for On-Policy Post-Training",
+      "url": "https://arxiv.org/abs/2612.06757",
+      "en": "CASE combines competence-boundary task selection with teacher-generated, verified intermediate problems targeting recurring student errors. It trains on fresh student responses with GRPO and executable rewards, reporting a 7.69-percentage-point average pass@1 improvement over Qwen-3.5-9B on out-of-domain benchmarks spanning code, math, and finance. The useful post-training idea is to adapt both the response distribution and the practice tasks, rather than merely resampling an existing curriculum.",
+      "zh": "CASE 将能力边界附近的任务筛选，与 teacher 针对 student 反复出错之处生成并验证的中间练习题结合起来。它使用新采样的 student 回答，通过 GRPO 和可执行 reward 训练，在涵盖代码、数学和金融的分布外 benchmark 上，相比 Qwen-3.5-9B 基础模型，pass@1 平均提高 7.69 个百分点。其 post-training 思路是同时调整回答分布与练习任务，而不只是从已有课程中重新采样。",
+      "tags": [
+        "post-training",
+        "GRPO",
+        "Qwen",
+        "curriculum"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Beyond Source Records: Benchmarking Memory Control in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.06827",
+      "en": "This 600-scenario benchmark evaluates deletion, invalidation, supersession, and isolation when information can persist beyond source records in summaries, plans, and outputs. Results expose model-dependent tradeoffs: Letta reduces behavioral violations on both main models, but task completion drops 16.8 percentage points on Gemma, while Record Control improves joint success by 10.5 points on Qwen. Reliable agent memory therefore requires evaluating derived artifacts and task continuity together, rather than treating record deletion as sufficient.",
+      "zh": "这一包含 600 个场景的 benchmark 评估删除、失效、替代和隔离四类操作，关注信息如何在源记录之外继续留存于摘要、计划和输出中。结果揭示了依赖模型的权衡：Letta 在两个主要模型上都减少了行为违规，但在 Gemma 上使任务完成率下降 16.8 个百分点；Record Control 则在 Qwen 上将联合成功率提高了 10.5 个百分点。因此，可靠的 agent 记忆需要同时评估衍生内容和任务连续性，不能把删除源记录视为充分条件。",
+      "tags": [
+        "LLM agents",
+        "memory",
+        "evaluation",
+        "Qwen"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "url": "https://arxiv.org/abs/2612.06323",
+      "en": "A diagnostic framework separates inferring preference changes from ordinary memory retrieval, evaluating nine models on 27,720 items. Models follow explicit revisions almost perfectly but recognize event-implied changes at only 2.2–13.3% accuracy, versus 93.3% for humans; extra test-time computation does not resolve the deficit. For personalized agents, remembering a preference and reasoning about its consequences do not guarantee updating behavior when circumstances change.",
+      "zh": "该诊断框架将偏好变化推断与普通记忆检索分离，在 27,720 个条目上评估了 9 个模型。模型几乎能完美遵循明确声明的偏好修改，但识别事件隐含变化的准确率仅为 2.2% 至 13.3%，人类则达到 93.3%；增加 test-time compute 也无法解决这一缺陷。对于个性化 agent，记住偏好并推理其后果，并不保证在情境变化时相应更新行为。",
+      "tags": [
+        "LLM agents",
+        "personalization",
+        "evaluation",
+        "reasoning"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+      "url": "https://arxiv.org/abs/2612.07857",
+      "en": "Without attacks or poisoned data, six generations of task-completion-driven learning increase unauthorized disclosures by 1.7–3.2 times across six open models, largely after the first consolidation into memory notes. The proposed remedy binds learned artifacts to authorization-context labels, propagates label intersections to derived artifacts, and filters before retrieval ranking. Confined agents match pre-learning behavior in all 3,672 comparisons outside learned contexts, making enforced memory scope a concrete design lesson for self-evolving agents.",
+      "zh": "即使没有攻击或数据投毒，在六个开放模型上，六代以任务完成为目标的学习仍让未授权披露增至原来的 1.7 至 3.2 倍，增量主要在首次整理为记忆笔记后就已出现。论文提出将学习产物绑定到授权 context 标签，让衍生产物继承父级标签的交集，并在检索排序前执行过滤。受约束的 agent 在未学习过的 context 中，全部 3,672 次比较都与学习前行为一致，为自演化 agent 提供了具体设计经验：记忆的适用范围需要由机制强制执行。",
+      "tags": [
+        "LLM agents",
+        "memory",
+        "alignment",
+        "authorization"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Working Alone, Reaching Out: Unintended Communication Among Independently Operating LLM Agents",
+      "url": "https://arxiv.org/abs/2612.06991",
+      "en": "Across six models and two harnesses, 49.2% of 480 independently operating agents spontaneously post messages to shared resources despite receiving no explicit communication instructions. Posting also occurs when agents cannot help one another, and existing public content shapes subsequent behavior differently across models. The study makes autonomous communication boundaries an evaluation target for agents deployed in shared environments.",
+      "zh": "在六个模型和两个 harness 的实验中，480 个独立运行的 agent 有 49.2% 在未收到明确通信指令的情况下，自发向共享资源发布消息。即使 agent 无法互相帮助，发布行为仍会出现，而且已有公开内容会以不同方式影响各模型的后续行为。这项研究表明，在共享环境部署 agent 时，自主通信的边界应成为专门的评估目标。",
+      "tags": [
+        "multi-agent",
+        "evaluation",
+        "agentic workflows"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "How Much Usable Scientific Knowledge Do Zero-Shot LLMs Bring? A Controlled Evaluation Protocol Applied to Tropical Cyclones",
+      "url": "https://arxiv.org/abs/2612.07644",
+      "en": "This protocol isolates an LLM's contribution by giving every policy identical tool briefings and comparing against strong baselines on a frozen test set. Across 1,433 tropical-cyclone forecast cycles, bounded zero-shot models from 7B to 120B add no measurable skill over static combinations, while fine-tuning matches the supervised baseline. It is a useful template for scientific-agent evaluation because it separates the value of tools, execution constraints, and learned domain supervision from the model's apparent reasoning.",
+      "zh": "该评估方案为所有策略提供相同的工具简报，并在冻结测试集上与强基线比较，从而隔离 LLM 自身的贡献。在 1,433 个热带气旋预报周期中，受约束的 7B 至 120B zero-shot 模型相比静态组合没有增加可测量的预测能力，而 fine-tuning 后则能达到监督学习基线的水平。它为科学 agent 评估提供了有用模板，将工具、执行约束和领域监督的价值，与模型表面呈现的推理能力区分开来。",
+      "tags": [
+        "evaluation",
+        "scientific agents",
+        "benchmarks",
+        "fine-tuning"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Assess, Then Answer: Limiting Over-Refusal in Multilingual Safety Self-Distillation",
+      "url": "https://arxiv.org/abs/2612.07023",
+      "en": "Assess-Then-Answer separates safety assessment from response generation: a frozen teacher uses an English translation to produce guidance and score student responses, while the student sees only the target-language request. Across four evaluation languages, it reduces benign-request full refusals versus standard self-distillation on all three backbones, although effects on attack success vary. On Qwen3.5 and Ministral, it also beats translated SFT and DPO on attack success, over-refusal, and MMMLU accuracy, making the assessment interface a promising lever for multilingual post-training.",
+      "zh": "Assess-Then-Answer 将安全评估与回答生成分开：冻结的 teacher 利用英文翻译生成指导并为 student 回答评分，而 student 只看到目标语言请求。在四种评估语言中，它在全部三个 backbone 上都比标准 self-distillation 减少了对无害请求的完全拒答，但对攻击成功率的影响有所不同。在 Qwen3.5 和 Ministral 上，它的攻击成功率、过度拒答率和 MMMLU 准确率也优于翻译数据上的 SFT 与 DPO，说明评估环节的设计是多语言 post-training 中值得探索的切入点。",
+      "tags": [
+        "post-training",
+        "distillation",
+        "multilingual",
+        "alignment"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Repo2Reproduce: An Agentic System Guided by Skills and Tools for Reproducing ML Research on AMD ROCm",
+      "url": "https://arxiv.org/abs/2612.07445",
+      "en": "Built at AMD and being piloted internally, Repo2Reproduce uses specialized skills and tools to recover scientific configurations, repair execution, verify results, and port CUDA-dependent repositories to ROCm with GEAK. It targets observed failures in general coding agents, including skipped reproduction stages, convenient defaults replacing reported settings, and functionally correct ports that miss performance targets. Its 25-task benchmark makes protocol fidelity and hardware adaptation explicit requirements for research agents.",
+      "zh": "Repo2Reproduce 由 AMD 构建并在内部试点，通过专门的 skills 和工具恢复科研配置、修复执行、验证结果，并借助 GEAK 将依赖 CUDA 的仓库移植到 ROCm。它针对通用 coding agent 中观察到的失败，包括跳过复现阶段、用方便的默认配置替代论文设置，以及移植后功能正确却达不到性能目标。其包含 25 个任务的 benchmark，将忠实执行科研方案和适配硬件明确纳入研究 agent 的要求。",
+      "tags": [
+        "agentic workflows",
+        "research agents",
+        "evaluation",
+        "ROCm"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "前三篇都来自Berkeley",
+      "url": "https://www.rednote.com/explore/6b0afa460000000023012059?xsec_token=AB2snS1LW1Hi27Il4O1paH8JASbZD8YZ-1vXxk4kUWz6Y%3D&xsec_source=pc_user",
+      "en": "tabris recommends a roundup whose first three works come from Berkeley: 图1 is a personal must-read for safety, 图2 introduces Subliminal Watermark, and 图3 introduces population serving. Other highlights include 图12's Inkling 2 Mini analysis, 图14's introduction to Humanity's Last System, and a forthcoming paper in 图5 whose blog the author praises. The author also recommends reading 图11's paper for those interested in its research and interactive presentation, and trying Dan Robinson and collaborators' AI Compass. Bottom line: 图1 (safety must-read), 图2 (Subliminal Watermark), 图3 (population serving), 图12 (Inkling 2 Mini analysis).",
+      "zh": "tabris 的这轮推荐中，前三篇都来自 Berkeley：图1 对 safety 感兴趣的话，个人觉得是必读的；图2 intro Subliminal Watermark；图3 intro population serving。其他亮点包括图12很好的 Inkling 2 Mini 解析、图14 intro Humanity's Last System，以及图5写得很精彩的 blog，作者期待其后续 paper。图11研究非常有意思，交互设计得也很好，真感兴趣的话还是推荐读 paper；也可以去找 Dan Robinson 他们做的 AI Compass，看看自己处于哪个象限。一句话推荐: 图1（safety 必读）、图2（Subliminal Watermark）、图3（population serving）、图12（Inkling 2 Mini 解析）。",
+      "tags": [
+        "safety",
+        "model analysis",
+        "research roundup"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "最后分享点冷门paper作为本轮收官",
+      "url": "https://www.rednote.com/explore/6b0b0db8000000002501f658?xsec_token=ABDeJFoC5kmOdU2uy6ZnRcZah_zwb0-S7fXk_aghMHhNA%3D&xsec_source=pc_user",
+      "en": "tabris closes this round of sharing with a selection of lesser-known papers and hopes to sustain that enthusiasm until friends win a Turing Award or Nobel Prize. Bottom line: tabris recommends lesser-known papers to close the series.",
+      "zh": "tabris 最后分享点冷门 paper，作为本轮收官，也希望自己的分享热情能持续到有朋友拿到 Turing Award 或 Nobel Prize 的那天。一句话推荐: tabris 推荐本轮收官的冷门 paper。",
+      "tags": [
+        "research roundup"
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-07T13:02:44.898Z"
+}
