@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-08",
+  "headline_en": "Evidence from research workflows, biomanufacturing, and biased LLM selection highlights both the practical promise and deployment limits of AI automation.",
+  "headline_zh": "科研工作流、生物制造和 LLM 选择偏见的证据，展现了 AI 自动化的实际潜力与落地局限。",
+  "items": [
+    {
+      "section": "Podcasts",
+      "category": null,
+      "source": "Latent Space",
+      "role": null,
+      "title": "🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+      "url": "https://www.youtube.com/watch?v=Ra9R_egIXLQ",
+      "en": "The Takeaway: Reliable physical AI comes from preserving proven workflows, using deterministic automation wherever possible, and reserving learned policies for the difficult tasks that resist hand coding. Multiply Labs co-founder and CEO Fred Parietti applies that philosophy to manufacturing advanced biological therapies: his rule, “never mess with biology,” means robots reproduce scientists’ established procedures rather than redesigning them for engineering convenience, with imitation learning handling the unusual 5–10% of tasks, such as manipulating soft bags and tubing, while purpose-built hardware performs the repetitive work and wheeled humanoids handle loading and unloading. Parietti says video demonstration learning now needs roughly 1–10 examples per task, compared with hundreds previously, making it feasible to learn from scientists without expensive teleoperation or interfering with delicate processes; he describes systems capable of running about 100 patient-specific processes in parallel and producing 2,000–5,000 therapies annually, depending on the process, while acknowledging that lab testing remains manual and major spill cleanup can still require human intervention. His deployment lesson is that better algorithms alone cannot scale robotics: Multiply Labs’ $75 million Series B supports supply-chain expansion and imitation learning, and he argues that established manufacturing partners, affordable robot hardware, and overcoming pharmaceutical companies’ operational inertia are essential to turning working demonstrations into widely deployed production capacity.",
+      "zh": "核心观点：可靠的 physical AI，需要保留已经验证的工作流，能用确定性自动化的地方就用，把学习策略留给难以手工编程的复杂任务。Multiply Labs 联合创始人兼 CEO Fred Parietti 将这一思路用于先进生物疗法制造，他的原则是“never mess with biology”，也就是让机器人复现科学家已经确立的流程，而不是为了工程便利重新设计生物学操作，其中 imitation learning 处理约 5–10% 的特殊任务，例如操作软袋和软管，专用硬件完成重复操作，轮式 humanoid 负责上下料。Parietti 表示，视频示范学习所需的样本已从过去的数百次降至每项任务约 1–10 次，因此可以在不依赖昂贵 teleoperation、也不干扰精细操作的情况下向科学家学习；他称系统可并行运行约 100 个患者专属流程，根据具体工艺每年生产 2,000–5,000 份疗法，同时也承认 lab testing 仍需人工完成，严重泄漏的清理仍可能需要人员介入。他给出的落地经验是，仅靠更好的算法无法规模化 robotics：Multiply Labs 的 7,500 万美元 Series B 将支持供应链扩张和 imitation learning，而成熟的制造合作伙伴、价格合理的机器人硬件，以及克服药企的运营惯性，都是把可运行的演示转化为大规模生产能力的关键。",
+      "tags": [
+        "physical AI",
+        "imitation learning",
+        "deployment",
+        "robotics"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Anthropic Research",
+      "role": null,
+      "title": "Can coding agents accelerate social science?",
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "en": "Anthropic Research: Can coding agents accelerate social science? A randomized study gave 400 social scientists access to Claude Code; after six months, they had started 14% more empirical projects than the control group but had not submitted or posted more papers. The result distinguishes increased research activity from completed research output, a useful distinction when evaluating whether coding agents improve scientific productivity.",
+      "zh": "Anthropic Research：Can coding agents accelerate social science? 一项随机研究向 400 名社会科学家提供了 Claude Code 使用权限；六个月后，他们启动的实证项目比对照组多 14%，但提交或公开发布的论文并未增加。这一结果区分了研究活动的增加与已完成研究成果的增加，为评估 coding agent 是否提高科研生产力提供了有用视角。",
+      "tags": [
+        "LLM agents",
+        "evaluation",
+        "Claude Code",
+        "research productivity"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — 鸭基米德",
+      "role": null,
+      "title": "Neurips 2026 connect和收简历",
+      "url": "https://www.rednote.com/explore/6b17c1aa000000002501cbb6?xsec_token=AB1rIuObyOD_eyGgJqlOnz_aIiTdWgGkRrBw5r7gLKJq4%3D&xsec_source=pc_user",
+      "en": "鸭基米德 highlights three NeurIPS 2026 works: Treat Bias as Noise uses reinforcement learning to train reasoning that resists bias; BiasTrojan shows that a few hundred biased comparison examples can skew an LLM judge; and BiasRecBench examines how biased wording added to inferior candidates can derail LLM selection despite the model being capable of identifying the best option. The author will be at Hall 1-4 on December 9, 10:00–13:00, with posters S605, S604, and S701, respectively. Their quantitative trading company is recruiting for multi-agent and financial foundation-model work involving Diffusion, Transformer, and Sparse Attention for high-frequency algorithmic trading.",
+      "zh": "鸭基米德介绍了三项 NeurIPS 2026 工作：Treat Bias as Noise 把偏见当成噪声，用强化学习训出不被偏见带跑的推理；BiasTrojan 用几百条带偏见的对比数据，就能把当裁判的 LLM 带歪；BiasRecBench 则展示了在次一点的候选选项中加入几句带偏见的话，即使 LLM 有能力认出最好的选项，结果还是可能选错。作者将于 12 月 9 日 10:00–13:00 在 Hall 1-4 展示海报，三项工作分别对应 S605、S604 和 S701。作者所在的量化公司也在招聘，研究 multi-agent 和金融基座大模型，涉及 Diffusion、Transformer、Sparse Attention，用于高频算法交易。",
+      "tags": [
+        "evaluation",
+        "post-training",
+        "LLM bias",
+        "multi-agent"
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-08T15:29:49.218Z"
+}
