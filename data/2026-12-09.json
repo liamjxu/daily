@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-09",
+  "headline_en": "Agent progress hinges on training for complete workflows, measuring behavior beyond accuracy, and managing the costs of memory, tools, and autonomy.",
+  "headline_zh": "Agent 的进步取决于面向完整工作流的训练、超越准确率的行为评估，以及对记忆、工具和自主行动成本的管理。",
+  "items": [
+    {
+      "section": "X",
+      "category": null,
+      "source": "Claude",
+      "role": null,
+      "title": null,
+      "url": "https://x.com/claudeai/status/2130290328305565878",
+      "en": "Anthropic's official Claude account announced QuickBooks in Claude, enabling transaction categorization, account reconciliation, and bill management. Users review and approve changes before they are saved; the integration is available on all Claude plans in the US.",
+      "zh": "Anthropic 的 Claude 官方账号宣布推出 QuickBooks 集成，支持交易分类、账户对账和账单管理。所有更改都由用户审核批准后再保存，美国所有 Claude 套餐均可使用。",
+      "tags": [
+        "agentic workflows",
+        "tool use"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Garry Tan",
+      "role": "President & CEO, Y Combinator",
+      "title": null,
+      "url": "https://x.com/garrytan/status/2130360804856004849",
+      "en": "Y Combinator President & CEO Garry Tan uses “skillify” to ask agents to record improved ways of working in skill files for future reuse. He argues that in-context learning is an underused capability for ordinary AI users, framing persistent instructions as a practical way to improve recurring agent work.",
+      "zh": "Y Combinator President & CEO Garry Tan 用“skillify”让 agent 把改进后的工作方法写入 skill 文件，供以后复用。他认为普通 AI 用户远未充分利用 in-context learning，并将持久化指令视为改善重复性 agent 工作的实用方法。",
+      "tags": [
+        "agents",
+        "memory",
+        "in-context learning"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Josh Woodward",
+      "role": "VP, Google Labs & Gemini",
+      "title": null,
+      "url": "https://x.com/joshwoodward/status/2130413153288876277",
+      "en": "Google Labs & Gemini VP Josh Woodward announced Nano Banana 3 in Flow, highlighting transparency, object segmentation, and controls over font color and style. The release also adds drag-to-move and annotate-to-edit interactions alongside visual understanding.",
+      "zh": "Google Labs & Gemini VP Josh Woodward 宣布 Nano Banana 3 接入 Flow，重点功能包括透明背景、物体分割，以及字体颜色和样式控制。此次更新还加入拖拽移动、标注编辑和视觉理解能力。",
+      "tags": [
+        "Google",
+        "multimodal",
+        "image generation"
+      ]
+    },
+    {
+      "section": "Podcasts",
+      "category": null,
+      "source": "Latent Space",
+      "role": null,
+      "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+      "url": "https://www.youtube.com/watch?v=RgKcyG61-3Y",
+      "en": "The Takeaway: agentic commerce may first become meaningful through agents buying API access, but Apify co-founder and CEO Jan Čurn says today's business still largely runs on human-funded subscriptions and fixed API keys rather than autonomous wallets, making tool distribution a more immediate opportunity than new payment rails. Apify offers roughly 100,000 tools from about 5,000 developers through one API key, reports around $80 million ARR with roughly threefold annual growth, and pays creators about $2 million monthly, four times last year's level; Čurn identifies demand as the marketplace's main constraint because developers will build niche connectors when customers are willing to pay. His strategic argument is that as software becomes easier to generate, a marketplace's network and distribution become harder to replace, so Apify is expanding beyond web scraping into automation and datasets while making tools accessible through MCP and integrations with agent platforms: “the distribution is actually becoming the real bottleneck.” Apify has added MPP support with Stripe because autonomous spending could eventually unlock longer jobs, but variable charges for events and compute make payment integration substantially harder than charging a fixed price per API call, and Čurn presents the work as preparation for future demand rather than evidence that autonomous payments have already taken off.",
+      "zh": "核心观点：agentic commerce 最先形成实际规模的场景可能是 agent 购买 API 访问权限，但 Apify co-founder & CEO Jan Čurn 表示，当前业务主要仍依靠用户付费的订阅和固定 API key，而非自主钱包，因此工具分发比新支付渠道更具眼前价值。Apify 通过一个 API key 提供约 5,000 名开发者构建的约 100,000 个工具，自报 ARR 约 8,000 万美元、同比增长约三倍，每月向创作者支付约 200 万美元，是去年的四倍；Čurn 认为需求才是市场的主要瓶颈，因为只要客户愿意付费，开发者就会构建小众连接器。他的战略判断是，软件越容易生成，市场的网络和分发能力就越难替代，因此 Apify 正从网页抓取扩展到自动化和数据集，并通过 MCP 和 agent 平台集成扩大工具覆盖范围，他说：“分发实际上正在成为真正的瓶颈。”Apify 已与 Stripe 合作支持 MPP，为自主支付可能带来的更长任务做准备，但按事件和计算量浮动收费，比每次 API 调用收取固定费用更难接入支付协议，Čurn 将这项工作定位为面向未来需求的准备，而非自主支付已经普及的证据。",
+      "tags": [
+        "agents",
+        "tool use",
+        "agent economics",
+        "MCP"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "When the Loop Closes: Diagnosing and Repairing RLVR for Small Tool-Use Agents",
+      "url": "https://arxiv.org/abs/2612.11854",
+      "en": "Across seven controlled RLVR formulations, single-turn training failed to improve small tool-use agents beyond their SFT initialization because rewards never observed the multi-turn failures that dominated evaluation. Executing the tool loop during rollout raised a 2B model's trajectory completion from 4.3% to 58.7% under multi-turn GRPO, showing why matching training rollouts to deployed workflows can matter more than changing the objective.",
+      "zh": "在七种受控比较的 RLVR 目标中，单轮训练都未能让小型 tool-use agent 显著超越 SFT 初始模型，因为奖励看不到评估中占主导的多轮失败。让 rollout 实际执行工具循环后，multi-turn GRPO 将一个 2B 模型的完整轨迹完成率从 4.3% 提升至 58.7%，说明让训练 rollout 匹配部署工作流，可能比更换优化目标更重要。",
+      "tags": [
+        "post-training",
+        "RLVR",
+        "tool use",
+        "agents"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "Training Language Models to Orchestrate Their Own Exploration",
+      "url": "https://arxiv.org/abs/2612.13552",
+      "en": "The paper identifies “exploration contraction”: longer chain-of-thought increasingly revisits existing approaches, while untrained multi-agent orchestrators propose redundant directions, solve tasks themselves, and stop exploration early. LOrE combines midtraining on synthetic orchestration rollouts with multi-turn RL and an exploration bonus, directly targeting coordination behavior rather than assuming more agents or larger models will deliver effective test-time scaling.",
+      "zh": "论文指出“探索收缩”现象：chain-of-thought 越长，越多计算被用于重复已有思路，而未经专门训练的 multi-agent 调度模型会提出重复方向、自己埋头解题，并过早停止探索。LOrE 先用合成调度 rollout 做 midtraining，再结合 multi-turn RL 和探索奖励，直接训练协调行为，而不是假设增加 agent 数量或模型规模就能有效扩展 test-time compute。",
+      "tags": [
+        "multi-agent",
+        "test-time compute",
+        "post-training",
+        "reasoning"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "ForeAct: Training Autoregressive LLM Agents to Look Ahead, Not by Searching",
+      "url": "https://arxiv.org/abs/2612.12987",
+      "en": "ForeAct trains action-boundary representations to predict future action sketches and keep successive plans consistent, then removes the auxiliary heads at deployment so the agent retains its single-pass ReAct loop. It improves macro-average success by 8.6 points over a demonstration-matched ReAct baseline and reduces dead-end entry on τ²-Bench from 9.7% to 3.4%, offering better lookahead without test-time search.",
+      "zh": "ForeAct 在训练时让动作边界处的表示预测后续动作概要，并约束连续计划的一致性，部署时移除辅助预测头，保留原有单次前向计算的 ReAct 循环。相较使用相同示范训练的 ReAct baseline，其宏平均成功率提升 8.6 个百分点，τ²-Bench 上进入死路的比例从 9.7% 降至 3.4%，无需 test-time search 即可增强前瞻能力。",
+      "tags": [
+        "agents",
+        "planning",
+        "post-training"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "LLM Capability Is Not a Scalar: Measuring the Shape of Reasoning-Model Behavior with Path Consistency and Sampling Fingerprints",
+      "url": "https://arxiv.org/abs/2612.12138",
+      "en": "The paper supplements Pass@1 with Reasoning Path Consistency and Parametric Sampling Fingerprints, measuring variation in reasoning paths and how accuracy grows with additional samples. Across sixteen models and four benchmarks, models with similar Pass@1 differ by up to 10 percentage points in Pass@4, making single-score rankings inadequate for choosing sampling strategies and deployment behavior.",
+      "zh": "论文在 Pass@1 之外提出 Reasoning Path Consistency 和 Parametric Sampling Fingerprints，分别衡量推理路径的变化，以及增加采样次数后准确率的增长情况。在十六个模型和四个 benchmark 上，Pass@1 接近的模型，其 Pass@4 最多相差 10 个百分点，说明单一分数不足以指导采样策略和部署选择。",
+      "tags": [
+        "evaluation",
+        "reasoning",
+        "benchmarks",
+        "test-time compute"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "IMPACT: Measuring Conditional Workflow Responses to Single-Span Model Substitution in Stateful LLM Agents",
+      "url": "https://arxiv.org/abs/2612.11747",
+      "en": "IMPACT evaluates replacing an individual agent invocation with a smaller model by restoring a shared pre-call state and separating substitution effects from replay and baseline sampling variation. Across 88,080 live continuations spanning AppWorld, LoCoMo, and SWE-bench, local agreement often diverges from final task quality, showing why model routing should measure downstream state changes and resource use rather than isolated call accuracy.",
+      "zh": "IMPACT 通过恢复共同的调用前状态，评估将 agent 某一次模型调用替换为小模型的影响，并区分替换效应、回放差异和 baseline 采样波动。在覆盖 AppWorld、LoCoMo 和 SWE-bench 的 88,080 次实际续跑中，局部输出一致性经常与最终任务质量脱节，说明模型路由应衡量后续状态变化和资源消耗，而不只是单次调用的准确率。",
+      "tags": [
+        "agents",
+        "evaluation",
+        "model routing",
+        "agent economics"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "Recoverable Context Compression for Long-Horizon LLM Agents",
+      "url": "https://arxiv.org/abs/2612.12493",
+      "en": "Context Bookmarking is a training-free compression framework that removes context progressively while preserving every removed observation behind a deterministic pointer recoverable with one load call. It outperforms the strongest irreversible-compression baseline on all four evaluated long-horizon agent benchmarks, especially when observations cannot be obtained again, making exact recoverability a useful design principle for agent memory.",
+      "zh": "Context Bookmarking 是一种无需训练的压缩框架，逐级移除上下文，同时为每条被移除的观察保留确定性指针，通过一次 load 调用即可恢复。在四个长程 agent benchmark 上，它均优于最强的不可逆压缩 baseline，尤其适合无法重新获取观察的任务，说明精确可恢复性是 agent 记忆设计中值得重视的原则。",
+      "tags": [
+        "agents",
+        "memory",
+        "context compression"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "Errors Cascade but Answers Survive: Self-Exciting Error Dynamics in Mathematical Chain-of-Thought Reasoning",
+      "url": "https://arxiv.org/abs/2612.11852",
+      "en": "The paper finds that a chain-of-thought error raises the probability of another error in the next step by 1.4–3.0 times, with corroboration from human-annotated PRM800K data and controlled error injection. Yet 75–95% of injected chains still reach the correct answer, predominantly through genuine self-correction in a human audit, demonstrating why final-answer accuracy alone obscures reasoning failures and recovery.",
+      "zh": "论文发现，chain-of-thought 中一步出错后，下一步出错的概率会上升至原来的 1.4 至 3.0 倍，人工标注的 PRM800K 数据和受控错误注入实验也支持这一结论。然而，75% 至 95% 的注入错误轨迹仍能得到正确答案，人工审查显示主要原因是真正的自我纠错，说明只看最终答案准确率会掩盖推理中的失败与恢复过程。",
+      "tags": [
+        "reasoning",
+        "chain-of-thought",
+        "evaluation"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.12436",
+      "en": "SRGuard combines a LoRA-tuned Qwen3-8B auditor with server-supplied security rules and fixed provenance questions to assess proposed tool calls. It reports attack success rates of 0.8–2.3% on AgentDojo and 1.1–3.5% on AgentDyn, with utility tradeoffs varying by comparison, offering a concrete approach to tracing untrusted instructions into unauthorized agent actions.",
+      "zh": "SRGuard 将经过 LoRA fine-tuning 的 Qwen3-8B 审核模型、服务器提供的安全规则和固定的来源追溯问题结合起来，评估拟执行的工具调用。论文报告其在 AgentDojo 上的攻击成功率为 0.8% 至 2.3%，在 AgentDyn 上为 1.1% 至 3.5%，任务效用的取舍因对比对象而异，为追踪不可信指令如何导致 agent 越权行动提供了具体方案。",
+      "tags": [
+        "agents",
+        "tool use",
+        "prompt injection",
+        "Qwen"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "A Large-Scale Characterization of Human-Driven Agentic Workloads",
+      "url": "https://arxiv.org/abs/2612.11778",
+      "en": "A production study of 209 billion input tokens and 12,000 sessions across thirteen agent harnesses finds that cache reads dominate token volume and API costs, while tool execution dominates active-session latency. A 15-minute KV-cache retention window captures most practical reuse, providing evidence for serving and pricing decisions grounded in real agent workloads rather than isolated requests.",
+      "zh": "这项生产流量研究覆盖十三种 agent harness、2,090 亿 input token 和 12,000 个 session，发现缓存读取主导 token 总量和 API 成本，而工具执行主导活跃 session 的延迟。15 分钟的 KV cache 保留窗口即可覆盖大部分实际复用，为基于真实 agent 工作负载而非孤立请求的推理服务和定价决策提供依据。",
+      "tags": [
+        "agents",
+        "KV cache",
+        "inference",
+        "agent economics"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "LoopDistill: Student-Aware Knowledge Distillation for Looped Language Models",
+      "url": "https://arxiv.org/abs/2612.12385",
+      "en": "LoopDistill constructs reasoning supervision tailored to different recurrent depths in looped language models, using final-loop-anchored gradient alignment to reduce interference between objectives. With Ouro-2.6B-Base and either Qwen3-30B-A3B or gpt-oss-20B as teacher, it achieves the highest average score across five math and coding benchmarks, suggesting distillation should account for a student's recurrent computation.",
+      "zh": "LoopDistill 为循环式语言模型的不同循环深度构建匹配的推理监督，并以最终循环为锚点对齐梯度，减少不同目标之间的干扰。以 Ouro-2.6B-Base 为学生、Qwen3-30B-A3B 或 gpt-oss-20B 为教师时，该方法在五个数学和代码 benchmark 上均取得最高平均分，表明 distillation 应考虑学生模型的循环计算结构。",
+      "tags": [
+        "distillation",
+        "reasoning",
+        "post-training"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "How Compression Breaks Long Chain-of-Thought: Collapse, Dilation and Non-Termination",
+      "url": "https://arxiv.org/abs/2612.11997",
+      "en": "Across 84 compressed model-task combinations, severe compression increases non-termination in 48 of 49 tested combinations, with looping and unusually long non-looping traces behaving differently under larger generation budgets. Calibrated 4-bit quantization remains competitive with smaller dense models at equal weight memory, whereas 3-bit compression is less reliable, showing why deployment checks need termination and token-budget measurements alongside accuracy.",
+      "zh": "在 84 组压缩模型与任务组合中，重度压缩使相关 49 组测试中的 48 组出现更高的不终止率，重复循环与不循环但异常冗长的轨迹，对增加生成预算的反应也不同。在相同权重内存下，经过校准的 4-bit quantization 仍能与较小的 dense 模型竞争，而 3-bit 压缩更不可靠，说明部署验证除准确率外，还需检查终止行为和 token 预算。",
+      "tags": [
+        "reasoning",
+        "quantization",
+        "evaluation",
+        "inference"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+      "url": "https://arxiv.org/abs/2612.13082",
+      "en": "OpticsLab evaluates experimental agents in a simulated optics laboratory with twenty topics, hidden physical states, finite budgets, and imperfections including drift, noise, backlash, and irreversible damage. Procedurally generated ground truth enables deterministic grading without an LLM judge, while specialist-reviewed protocols solve 92–100% of instances per topic, providing a benchmark for experimental competence beyond fluent scientific reasoning.",
+      "zh": "OpticsLab 在模拟光学实验室中评估实验型 agent，覆盖二十个主题、隐藏物理状态、有限预算，以及漂移、噪声、回程间隙和不可逆损伤等实际缺陷。程序化生成的真实状态支持无需 LLM judge 的确定性评分，经过专家审核的实验方案在各主题上的实例解决率达到 92% 至 100%，为评估流畅科学推理之外的实验能力提供了 benchmark。",
+      "tags": [
+        "agents",
+        "evaluation",
+        "benchmarks",
+        "AI for science"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Anthropic Research",
+      "role": null,
+      "title": "A new dwarf planet, hidden in public data",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "en": "Anthropic Research: A new dwarf planet, hidden in public data describes how University of Toronto astrophysics PhD student Nolan Koblischke used Claude to find a bright new dwarf planet candidate in public telescope archives. The discovery proceeded in parallel with a team at MIT, offering a concrete example of AI-assisted research using existing observational data.",
+      "zh": "Anthropic Research 的《A new dwarf planet, hidden in public data》介绍了 University of Toronto 天体物理学博士生 Nolan Koblischke 如何借助 Claude，在公开望远镜档案中找到一颗明亮的新矮行星候选天体。这项发现与 MIT 团队的工作并行开展，为利用现有观测数据进行 AI 辅助研究提供了具体案例。",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "AI for science"
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-09T13:02:29.630Z"
+}

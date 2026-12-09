@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-09",
+    "count": 17,
+    "headline_en": "Agent progress hinges on training for complete workflows, measuring behavior beyond accuracy, and managing the costs of memory, tools, and autonomy.",
+    "generatedAt": "2026-12-09T13:02:29.630Z"
+  },
+  {
     "date": "2026-12-08",
     "count": 3,
     "headline_en": "Evidence from research workflows, biomanufacturing, and biased LLM selection highlights both the practical promise and deployment limits of AI automation.",
