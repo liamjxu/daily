@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-10",
+    "count": 20,
+    "headline_en": "Agent progress is increasingly about better training, memory and runtime controls, while evaluations expose gaps between apparent competence and reliable behavior.",
+    "generatedAt": "2026-12-10T13:20:58.803Z"
+  },
+  {
     "date": "2026-12-09",
     "count": 17,
     "headline_en": "Agent progress hinges on training for complete workflows, measuring behavior beyond accuracy, and managing the costs of memory, tools, and autonomy.",
