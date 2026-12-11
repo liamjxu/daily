@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-11",
+    "count": 17,
+    "headline_en": "Agents are moving into everyday work, while new research challenges how their reasoning, coordination, and post-training gains are measured.",
+    "generatedAt": "2026-12-11T14:01:10.493Z"
+  },
+  {
     "date": "2026-12-10",
     "count": 20,
     "headline_en": "Agent progress is increasingly about better training, memory and runtime controls, while evaluations expose gaps between apparent competence and reliable behavior.",
