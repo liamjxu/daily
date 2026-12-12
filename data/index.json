@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-12",
+    "count": 8,
+    "headline_en": "Agent progress hinges on workflow and context design, while new research questions how faithfully models recover or generalize beyond training.",
+    "generatedAt": "2026-12-12T14:53:12.567Z"
+  },
+  {
     "date": "2026-12-11",
     "count": 17,
     "headline_en": "Agents are moving into everyday work, while new research challenges how their reasoning, coordination, and post-training gains are measured.",

@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-12",
+  "headline_en": "Agent progress hinges on workflow and context design, while new research questions how faithfully models recover or generalize beyond training.",
+  "headline_zh": "Agent 的进展取决于工作流与 context 设计，而新的研究正在追问模型能否真正恢复训练前的状态，以及泛化到训练分布之外。",
+  "items": [
+    {
+      "section": "X",
+      "category": null,
+      "source": "Thibault Sottiaux",
+      "role": "Codex & ChatGPT, OpenAI",
+      "title": null,
+      "url": "https://x.com/thsottiaux/status/2131634402371518654",
+      "en": "OpenAI Codex & ChatGPT builder Thibault Sottiaux says GPT-6.3 Astra responds well to explicit time constraints. His practical suggestion is to specify whether you need an answer in two minutes or can allow twenty minutes for a more polished result.",
+      "zh": "在 OpenAI 从事 Codex 与 ChatGPT 工作的 Thibault Sottiaux 表示，GPT-6.3 Astra 能很好地响应明确的时间限制。他建议在 prompt 中直接说明，是两分钟内就要答案，还是可以花二十分钟把结果打磨得更好。",
+      "tags": [
+        "GPT-6.3 Astra",
+        "test-time compute"
+      ]
+    },
+    {
+      "section": "Podcasts",
+      "category": null,
+      "source": "The MAD Podcast with Matt Turck",
+      "role": null,
+      "title": "Every Piece of Software Will Need to Be Rewritten | Matan Grinberg (Factory)",
+      "url": "https://www.youtube.com/@DataDrivenNYC/videos",
+      "en": "The Takeaway: Factory cofounder and CEO Matan Grinberg argues that enterprise agent ROI depends more on the architecture of context and information than on model capability, making engineers responsible for building the systems that reliably turn ideas into shipped software. His software-factory approach organizes work around outcomes such as onboarding optimization, vulnerability remediation, and migrations, dynamically expanding or shrinking the agent workforce rather than treating agent count as a meaningful productivity metric; he argues that copying human teammates and their permissions can preserve organizational bottlenecks, whereas explicit workflows let teams rethink information flow and human approval points. To keep long-running agents effective, he recommends moving institutional knowledge into tests, linters, pre-commit hooks, and CI wherever possible, saying “just because you can stuff everything into context does not mean you should,” and turning review feedback into reusable constraints so future changes avoid the same mistakes. On model economics, Grinberg says open models already account for more than half of tokens at many Factory customers, while emphasizing that token share differs from dollar share; he presents model-agnostic harnesses and task-dependent routing as ways to improve performance, preserve provider choice, and reduce costs, with open models also serving customers that need infrastructure control or continuity when frontier APIs refuse defensive security requests.",
+      "zh": "核心观点：Factory 联合创始人兼 CEO Matan Grinberg 认为，企业使用 agent 的 ROI 更取决于 context 与信息架构，而非模型能力，因此工程师需要负责搭建能把想法可靠转化为上线软件的系统。他的软件工厂思路围绕 onboarding 优化、漏洞修复和迁移等具体成果组织工作，按需增减 agent，而不是把 agent 数量当作有意义的生产力指标；他认为，照搬人类同事及其权限可能延续组织瓶颈，明确设计工作流则能让团队重新安排信息流与人工审批节点。为了让长时间运行的 agent 保持有效，他建议尽可能把组织知识写进 tests、linters、pre-commit hooks 和 CI，并指出“能把所有东西塞进 context，不代表就应该这样做”，同时把 review 反馈转成可复用的约束，让后续修改避免重复犯错。在模型经济性上，Grinberg 表示，许多 Factory 客户超过一半的 token 已来自 open models，但 token 份额不等于支出份额；他认为，支持多家模型的 harness 和按任务动态 routing 能提升表现、保留供应商选择并降低成本，而 open models 也能满足自有基础设施控制需求，以及 frontier API 拒绝防御性安全请求时的业务连续性需求。",
+      "tags": [
+        "agentic workflows",
+        "multi-agent",
+        "evaluation",
+        "open models"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "Base Model Reversion - Can you really recover a base model from its chat model?",
+      "url": "https://www.lesswrong.com/posts/DFQyysDAnMuhKm4ck/base-model-reversion-can-you-really-recover-a-base-model",
+      "en": "LessWrong: Base Model Reversion tests whether plain-text fine-tuning can recover OLMo 3 7B's base model from its Instruct version, finding substantial limits to recovery. The reported experiments typically recover about 60–70% of the loss gap; a full-weight oracle trained against the base model's predictions reaches 83% after 250M tokens and is still improving. Weight recovery is much slower: the 250M-token oracle reverses only 1.4% of the post-training weight change, cautioning researchers against treating reverted chat models as faithful substitutes for released base models.",
+      "zh": "LessWrong：Base Model Reversion 测试了能否通过纯文本 fine-tuning，把 OLMo 3 7B Instruct 恢复为 base model，结果显示这种恢复存在明显局限。文中实验通常只能弥合约 60–70% 的 loss 差距；直接以 base model 预测为训练目标的全参数 oracle，在训练 250M token 后达到 83%，且仍在改善。权重恢复则慢得多：这个训练了 250M token 的 oracle 仅逆转了 post-training 权重变化的 1.4%，提醒研究者不能轻易把恢复后的 chat model 当作原始 base model 的可靠替代品。",
+      "tags": [
+        "post-training",
+        "fine-tuning",
+        "evaluation",
+        "base models"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "科学空间|Scientific Spaces",
+      "role": null,
+      "title": "Any-Gram：迈向任意阶的统计语言模型",
+      "url": "https://spaces.ac.cn/archives/12048",
+      "en": "科学空间|Scientific Spaces: Any-Gram introduces any-gram, a tool for training statistical language models of arbitrary order. A single training run produces a model that can subsequently be used as a 1-gram, 6-gram, or even an infinite-order model.",
+      "zh": "科学空间|Scientific Spaces：Any-Gram 介绍了一个训练任意阶统计语言模型的小工具 any-gram。只需训练一次，就能随时当作 1-gram、6-gram，乃至无穷阶模型使用。",
+      "tags": [
+        "Chinese",
+        "language modeling",
+        "any-gram"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "Analytical Lenses for Large-Scale Multi-Agent Systems",
+      "url": "https://www.lesswrong.com/posts/FxtvCTsTeADcT8XgH/analytical-lenses-for-large-scale-multi-agent-systems",
+      "en": "LessWrong: Analytical Lenses for Large-Scale Multi-Agent Systems offers a framework for making multi-agent safety research questions more precise. It pairs research purposes, called orientations, with perspectives that specify questions, objects of study, and relevant literature, helping researchers select methods and recognize what their chosen approach cannot answer.",
+      "zh": "LessWrong：Analytical Lenses for Large-Scale Multi-Agent Systems 提供了一套框架，帮助研究者更精确地提出 multi-agent 安全问题。它把称为 orientations 的研究目的，与定义具体问题、研究对象及相关文献的 perspectives 配对，帮助研究者选择方法，并看清所选方法无法回答哪些问题。",
+      "tags": [
+        "multi-agent",
+        "alignment"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Hugging Face - Blog",
+      "role": null,
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "en": "Hugging Face - Blog: Swarms, Solos, Messageboards, and Artifactory examines when communication helps a swarm, addressing a central design question for multi-agent systems.",
+      "zh": "Hugging Face - Blog：Swarms, Solos, Messageboards, and Artifactory 探讨 swarm 在什么情况下能从相互交流中获益，聚焦 multi-agent 系统设计的一个核心问题。",
+      "tags": [
+        "multi-agent",
+        "agentic workflows"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "Where’s the geometry in SimpleFold2?",
+      "url": "https://www.lesswrong.com/posts/E63crguBac2CAbxN7/where-s-the-geometry-in-simplefold2",
+      "en": "LessWrong: Where’s the geometry in SimpleFold2? questions whether strong structure prediction from vanilla transformers reflects learned geometry or recognition of familiar folds through protein-language-model inputs. The post reports that post-cutoff proteins are folded correctly only when their folds are in-distribution, and that familiar folds become nearly perfect at the first sampling step, interpreting these patterns as evidence of memorization. It offers a useful evaluation critique: a temporal cutoff alone may not establish generalization to genuinely unfamiliar structures.",
+      "zh": "LessWrong：Where’s the geometry in SimpleFold2? 追问 vanilla transformer 出色的结构预测表现，究竟来自学到的几何规律，还是借助 protein language model 输入识别熟悉的折叠结构。文章称，时间截点之后的蛋白质只有在折叠结构属于训练分布时才能被正确预测，而熟悉的折叠结构在第一个采样步骤就几乎完美，并将这些现象解读为记忆的证据。这提供了一个值得关注的 evaluation 视角：仅设置时间截点，可能不足以证明模型能泛化到真正陌生的结构。",
+      "tags": [
+        "evaluation",
+        "generalization",
+        "memorization"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "The Hacker News",
+      "role": null,
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "en": "The Hacker News reports that Microsoft observed attackers using the ARTEX AI framework to search compromised ASP.NET servers for machine keys, database credentials, and other secrets. On one server, the first command appeared about a second after the attackers' code compiled, followed by 21 minutes of searching, providing a concrete example of AI-assisted post-compromise activity.",
+      "zh": "The Hacker News 报道，Microsoft 观察到攻击者使用 ARTEX AI 框架，在已被攻陷的 ASP.NET 服务器上搜寻 machine keys、数据库凭据及其他 secrets。在其中一台服务器上，攻击者的代码编译后约一秒就出现了第一条命令，随后持续搜索了 21 分钟，为 AI 辅助入侵后的操作提供了一个具体案例。",
+      "tags": [
+        "AI security",
+        "ARTEX AI"
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-12T14:53:12.567Z"
+}
