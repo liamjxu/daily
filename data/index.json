@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-13",
+    "count": 6,
+    "headline_en": "Agentic AI’s practical frontier centers on delivering measurable outcomes, choosing models for the task, and evaluating memory and model behavior.",
+    "generatedAt": "2026-12-13T13:01:23.654Z"
+  },
+  {
     "date": "2026-12-12",
     "count": 8,
     "headline_en": "Agent progress hinges on workflow and context design, while new research questions how faithfully models recover or generalize beyond training.",

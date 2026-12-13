@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-13",
+  "headline_en": "Agentic AI’s practical frontier centers on delivering measurable outcomes, choosing models for the task, and evaluating memory and model behavior.",
+  "headline_zh": "Agentic AI 的实践前沿聚焦于交付可衡量的成果、按任务选择模型，以及评估记忆能力和模型行为。",
+  "items": [
+    {
+      "section": "X",
+      "category": null,
+      "source": "Thibault Sottiaux",
+      "role": "Codex & ChatGPT, OpenAI",
+      "title": null,
+      "url": "https://x.com/thsottiaux/status/2131944016975696273",
+      "en": "OpenAI Codex & ChatGPT builder Thibault Sottiaux shared a request asking Astra to review a thread, select 10 impressive and diverse examples, and assemble a video with music for X. The prompt explicitly excludes games and animation, aiming to showcase a broader range of applications through a workflow combining content selection and media creation.",
+      "zh": "OpenAI Codex & ChatGPT 开发者 Thibault Sottiaux 分享了一项交给 Astra 的任务：浏览一个帖子串，选出 10 个出色且多样的案例，再制作成配乐视频发布到 X。Prompt 明确排除了游戏和动画，希望通过结合内容筛选与媒体制作的工作流，展示更广泛的应用。",
+      "tags": [
+        "agents",
+        "agentic workflows",
+        "Astra"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Ryo Lu",
+      "role": "Designer; designed Cursor",
+      "title": null,
+      "url": "https://x.com/ryolu_/status/2131953317786083708",
+      "en": "Cursor designer Ryo Lu shared an interactive Sun Moon Lake scene made with GPT-6.3 Astra that runs in real time in a browser using WebGPU. He describes sound, rain controls, and a sunset, offering a concrete example of model-assisted browser graphics.",
+      "zh": "设计过 Cursor 的 Ryo Lu 分享了一个用 GPT-6.3 Astra 制作的日月潭互动场景，通过 WebGPU 在浏览器中实时运行。他提到场景包含声音、降雨控制和日落，展示了一个由模型辅助制作浏览器图形的具体案例。",
+      "tags": [
+        "GPT-6.3 Astra",
+        "WebGPU"
+      ]
+    },
+    {
+      "section": "Podcasts",
+      "category": null,
+      "source": "No Priors",
+      "role": null,
+      "title": "How Devin Hit $1.3B in 2 Years: Cognition CEO Scott Wu on Agentic AI",
+      "url": "https://www.youtube.com/watch?v=K-7ml6dpVJo",
+      "en": "The Takeaway: As models become capable enough for more routine tasks, the commercial opportunity shifts toward packaging agents that reliably deliver measurable outcomes, according to Cognition cofounder and CEO Scott Wu, who reports that the company crossed $1 billion in revenue run rate in September 2026 and recently exceeded $1.3 billion. Wu says Devin combines frontier models, Cognition’s own post-trained models, and open-source models because intelligence alone does not determine usefulness: behavior, coding style, price, and speed also matter; he describes Citi cutting 30% of its outsourcing spend during 2026 as its teams brought more work in-house. His practical test is “what did I get out of it?” rather than token consumption, with software engineering benefiting from tests, version control, and executable verification while broader adoption still depends on better defaults, product design, and organizational change. Wu also argues that AI lowers migration costs and pressures incumbent software pricing without making every enterprise product economical to rebuild, while agent-driven security requires scanning, remediation, and continuous defense across multiple models because different models uncover different vulnerabilities; his broader point is that many everyday tasks can reach an intelligence threshold even as difficult engineering and research retain substantial upside from stronger models.",
+      "zh": "核心结论：Cognition 联合创始人兼 CEO Scott Wu 认为，随着模型足以胜任更多日常任务，商业机会正转向把 agent 做成能够可靠交付、成果可衡量的产品；他透露，公司在 2026 年 9 月突破了 10 亿美元收入 run rate，最近已超过 13 亿美元。Wu 表示，Devin 结合了前沿模型、Cognition 自己的 post-trained 模型和开源模型，因为实用性不只取决于智能水平，还取决于行为、代码风格、价格和速度；他举例说，Citi 在 2026 年将更多工作转由内部团队完成，削减了 30% 的外包支出。他主张用“我从中得到了什么？”来衡量价值，而不是看 token 消耗量；软件工程受益于测试、版本控制和可执行的验证流程，更广泛的落地则仍需要改进默认行为、产品设计和组织变革。Wu 还认为，AI 会降低迁移成本、给现有软件的定价带来压力，但这不意味着每个企业产品都值得自行重建；由 agent 驱动的安全工作需要跨模型开展扫描、修复和持续防御，因为不同模型会发现不同漏洞，而他的总体判断是，许多日常任务会达到所需的智能门槛，但高难度工程和研究仍能从更强模型中获得可观收益。",
+      "tags": [
+        "agents",
+        "post-training",
+        "AI economics",
+        "evaluation"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Hugging Face - Blog",
+      "role": null,
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "en": "Hugging Face - Blog: Can Your Agent's Memory Find the Answer? Introducing recall-eval introduces an evaluation resource focused on whether an agent’s memory can find the answer.",
+      "zh": "Hugging Face - Blog 的《Can Your Agent's Memory Find the Answer? Introducing recall-eval》介绍了 recall-eval，聚焦评估 agent 的记忆能否找到答案。",
+      "tags": [
+        "agents",
+        "memory",
+        "evaluation"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Hugging Face - Blog",
+      "role": null,
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "en": "Hugging Face - Blog: Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations addresses open, standardized reporting for evaluations of harmful manipulation.",
+      "zh": "Hugging Face - Blog 的《Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations》聚焦 EU AI Office 有害操纵评估的开放、标准化报告。",
+      "tags": [
+        "evaluation",
+        "AI policy"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "Reproducing 28 Blacklight pseudorandom \"data\" findings",
+      "url": "https://www.lesswrong.com/posts/T9eCXfFLJxgp7Q98a/reproducing-28-blacklight-pseudorandom-data-findings",
+      "en": "LessWrong: Reproducing 28 Blacklight pseudorandom \"data\" findings examines allegations from Blacklight, an anonymous organization using AI to detect pseudorandom sequences presented as empirical data in academic papers. Blacklight claims to have scanned more than a million articles and published 500 examples after excluding legitimate uses such as simulations; the post illustrates the concern with a protein-cage paper whose reported measurements allegedly closely match NumPy-generated values.",
+      "zh": "LessWrong 的《Reproducing 28 Blacklight pseudorandom \"data\" findings》审视了匿名组织 Blacklight 提出的指控，该组织使用 AI 检测学术论文中被当作实测数据呈现的伪随机序列。Blacklight 声称扫描了超过一百万篇文章，在排除模拟等正当用途后公布了 500 个案例；文章以一篇蛋白质笼论文为例，指出其报告的测量值据称与 NumPy 生成的数值高度吻合。",
+      "tags": [
+        "AI for science",
+        "research integrity",
+        "reproducibility"
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-13T13:01:23.654Z"
+}
