@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-15",
+  "headline_en": "Agents are reaching everyday and production workflows, while new research tests whether their reasoning, disclosures, and training gains hold up under scrutiny.",
+  "headline_zh": "Agent 正进入日常与生产工作流，新研究则检验它们的 reasoning、偏差披露和训练收益能否经得起推敲。",
+  "items": [
+    {
+      "section": "X",
+      "category": null,
+      "source": "Josh Woodward",
+      "role": "VP, Google, Google Labs, Gemini App & Google AI Studio",
+      "title": null,
+      "url": "https://x.com/joshwoodward/status/2132521071551402326",
+      "en": "Google VP Josh Woodward announced a free Gemini agent rolling out in the US, Canada, Australia, and South Korea, organized as one continuous thread for quick questions and background errands. Existing chats remain available for writing, coding, and deep work, while Google internally tests an upgraded chat harness to match the new agentic harness.",
+      "zh": "Google VP Josh Woodward 宣布，免费的 Gemini agent 开始在美国、加拿大、澳大利亚和韩国推出，以一条持续对话承接随手提问和后台事务。现有聊天仍用于写作、编程和深度工作，Google 也在内部测试升级后的聊天 harness，使其与新的 agentic harness 对齐。",
+      "tags": [
+        "agents",
+        "Gemini",
+        "harness"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Claude",
+      "role": null,
+      "title": null,
+      "url": "https://x.com/claudeai/status/2132534213522149429",
+      "en": "Anthropic's Claude account announced custom Home Screen widgets built from natural-language requests, with connected-app data that stays updated. The beta supports Pro, Max, and Ultra plans on iOS 26.4+ and Android 12+; Android widgets additionally support scrolling and text input.",
+      "zh": "Anthropic 的 Claude 官方账号宣布，用户可以用自然语言创建 Home Screen widgets，并接入应用数据持续更新。该功能面向 Pro、Max 和 Ultra 用户开放 beta，要求 iOS 26.4+ 或 Android 12+；Android widgets 还支持滚动浏览和文字输入。",
+      "tags": [
+        "Claude",
+        "widgets"
+      ]
+    },
+    {
+      "section": "Podcasts",
+      "category": null,
+      "source": "Unsupervised Learning",
+      "role": null,
+      "title": "Ep 99: What’s Next for AI Training Data: Synthetic Data, RL & Owning Your Model",
+      "url": "https://www.youtube.com/watch?v=dL4GstJ-s-Y",
+      "en": "The Takeaway: better data selection, transformation, and environment design can unlock more useful training than simply buying more compute, argues Datalogy founder Ari, whose background spans neuroscience and machine learning. He calls the data wall overstated because differently filtered Internet datasets can deliver similar performance with little overlap, and distinguishes generator-driven synthetic data, which inherits a teacher's limitations, from rephrasing carefully selected real sources into diverse formats; his operating principle is that “diversity is the single most important thing,” with source selection as important as generation quality. For RL, environments should sit between trivial and impossible for the current model and resist shortcuts that reward formatting tricks rather than intended capabilities; he also describes autonomous curation research that discovered adding math data could improve coding performance, and claims Datalogy's curation achieves 6–20× compute efficiency over the best public text datasets and over 100× for VLM data. His model-ownership argument combines inference economics with control over suppliers that may become competitors, while a particularly concrete evaluation use case is training models with strict historical knowledge cutoffs, including synthetic data, so trading backtests cannot exploit future information; these efficiency and cutoff guarantees are claims made by the guest.",
+      "zh": "核心观点：Datalogy 创始人 Ari 认为，相比单纯增加 compute，更好的数据筛选、转换和环境设计能释放更多有效训练价值；他的背景横跨 neuroscience 和 machine learning。他认为 data wall 被夸大了，因为采用不同筛选方法的 Internet 数据集可以在几乎没有重叠的情况下达到相近表现，并区分了两类 synthetic data：直接生成的数据会继承 teacher 的局限，而将精心筛选的真实来源改写成多样形式则更有潜力；他的原则是“多样性是最重要的”，选哪些源数据与生成质量同样关键。对于 RL，环境难度应处于当前模型既不会轻松满分、也不会完全失败的区间，并防止模型靠格式技巧而非目标能力拿到奖励；他还介绍了自主数据研究发现增加数学数据可以改善编程表现，并称 Datalogy 的数据整理相较最佳公开文本数据集可提升 6–20 倍 compute 效率，VLM 数据则超过 100 倍。他支持企业拥有自己的模型，既出于 inference 成本考虑，也为了掌握控制权，避免依赖可能成为竞争对手的供应商；一个具体的 evaluation 用例是为模型训练数据设置严格的历史知识截止时间，连 synthetic data 也纳入约束，防止交易回测利用未来信息，这些效率和截止时间保证均为嘉宾的主张。",
+      "tags": [
+        "post-training",
+        "data curation",
+        "evaluation",
+        "model ownership"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Anthropic Research",
+      "role": null,
+      "title": "Evidence from scaling agents at Anthropic",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "en": "Anthropic Research reports that agents now outnumber employees at Anthropic and perform longer, more open-ended work in larger teams. The study tests how much larger agent teams accelerate results in AI R&D and science.",
+      "zh": "Anthropic Research 表示，Anthropic 内部的 agent 数量已超过员工数量，它们正以更大的团队承担耗时更长、开放性更强的工作。研究检验了扩大 agent 团队能让 AI R&D 和科学研究多快取得结果。",
+      "tags": [
+        "agents",
+        "multi-agent",
+        "AI R&D"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "LLM Agents Are Measurably Unreliable: 68% of the Time, It Works Every Time",
+      "url": "https://www.lesswrong.com/posts/sxsbAqaJFoqbFgFaM/llm-agents-are-measurably-unreliable-68-of-the-time-it-works",
+      "en": "A LessWrong author recorded nearly 1,000 agent tasks over ten weeks, each starting from a detailed specification with context and constraints. The central argument is that measuring performance on actual delegated work is necessary to understand agent reliability, even when benchmark performance looks impressive.",
+      "zh": "一位 LessWrong 作者在十周内记录了近 1,000 项 agent 任务，每项任务都从包含背景和约束的详细说明开始。文章的核心观点是，即使 benchmark 表现很亮眼，也必须测量 agent 在实际委托工作中的表现，才能理解其可靠性。",
+      "tags": [
+        "agents",
+        "evaluation",
+        "reliability"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "There may be no clean direction for deception in language models",
+      "url": "https://www.lesswrong.com/posts/6YPufbjBnBGL9JxsE/there-may-be-no-clean-direction-for-deception-in-language",
+      "en": "This post examines whether strategic deception corresponds to a clean direction in model activations. It revisits Apollo's probing work on Llama-3.3-70B-Instruct, which reported AUROC of 0.96–0.999 on realistic deception scenarios, while questioning the prospect of a clean deception direction.",
+      "zh": "这篇文章探讨 strategic deception 是否对应模型 activations 中一个清晰的方向。作者回顾了 Apollo 在 Llama-3.3-70B-Instruct 上的 probing 研究，该研究在较真实的欺骗场景中报告了 0.96–0.999 的 AUROC，同时对是否存在清晰的 deception direction 提出疑问。",
+      "tags": [
+        "evaluation",
+        "alignment",
+        "interpretability"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Anthropic Research",
+      "role": null,
+      "title": "Anthropic Economic Index report: Undercurrents",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "en": "Anthropic Research finds faster labor-productivity growth in US industries more exposed to AI, while cautioning that AI is likely not the only cause. It reports no visible effect on unemployment or wages so far, alongside changes in career plans and job tasks.",
+      "zh": "Anthropic Research 发现，美国 AI 暴露程度较高的行业劳动生产率增长更快，但提醒 AI 很可能并非唯一原因。报告称，目前尚未观察到 AI 对失业率或工资的明显影响，不过职业规划和工作任务正在发生变化。",
+      "tags": [
+        "AI economics",
+        "labor"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Do Reasoning Models Learn When to Revise, or Only How Often?",
+      "url": "https://arxiv.org/abs/2612.21468",
+      "en": "Across six model lineages up to 32B parameters, this paper separates increased revision frequency from better discrimination of when revision helps. SFT and distillation consistently improve that discrimination, whereas preference optimization misses unflagged errors and outcome-reward RL mainly shifts or sharpens existing behavior, challenging the claim that RL teaches models when to reflect.",
+      "zh": "这篇论文覆盖六个最高达 32B 参数的模型谱系，将修改次数增加与更准确判断何时修改有益区分开来。SFT 和 distillation 持续改善这种判断能力，而 preference optimization 无法区分文本中未明确提示的错误，outcome-reward RL 则主要改变整体倾向或放大已有差异，对 RL 能教会模型何时反思的说法提出挑战。",
+      "tags": [
+        "reasoning",
+        "post-training",
+        "distillation",
+        "evaluation"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Did Your Agent Tell You? Evaluating Deviation Disclosure in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.21511",
+      "en": "FIDA-Bench evaluates whether agents disclose unexpected deviations that users need to know about, using 260 realistic tasks and 12 agents. Agents omit an average of 42% of deviations on easy tasks and 71% on challenging tasks; model choice matters much more than harness choice, making disclosure a distinct target for agent evaluation.",
+      "zh": "FIDA-Bench 使用 260 项真实感任务和 12 个 agent，评估它们是否披露用户需要知道的意外偏差。在简单任务中，agent 平均漏报 42% 的偏差，在困难任务中达到 71%；模型选择的影响远大于 harness 选择，说明偏差披露应成为 agent evaluation 的独立目标。",
+      "tags": [
+        "agents",
+        "evaluation",
+        "benchmarks"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Beyond Coding Agents: Deploying LLM Agents for Production Operations at WhatsApp",
+      "url": "https://arxiv.org/abs/2612.21445",
+      "en": "WaOps is deployed at WhatsApp to investigate thousands of infrastructure alerts each month and assist with operational work, using version-controlled skills, a dedicated agent identity, audited execution, and human approval for high-risk changes. Observational studies report median initial alert analysis of about five minutes and engineer consultation on one-third of opened alerts, offering concrete evidence about production agent adoption.",
+      "zh": "WaOps 已在 WhatsApp 部署，每月调查数千条基础设施告警并协助运维，采用版本管理的 skills、专用 agent 身份、可审计的执行环境，以及高风险变更的人工审批。观察性研究显示，首次告警分析的中位耗时约为五分钟，工程师在其打开的三分之一告警中查阅了 WaOps，为生产环境中的 agent 采用情况提供了具体证据。",
+      "tags": [
+        "agents",
+        "tool use",
+        "production"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Nanbeige4.3-3B: Effective On-Policy Distillation for Strong Compact Agents",
+      "url": "https://arxiv.org/abs/2612.22025",
+      "en": "Nanbeige4.3-3B inserts on-policy distillation between SFT and RL, combining token-level teacher supervision on student-generated turns with response-level reward weighting and targeted data curation. The 3B non-embedding-parameter Looped Transformer reportedly leads compared models across 41 benchmarks overall and all nine tested agentic benchmark–harness combinations, making it a relevant compact-agent training recipe.",
+      "zh": "Nanbeige4.3-3B 在 SFT 与 RL 之间加入 on-policy distillation，将 student 自生成轮次上的 token 级 teacher 监督、response 级奖励加权和针对性数据整理结合起来。论文报告，这个具有 3B 非 embedding 参数的 Looped Transformer 在 41 项 benchmark 的整体表现及全部九种 agentic benchmark 与 harness 组合中领先所比较模型，为紧凑 agent 提供了一套值得关注的训练方案。",
+      "tags": [
+        "agents",
+        "post-training",
+        "distillation"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Beyond Teacher Preference: Adapting On-Policy Distillation to Student Capability",
+      "url": "https://arxiv.org/abs/2612.21617",
+      "en": "SCOUT-OPD corrects teacher token targets using estimated success rates of student continuations, addressing cases where the teacher's preferred token leads to worse final answers. Across six math benchmarks, it improves macro Pass@8 over vanilla OPD by 2.95–4.66 percentage points for Qwen3 students while correcting only about 0.004% of tokens, suggesting sparse intervention can improve distillation efficiency.",
+      "zh": "SCOUT-OPD 根据 student 后续生成的预估成功率修正 teacher 的 token 目标，处理 teacher 偏好的 token 反而导致更差最终答案的情况。在六项数学 benchmark 上，它让 Qwen3 student 相较普通 OPD 的 macro Pass@8 提高 2.95–4.66 个百分点，同时仅修正约 0.004% 的 token，说明稀疏干预有望改善 distillation 效率。",
+      "tags": [
+        "distillation",
+        "post-training",
+        "reasoning"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "When to Remember: Working-Set Scheduling for Agentic RL Rollouts",
+      "url": "https://arxiv.org/abs/2612.22039",
+      "en": "QwenKeep switches rollout scheduling from decode concurrency toward cache reuse when estimated prefill savings justify reduced concurrency, jointly budgeting KV cache and recurrent state. Implemented in SGLang, it reports 1.08–3.71× speedups over SGLang Model Gateway across four benchmarks on Qwen3.5-397B, directly targeting the compute cost of multi-turn agentic RL.",
+      "zh": "QwenKeep 在预计节省的 prefill 开销足以抵消并发下降时，将 rollout 调度从优先 decode 并发切换到优先缓存复用，并共同管理 KV cache 与 recurrent state 预算。该方案在 SGLang 上实现，报告在 Qwen3.5-397B 的四项 benchmark 中相较 SGLang Model Gateway 加速 1.08–3.71 倍，直接针对多轮 agentic RL 的 compute 成本。",
+      "tags": [
+        "agents",
+        "post-training",
+        "KV cache",
+        "Qwen"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "When Do Tools Help? Post-Training a 4B Vision-Language Agent for Brain MRI Lesion Localisation",
+      "url": "https://arxiv.org/abs/2612.19153",
+      "en": "This study tests whether RL improvements in a tool-using MRI agent actually depend on tool outputs, using no-tool comparisons and sham outputs. Although the principal run increases tool benefit from 2.5 to 11.0 AP points, three-run average added dependence on returned outputs is indistinguishable from zero, showing why tool-enabled scores alone cannot establish learned tool use.",
+      "zh": "这项研究通过无工具对照和伪造工具输出，检验 MRI agent 经 RL 获得的提升是否真正依赖工具结果。虽然主实验中工具收益从 2.5 提高到 11.0 个 AP 点，但三次运行平均来看，对返回输出新增的依赖程度与零无法区分，说明仅凭启用工具后的分数不足以证明模型学会了 tool use。",
+      "tags": [
+        "tool use",
+        "evaluation",
+        "post-training"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Treating Reasoning as a Cost in Open-World Agentic Planning",
+      "url": "https://arxiv.org/abs/2612.20708",
+      "en": "This paper lets symbolic planners handle routine execution and invokes LLM reasoning for deviations, comparing online replanning with persistent post-episode model revision. In several settings, selective reasoning and retained revisions reduce LLM token expenditure by an order of magnitude or more while maintaining strong performance, highlighting when to invoke reasoning and when to reuse its results.",
+      "zh": "这篇论文让 symbolic planner 负责常规执行，仅在出现偏差时调用 LLM reasoning，并比较在线重新规划与在任务结束后持久更新模型的方法。在若干设置中，选择性 reasoning 和保留模型修订可将 LLM token 消耗降低一个数量级以上，同时保持较强表现，凸显了何时调用 reasoning、何时复用其结果的重要性。",
+      "tags": [
+        "agents",
+        "reasoning",
+        "planning"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "AI Agent Governance with Formal Verification",
+      "url": "https://arxiv.org/abs/2612.19882",
+      "en": "TAP expresses institutional procedures as Lean contracts, generates guards with machine-checked proofs, and checks tool calls through a harness plugin validated by differential testing. It reports 100% constraint satisfaction on 680 held-out SOPBench tasks and improved compliant completion, providing a concrete approach to enforcing formally specified rules outside the model.",
+      "zh": "TAP 将机构流程写成 Lean contracts，生成带有机器检查证明的 guards，再通过经过 differential testing 验证的 harness plugin 检查 tool calls。论文报告，在 680 项 held-out SOPBench 任务上实现 100% 的约束满足率，并改善合规任务完成率，为在模型之外执行形式化规则提供了具体方案。",
+      "tags": [
+        "agents",
+        "alignment",
+        "formal verification",
+        "tool use"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory",
+      "url": "https://arxiv.org/abs/2612.21492",
+      "en": "Uproot treats forgetting as blocking every inference route that can reconstruct a fact, rather than merely deleting records that state it explicitly. It masks memory subsets, uses an adversarial LLM to discover derivation routes, and solves for small deletion sets, testing the approach in a vector-store simulation and a live archival server; this reframes agent-memory deletion around entailment rather than retrieval relevance.",
+      "zh": "Uproot 将遗忘定义为阻断所有能够重新推导出目标事实的路径，而不只是删除明确记载该事实的记录。它通过遮蔽 memory 子集、使用对抗性 LLM 寻找推导路径，并求解较小的删除集合，在 vector-store 模拟和真实 archival server 上测试，使 agent memory 删除的关注点从检索相关性转向逻辑蕴含。",
+      "tags": [
+        "agents",
+        "memory",
+        "evaluation"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Structured Category-wise Selective On-Policy Distillation",
+      "url": "https://arxiv.org/abs/2612.21381",
+      "en": "SCS-OPD separates probability alignment across semantic categories from token allocation within each category, retaining within-category updates only when paired trials improve category loss. Across three seeds and four math benchmarks, it improves Qwen3 accuracy by 0.4–2.8 points over Reverse-KL OPD at 15.5% additional rollout-and-main-update time, exposing a useful tradeoff in distillation objectives.",
+      "zh": "SCS-OPD 将语义类别之间的概率对齐与类别内部的 token 概率分配分开，只有配对试验表明类别内更新能改善 category loss 时才保留该更新。在三个随机种子和四项数学 benchmark 上，它让 Qwen3 相较 Reverse-KL OPD 的准确率提高 0.4–2.8 个百分点，代价是 rollout 与主更新耗时增加 15.5%，揭示了 distillation 目标中的一个实用权衡。",
+      "tags": [
+        "distillation",
+        "post-training",
+        "reasoning"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "AgentMerge: Topology-Agnostic Role Merging for Token-Efficient LLM-based Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.22073",
+      "en": "AgentMerge consolidates multiple agent roles into composite roles, learning merges offline and further combining nodes with similar outputs at runtime. Across six benchmarks with Deepseek-V3, it reports higher average accuracy than compared post-pruning methods with 47.1–56.1% fewer tokens, suggesting role consolidation can be more efficient than simply pruning agents or connections.",
+      "zh": "AgentMerge 将多个 agent 角色合并成复合角色，先离线学习合并方案，再在运行时进一步合并输出相似的节点。在使用 Deepseek-V3 的六项 benchmark 上，它报告平均准确率高于所比较的后剪枝方法，同时减少 47.1–56.1% 的 token，表明角色整合可能比单纯删减 agent 或连接更有效。",
+      "tags": [
+        "multi-agent",
+        "agents",
+        "efficiency"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "比较有思想的一期blog推荐",
+      "url": "https://www.rednote.com/explore/6b1fd35c000000000f032e51?xsec_token=ABGchftS5xn_N9kJLEzYpTyJ4yb3szISS7M0tUdBZbp6c%3D&xsec_source=pc_user",
+      "en": "tabris recommends the introduction to Agent Management Science in 图1, arguing that AMS could become important as swarms grow, and Todd's argument in 图2 that hard-to-verify tasks will progress more slowly rather than block AI development. Other picks include Yibo Jacky Zhang's piece in 图3, a world-modeling view of continual learning in 图7, and 图9's distinctions among preferences as weights, preferences as directions, and one model for all preferences. 图11 covers collaboration-layer design, 图12 introduces PSIVal, and 图5 argues that LLMs can handle some video-generation tasks while diffusion remains essential for realistic visuals and complex natural motion. Bottom line: 图1 (Agent Management Science), 图2 (verification and AI progress), 图9 (preference formulations), 图11 (collaboration-layer design).",
+      "zh": "tabris 推荐图1的 Agent Management Science 入门，认为随着 swarm 可能成为趋势，AMS 未来预计会很重要；图2中 Todd 的核心观点是，难验证任务不会成为 AI 发展的阻碍，只是发展速度不如可验证任务，观点虽不新鲜，但论证扎实。其他推荐包括图3中 Yibo Jacky Zhang 内容极好的文章、图7从 world modeling 角度看 continual learning，以及图9短小精悍的 preferences as weights、preferences as directions 和 one model for all preference。图11讲如何设计 collaboration layer，图12介绍 PSIVal，图5认为 LLMs 可以接管部分 video generation 任务，但逼真的视觉合成和复杂自然运动仍离不开 diffusion models。一句话推荐: 图1 (Agent Management Science), 图2 (验证与 AI 发展), 图9 (preference 的不同表述), 图11 (collaboration layer 设计)。",
+      "tags": [
+        "multi-agent",
+        "agents",
+        "preference optimization"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "让我们开始年前最后一次paper推荐吧",
+      "url": "https://www.rednote.com/explore/6b200034000000000f032917?xsec_token=ABKJFoeEdApB9vzeO2DeIHbuY_jtqrOrFhZKl-EhptMww%3D&xsec_source=pc_user",
+      "en": "tabris shares a year-end paper roundup, especially liking 图1 and 图3, flagging 图6 as worth watching, and finding 图10 interesting. Bottom line: tabris recommends 图1, 图3, 图6, 图10.",
+      "zh": "tabris 开始年前最后一次 paper 推荐，个人比较喜欢图1和图3，图6值得关注，图10也挺有意思。一句话推荐: tabris 推荐图1、图3、图6、图10。",
+      "tags": [
+        "research roundup"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — 鸭基米德",
+      "role": null,
+      "title": "读博不是只有读和不读两个选项",
+      "url": "https://www.rednote.com/explore/6b2008750000000004025212?xsec_token=ABKJFoeEdApB9vzeO2DeIHbq_ohWjU2pl_9Erf3B9EMEs%3D&xsec_source=pc_user",
+      "en": "鸭基米德 argues that a PhD need not be an all-or-nothing commitment: internships, side projects, and part-time arrangements can reduce the time invested without quitting outright. Using a portfolio analogy, the post suggests some people want to leave because they are fully invested rather than because doctoral study itself is wrong for them.",
+      "zh": "鸭基米德 认为，读博不必只有读或不读两个选项：时间是仓位，实习、副业和 part time 都可以减仓，不用一上来就清仓。很多想 quit 的人，真正受不了的可能是全仓投入，而不一定是读博本身。",
+      "tags": [
+        "PhD",
+        "research careers"
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-15T13:16:55.763Z"
+}
