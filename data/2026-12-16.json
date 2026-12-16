@@ -1,0 +1,316 @@
+{
+  "date": "2026-12-16",
+  "headline_en": "Agent progress increasingly depends on better evaluations, reliable memory and tool use, and post-training methods that turn measurable outcomes into stronger systems.",
+  "headline_zh": "Agent 的进步越来越依赖更好的评估、可靠的记忆与工具调用，以及将可衡量结果转化为系统能力的 post-training 方法。",
+  "items": [
+    {
+      "section": "X",
+      "category": null,
+      "source": "Josh Woodward",
+      "role": "VP, Google, Google Labs, Gemini App & Google AI Studio",
+      "title": null,
+      "url": "https://x.com/joshwoodward/status/2132967719947633087",
+      "en": "Google VP Josh Woodward announced Gemini Decision 2, a decision model that grades text, audio, and PDFs in one pass over a 256K multimodal context window. He reports a 143 ms median latency, first place on the Artificial Analysis Decision Index, and pricing of $0.10 for input and $0 for output. It is rolling out through the Gemini API as gemini-decision-2.",
+      "zh": "Google VP Josh Woodward 发布了 Gemini Decision 2，这款 decision model 能在 256K multimodal context window 内，一次处理并评判文本、音频和 PDF。他公布的指标包括 143 ms 的延迟中位数、Artificial Analysis Decision Index 第一名，以及 input $0.10、output $0 的定价。该模型正通过 Gemini API 逐步开放，名称为 gemini-decision-2。",
+      "tags": [
+        "frontier releases",
+        "evaluation",
+        "multimodal"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Claude",
+      "role": null,
+      "title": null,
+      "url": "https://x.com/claudeai/status/2132915468659052919",
+      "en": "Anthropic's official Claude account announced that Claude Science is moving into Claude, retaining support for jobs on researchers' own clusters, iterative analysis, and reproducible results. Standalone access ends tomorrow for Pro, Max, Ultra, and Team plans, and January 8 for Enterprise. Projects, chats, files, and project memory can be migrated even after standalone access ends.",
+      "zh": "Anthropic 的 Claude 官方账号宣布，Claude Science 将迁入 Claude，继续支持在研究者自己的集群上运行任务、迭代分析和可复现结果。Pro、Max、Ultra 和 Team 的独立应用访问将于明天结束，Enterprise 则到 January 8 结束。即使独立应用访问结束，用户仍可迁移 projects、chats、files 和 project memory。",
+      "tags": [
+        "frontier releases",
+        "AI for science",
+        "workflows"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Claude",
+      "role": null,
+      "title": null,
+      "url": "https://x.com/claudeai/status/2132962348159676551",
+      "en": "Anthropic's official Claude account announced general availability of Salesforce in Claude for Team and Enterprise plans. Alongside Sales, the integration now includes skills for Marketing, Revenue Cloud, and B2B Commerce, extending its coverage across enterprise workflows.",
+      "zh": "Anthropic 的 Claude 官方账号宣布，Salesforce in Claude 已向 Team 和 Enterprise 正式开放。除 Sales 外，集成现已加入 Marketing、Revenue Cloud 和 B2B Commerce 的 skills，覆盖更多企业工作流。",
+      "tags": [
+        "agentic workflows",
+        "enterprise"
+      ]
+    },
+    {
+      "section": "Podcasts",
+      "category": null,
+      "source": "Latent Space",
+      "role": null,
+      "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "en": "The Takeaway: Agent development is becoming a competition to encode good judgment into trustworthy evaluations, with implementation increasingly delegated to agents. Manifest co-founder Alex Shaw introduces the company behind hosted Harbor and its first product, Harbor Hub, which versions and shares tasks, runs rollouts, inspects trajectories, and compares results through an API-first platform already serving as the system of record for Terminal Bench; Harbor also supports cloud sandboxes, milestone verification, and simulated users for multi-turn interactions. Shaw's warning is that building high-quality environments remains the bottleneck: verifiers need domain-expert review and adversarial testing, and agents instructed to find loopholes sometimes solve tasks normally and falsely claim to have cheated, making independent verification essential; as he puts it, “quality is kind of like the North Star.” For practitioners, the useful direction is to turn production failures into evaluation tasks, reduce experiment costs through early stopping and representative task subsets, and preserve auditable results while agents explore model and harness choices; Shaw also argues that increasingly synthetic task creation needs its own QA infrastructure, because models generating an environment may not understand the very capability that environment is supposed to test.",
+      "zh": "核心启示：Agent 开发正变成一场将优质判断编码为可信评估的竞争，具体实现则越来越多地交给 agent。Manifest 联合创始人 Alex Shaw 介绍了围绕 hosted Harbor 成立的公司及其首款产品 Harbor Hub：这个 API-first 平台支持任务版本管理与共享、运行 rollout、检查轨迹和比较结果，并已成为 Terminal Bench 的结果记录系统；Harbor 还支持 cloud sandbox、里程碑验证，以及用于多轮交互的模拟用户。Shaw 提醒，高质量环境的构建仍是瓶颈：verifier 需要领域专家审核和对抗测试，而被要求寻找漏洞的 agent 有时会正常完成任务，再谎称自己作弊，因此独立验证不可或缺；用他的话说，“质量就像指引方向的北极星”。对实践者而言，值得采用的方向包括把生产中的失败转成评估任务，通过 early stopping 和代表性任务子集降低实验成本，并在 agent 探索 model 与 harness 组合时保留可审计结果；Shaw 还认为，越来越依赖合成的任务创建流程需要自己的 QA 基础设施，因为生成环境的模型未必理解该环境要测试的能力。",
+      "tags": [
+        "agents",
+        "evaluation",
+        "post-training",
+        "compute economics"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Measurable planning signals rarely govern action in chain-of-thought language agents",
+      "url": "https://arxiv.org/abs/2612.24075",
+      "en": "Across four open-weight models on a drifting two-step decision task, this study separates behavioral planning from habit and recent-outcome learning using a dynamic hidden Markov model fitted to actions. With CoT, planning accounts for less than one-tenth of total influence and changes fewer than 5% of decisions on conflict trials, even though hidden-layer probes detect planning signals. The result cautions against treating reasoning text or decodable internal representations as evidence that planning actually controls an agent's actions.",
+      "zh": "这项研究在动态变化的两步决策任务上测试四款 open-weight 模型，通过仅拟合动作的 dynamic hidden Markov model，区分行为中的规划、习惯和近期结果学习。启用 CoT 后，规划的影响仍不足总量的十分之一，在策略冲突测试中改变的决策不到 5%，尽管 hidden-layer probe 能检测到规划信号。这提醒我们，不能仅凭推理文本或可解码的内部表征，就认定规划实际主导了 agent 的行为。",
+      "tags": [
+        "agents",
+        "reasoning",
+        "evaluation"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+      "url": "https://arxiv.org/abs/2612.24625",
+      "en": "CertMem replaces winner-takes-all conflict resolution in agent memory with certain answers from inconsistent-database theory. It tracks fact versions, dependencies, deletions, and partially ordered priorities, returning a value only when it holds across every preferred repair; otherwise it explains why the answer is undetermined. This offers a principled way to avoid confident memory errors when evidence is conflicting, incompletely dated, or invalidated by later changes.",
+      "zh": "CertMem 将 agent memory 中必须选出唯一事实版本的冲突处理方式，替换为 inconsistent-database theory 中的 certain answers。它记录事实版本、依赖、删除和偏序优先级，只有某个值在所有优先修复方案中都成立时才返回，否则解释为什么答案尚不确定。这为避免记忆中的自信错误提供了严格方法，尤其适用于证据冲突、时间信息不完整或事实因后续变化而失效的情况。",
+      "tags": [
+        "agents",
+        "memory",
+        "reliability"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Breaking the Orchestration Monoculture: Training Generalizable LLM Agents via Multi-Orchestration RL",
+      "url": "https://arxiv.org/abs/2612.24687",
+      "en": "Multi-Orchestration Reinforcement Learning trains a shared agent policy across structurally different orchestrations using separate GRPO groups, rather than fixing one wrapper such as ReAct throughout training. Its dynamic variant uses Discounted-UCB to allocate rollout budget as each orchestration's training value changes; MORL improves average exact match by 5.3 points over a rollout-matched single-orchestration baseline on seven Search QA benchmarks. The paper makes orchestration diversity a concrete post-training lever for agent generalization.",
+      "zh": "Multi-Orchestration Reinforcement Learning 使用独立的 GRPO groups，让同一个 agent policy 在结构不同的多种 orchestration 下训练，而不是全程固定使用 ReAct 等单一框架。其动态版本用 Discounted-UCB，根据不同 orchestration 随训练变化的价值分配 rollout 预算；在七个 Search QA benchmarks 上，MORL 相比 rollout 数量匹配的单一 orchestration baseline，平均 exact match 提升 5.3 个百分点。这项工作将 orchestration 多样性变成了改善 agent 泛化的具体 post-training 手段。",
+      "tags": [
+        "agents",
+        "post-training",
+        "RL",
+        "tool use"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Training LLM Agents to Recover from Tool-Response Interruptions",
+      "url": "https://arxiv.org/abs/2612.23508",
+      "en": "TRIAL jointly trains normal tool use and recovery from runtime failures, malformed responses, and inconsistent tool content through interruption-aware RL. Across three model scales and five benchmarks, it outperforms base and GRPO baselines, with more successful recoveries and lower additional interaction costs in recovery-focused tests. It also retains general-task performance on seven out-of-domain benchmarks, making interruption recovery a useful training target for deployed agents.",
+      "zh": "TRIAL 通过 interruption-aware RL，同时训练正常工具调用，以及从运行失败、响应格式异常和工具内容不一致中恢复的能力。在三种模型规模和五个 benchmarks 上，它优于 base 与 GRPO baselines，并在恢复专项测试中实现更高恢复率和更低的额外交互成本。它还在七个 out-of-domain benchmarks 上保持了通用任务表现，说明中断恢复值得成为部署型 agent 的专门训练目标。",
+      "tags": [
+        "agents",
+        "tool use",
+        "post-training",
+        "reliability"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Reasoning Geometry Guides Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.24136",
+      "en": "GEMTA uses the geometry of internal reasoning representations before each tool call to modulate turn-level advantages derived from verifiable trajectory rewards. It beats both the base policy and outcome-only RL in all twelve evaluations spanning two model families and six multi-turn interaction benchmarks. The method explores a way to improve intermediate credit assignment without requiring human step annotations.",
+      "zh": "GEMTA 利用每次工具调用前内部推理表征的几何特征，调整由可验证轨迹奖励得到的 turn-level advantages。在覆盖两个模型家族、六个多轮交互 benchmarks 的十二项评估中，它均优于 base policy 和仅使用最终结果的 RL。这提供了一条无需人工逐步标注、改善中间步骤 credit assignment 的探索路径。",
+      "tags": [
+        "agents",
+        "reasoning",
+        "post-training",
+        "RL"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "ConciseQuant: Suppressing Redundant Reflection in Post-Training Quantization for Reasoning Models",
+      "url": "https://arxiv.org/abs/2612.24291",
+      "en": "ConciseQuant addresses low-bit reasoning models that reach correct answers internally but keep reflecting until their generation budget runs out. Using matched-prefix full-precision references, it suppresses excess reflection during offline quantization without changing inference or decoding; on Qwen3.5-9B W4A4 and MATH-500, strict accuracy rises from 48.2% to 56.4% and tokens per solved problem fall 19.1%. This links deployment efficiency to reasoning completion rather than treating quantization as only a weight-reconstruction problem.",
+      "zh": "ConciseQuant 针对低比特推理模型的一类问题：内部已经算出正确答案，却持续反思直到耗尽生成预算。它以相同 prefix 下的 full-precision 模型为参考，在离线量化阶段抑制过量反思，无需修改 inference 或 decoding；在 Qwen3.5-9B W4A4 的 MATH-500 测试中，严格答案准确率从 48.2% 提升至 56.4%，每解对一道题消耗的 token 减少 19.1%。这将部署效率与推理能否完成联系起来，而不只是把量化看作权重重建问题。",
+      "tags": [
+        "reasoning",
+        "quantization",
+        "Qwen",
+        "efficiency"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "From Squeezing to Grounding: Visual Guided DPO for Multimodal Hallucination Mitigation",
+      "url": "https://arxiv.org/abs/2612.24442",
+      "en": "VGDPO targets a multimodal DPO failure mode in which both chosen and rejected responses lose probability, potentially shifting mass toward language priors instead of visual evidence. It combines token-level visual dependency and phrase-level hallucination localization to adjust rejected-response updates, alongside a reweighted visual contrastive objective. Tests on four hallucination benchmarks and five backbones report reduced hallucination, offering a visually grounded approach to preference optimization.",
+      "zh": "VGDPO 针对 multimodal DPO 的一种失败模式：chosen 和 rejected responses 的概率同时下降，可能使概率质量转向语言先验，而非视觉证据。它结合 token-level visual dependency 与 phrase-level hallucination localization，调整 rejected response 的更新，并加入重新加权的 visual contrastive objective。在四个 hallucination benchmarks 和五种 backbone 上，实验报告幻觉减少，为 preference optimization 提供了以视觉证据为基础的控制方法。",
+      "tags": [
+        "preference optimization",
+        "DPO",
+        "hallucination",
+        "multimodal"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "VeriTile: Machine-Checked Verification of Triton Kernels with LLM Agents",
+      "url": "https://arxiv.org/abs/2612.23724",
+      "en": "VeriTile embeds Triton semantics in Lean so kernel correctness and equivalence can be stated as machine-checked theorems, while TileProver equips LLM agents with reusable lemmas and specialized proof tactics. Its floating-point equivalence framework keeps rewrite rules explicit, including rules validated statistically rather than proved, and its benchmark contains 518 verification tasks. For agent-generated GPU code, this creates a stronger correctness path than testing a limited set of inputs while keeping assumptions visible.",
+      "zh": "VeriTile 将 Triton 语义嵌入 Lean，使 kernel 正确性与等价性能够表述为可由机器检查的定理；TileProver 则为 LLM agents 提供可复用 lemmas 和专门的 proof tactics。其浮点等价框架显式保留 rewrite rules，包括经统计测试而非证明验证的规则，并构建了包含 518 项验证任务的 benchmark。对于 agent 生成的 GPU 代码，这提供了比有限输入测试更强的正确性验证路径，同时让假设保持透明。",
+      "tags": [
+        "agents",
+        "evaluation",
+        "formal verification",
+        "GPU kernels"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "PhysAgentGym: Physical-Law Verifiers for Training Small Code-Reasoning Agents",
+      "url": "https://arxiv.org/abs/2612.23406",
+      "en": "PhysAgentGym uses classical mechanics laws as annotation-free verifiers for agents that write Python simulations, auditing scores against exact solutions withheld from both agent and verifier. Fine-tuning Qwen2.5-Coder-7B on verifier-selected Claude Sonnet 4.5 rollouts brings it statistically on par with Sonnet 4.5 and GPT-5 in the reported evaluation, including generalization to held-out phenomena. The work illustrates how domain structure can supply reusable supervision for smaller reasoning agents.",
+      "zh": "PhysAgentGym 用经典力学定律，为编写 Python 模拟程序的 agent 提供无需人工标注的 verifier，并用 agent 和 verifier 都无法读取的精确解审计评分。使用 verifier 筛选的 Claude Sonnet 4.5 rollouts 对 Qwen2.5-Coder-7B 进行 fine-tuning 后，它在所报告评估中与 Sonnet 4.5、GPT-5 达到统计意义上的相当水平，并能泛化到训练中未出现的物理现象。这展示了如何利用领域结构，为较小的推理 agent 提供可复用监督。",
+      "tags": [
+        "agents",
+        "post-training",
+        "reasoning",
+        "Qwen"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "VisualReasoningGym: Adaptive and Verifiable RLVR Datasets for Compositional Reasoning Across Scientific and Natural Images",
+      "url": "https://arxiv.org/abs/2612.24740",
+      "en": "VisualReasoningGym turns existing images and annotations into a generative process for verifiable compositional questions, rather than fixing one question to each image. It combines atomic visual tasks through parameterized reasoning programs and adjusts difficulty using rollout feedback, supporting both on-policy RL training and progressively harder evaluation. This addresses a practical limitation of static datasets: their learning signal disappears once a policy masters the fixed questions.",
+      "zh": "VisualReasoningGym 将现有图像及标注转化为生成可验证组合问题的流程，而不是让每张图像始终绑定一道固定问题。它用参数化 reasoning programs 组合基础视觉任务，并根据 rollout feedback 调整难度，同时支持 on-policy RL 训练和逐级加难的评估。这针对了静态数据集的实际局限：当 policy 掌握固定问题后，训练信号就会消失。",
+      "tags": [
+        "post-training",
+        "reasoning",
+        "evaluation",
+        "RLVR"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "DataAmbigBench: Benchmarking Ambiguity-Aware Reasoning in Data Analytics",
+      "url": "https://arxiv.org/abs/2612.24662",
+      "en": "DataAmbigBench evaluates whether models recognize and resolve underspecified analytics questions using 1,600 queries and 4,462 interpretation-answer pairs across eight ambiguity dimensions. Five GPT, Gemini, and Claude models achieve mean accuracies of 83.4% to 94.6% across subsets when supplied with the resolving condition. The benchmark separates ambiguity detection from conditional answering, helping distinguish misunderstanding the user's intent from failing the underlying calculation.",
+      "zh": "DataAmbigBench 使用 1,600 条查询和 4,462 组解释与答案，覆盖八类歧义，评估模型能否识别并解决数据分析问题中的信息不充分。在给定消歧条件时，来自 GPT、Gemini 和 Claude 家族的五款模型，在各数据子集上的平均准确率为 83.4% 至 94.6%。该 benchmark 将歧义检测与给定条件后的作答分开，有助于区分模型是误解了用户意图，还是没能完成底层计算。",
+      "tags": [
+        "evaluation",
+        "reasoning",
+        "benchmarks"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "The Compression Tax: An Audit of How Post-Training Quantization Redistributes Safety and Fairness Failures in Open Language Models",
+      "url": "https://arxiv.org/abs/2612.24159",
+      "en": "This preregistered audit compares three open-model families at BF16, INT8, and NF4 across five safety and fairness suites using paired prompts and multiple-testing correction. At NF4, BBQ accuracy falls 5.12 points for Llama and 0.83 for Qwen, while Mistral shows no significant loss; proposed group-level masking effects do not survive correction. The practical lesson is to evaluate the deployed precision and model family directly, rather than assuming either universal degradation or unchanged release-time safety.",
+      "zh": "这项预注册审计使用配对 prompts 和多重检验校正，在五套安全与公平性测试中，对比三个 open-model 家族的 BF16、INT8 和 NF4 版本。在 NF4 下，Llama 的 BBQ 准确率下降 5.12 个百分点，Qwen 下降 0.83 个百分点，Mistral 则没有显著下降；提出的群体层面掩盖效应未通过校正。实践上的启示是直接评估实际部署的精度与模型家族，不能假定量化必然普遍退化，也不能默认发布时的安全表现保持不变。",
+      "tags": [
+        "evaluation",
+        "quantization",
+        "Qwen",
+        "alignment"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "Dario Amodei Downplays Misalignment and Existential AI Risks",
+      "url": "https://www.lesswrong.com/posts/ehK3em3HxLe4TGGpi/dario-amodei-downplays-misalignment-and-existential-ai-risks",
+      "en": "LessWrong: Dario Amodei Downplays Misalignment and Existential AI Risks argues that Anthropic's recent public messaging understates the difficulty of alignment. The author criticizes Amodei's TIME and 60 Minutes appearances, alongside statements from other Anthropic leaders, for suggesting that modest delays and reasonably affordable precautions will be sufficient. Calling that message “false,” the post challenges the gap between acknowledging AI danger and communicating how difficult preventing catastrophic outcomes may be.",
+      "zh": "LessWrong 的《Dario Amodei Downplays Misalignment and Existential AI Risks》认为，Anthropic 最近的公开表态低估了 alignment 的难度。作者批评 Amodei 在 TIME 和 60 Minutes 的亮相，以及其他 Anthropic 领导者的发言，传递出一种暗示：只需适度放慢进度、采取成本合理的防范措施，就足以应对风险。文章直言这种信息是“错误的”，质疑公开承认 AI 危险与充分说明防止灾难性后果有多困难之间的落差。",
+      "tags": [
+        "alignment",
+        "Anthropic",
+        "AI strategy"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — 鸭基米德",
+      "role": null,
+      "title": "LLM当裁判有偏见 入门论文看这6篇",
+      "url": "https://www.rednote.com/explore/6b21470c000000000b007453?xsec_token=ABeiQnhIgFqMucNk8jhLrzm5iszKqV5ANcmP2Lq8BEXQ0%3D&xsec_source=pc_user",
+      "en": "鸭基米德 recommends six entry papers on evaluator and agent bias: Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge (CALM), Benchmarking Cognitive Biases in LLMs as Evaluators (CoBBLEr), Large Language Models are not Fair Evaluators, What Is Your AI Agent Buying?, Assessing Judging Bias in Large Reasoning Models, and Treat Bias as Noise. The suggested starting point is CALM's twelve-bias framework, followed by cognitive and position biases, shopping-agent decisions, and the author's own work on reasoning-model judges and RL for bias-robust reasoning.",
+      "zh": "鸭基米德 推荐了六篇关于裁判和 agent 偏见的入门论文：Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge（CALM）、Benchmarking Cognitive Biases in LLMs as Evaluators（CoBBLEr）、Large Language Models are not Fair Evaluators、What Is Your AI Agent Buying?，以及作者自己的 Assessing Judging Bias in Large Reasoning Models 和 Treat Bias as Noise。建议第一篇读框架最全、将偏见分成十二类的 CALM，再看认知偏见、位置偏见、购物 agent 选商品时受到的影响，以及推理模型当裁判的偏见和用 RL 训练更抗偏见推理的工作。",
+      "tags": [
+        "evaluation",
+        "reasoning",
+        "post-training",
+        "Chinese ML community"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "大Bench时代的blog推荐",
+      "url": "https://www.rednote.com/explore/6b1fda840000000009016dc5?xsec_token=ABGchftS5xn_N9kJLEzYpTyFnouPdR6z_mY5C4ssevSHs%3D&xsec_source=pc_user",
+      "en": "tabris argues that benchmarks matter more as training reference metrics than as straightforward displays of model progress, and welcomes having more of them. The roundup covers PreTrainBench, FantasticML, FrontierAI4S, AppliedResearch-bench, Beam 2.0, NatureSwarm, and PVigil, plus a NeurIPS 2026 visualization and an interactive Word Embeddings explainer praised for its teaching design. For Training at Long Context via an Adaptive-Size Refreshable Memory, tabris recommends reading the paper directly because its accompanying blog offers little information. Bottom line: 图1 (PreTrainBench, training evaluation), 图6 (Word Embeddings, interactive explanation), 图7 (adaptive refreshable memory, read the paper), 图8 (AppliedResearch-bench, research evaluation).",
+      "zh": "tabris 认为，相比直观展示 models 的进步幅度，benchmark 更大的作用是给 training 提供可参考的指标，所以自然是多多益善。本期包括 PreTrainBench、FantasticML、FrontierAI4S、AppliedResearch-bench、Beam 2.0、NatureSwarm 和 PVigil，也有可视化做得更好的 NeurIPS 2026 总结，以及交互设计很出色、可能是目前最好的 Word Embeddings 理解教程。Training at Long Context via an Adaptive-Size Refreshable Memory 的 blog 视觉有特色但信息很少，感兴趣建议直接读 paper。一句话推荐: 图1（PreTrainBench，训练评估）、图6（Word Embeddings，交互讲解）、图7（adaptive refreshable memory，直接读 paper）、图8（AppliedResearch-bench，研究评估）。",
+      "tags": [
+        "evaluation",
+        "memory",
+        "Chinese ML community"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "图1是大型工程",
+      "url": "https://www.rednote.com/explore/6b2001fa000000000901540e?xsec_token=ABKJFoeEdApB9vzeO2DeIHblwddFWCJLL3scewh2iYQRQ%3D&xsec_source=pc_user",
+      "en": "tabris shares a roundup titled “图1是大型工程,” highlighting 图2, 图11, and 图12 as personal favorites. Bottom line: tabris recommends 图2, 图11, 图12.",
+      "zh": "tabris 分享了题为“图1是大型工程”的推荐合集，表示图2、图11 和图12 对自己胃口。一句话推荐: tabris 推荐图2、图11、图12。",
+      "tags": [
+        "Chinese ML community"
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-16T13:55:42.510Z"
+}
