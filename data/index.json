@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-17",
+    "count": 23,
+    "headline_en": "Agents are becoming more useful in real workflows, while new research tests whether apparent reasoning gains survive stronger baselines and deployment-focused evaluation.",
+    "generatedAt": "2026-12-17T13:03:18.175Z"
+  },
+  {
     "date": "2026-12-16",
     "count": 20,
     "headline_en": "Agent progress increasingly depends on better evaluations, reliable memory and tool use, and post-training methods that turn measurable outcomes into stronger systems.",

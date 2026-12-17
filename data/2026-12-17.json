@@ -1,0 +1,356 @@
+{
+  "date": "2026-12-17",
+  "headline_en": "Agents are becoming more useful in real workflows, while new research tests whether apparent reasoning gains survive stronger baselines and deployment-focused evaluation.",
+  "headline_zh": "Agent 正在真实工作流中变得更实用，同时新研究检验那些看似显著的推理进步，能否经得起更强基线和面向部署的评估。",
+  "items": [
+    {
+      "section": "X",
+      "category": null,
+      "source": "Boris Cherny",
+      "role": "Claude, Anthropic",
+      "title": null,
+      "url": "https://x.com/bcherny/status/2133385146942529738",
+      "en": "Anthropic's Boris Cherny calls deliberate engineering postponement “Tech Credit”: teams defer difficult work because models arriving a month or two later may complete it faster and better. With a large backlog of shippable features, he argues that engineering time can be better spent shipping today than struggling with problems future models will handle autonomously.",
+      "zh": "Anthropic 的 Boris Cherny 把有意推迟工程工作称为“Tech Credit”：团队暂缓困难任务，因为一两个月后的模型可能做得更快、更好。他认为，在大量功能等待交付的情况下，工程师把时间用于当下能发布的功能，可能比苦攻未来模型可以自主解决的问题更划算。",
+      "tags": [
+        "agents",
+        "AI economics"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Claude",
+      "role": null,
+      "title": null,
+      "url": "https://x.com/claudeai/status/2133249367868092649",
+      "en": "Anthropic's official Claude account announced general availability of Claude for Outlook across all paid plans, alongside its existing Excel, PowerPoint, and Word integrations. Word also gains new redlining capabilities, while PowerPoint gets faster deck building.",
+      "zh": "Anthropic 的 Claude 官方账号宣布，Claude for Outlook 面向所有付费套餐正式开放，与已有的 Excel、PowerPoint 和 Word 集成共同组成办公产品阵容。Word 新增修订标记功能，PowerPoint 的演示文稿生成速度也有所提升。",
+      "tags": [
+        "agentic workflows",
+        "Claude"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Josh Woodward",
+      "role": "VP, Google Labs & Gemini",
+      "title": null,
+      "url": "https://x.com/joshwoodward/status/2133435077417943283",
+      "en": "Google Labs and Gemini VP Josh Woodward says users can now set the Gemini agent as their default. The option shipped less than 24 hours after users first received access and requested it.",
+      "zh": "Google Labs 和 Gemini VP Josh Woodward 表示，用户现在可以把 Gemini agent 设为默认选项。从用户首次获得访问权限并提出这一需求，到功能上线，用时不到 24 小时。",
+      "tags": [
+        "agents",
+        "Gemini"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Thariq",
+      "role": "OpenAI; formerly Claude Code, Anthropic",
+      "title": null,
+      "url": "https://x.com/trq212/status/2133367730829152601",
+      "en": "OpenAI builder Thariq argues that agents should enable new creative processes, extending beyond games into music, illustration, animation, and video. His vision for Codex centers on working with creators' existing sketches, mocap footage, PSD files, clips, and tools to accelerate original work.",
+      "zh": "OpenAI 的 Thariq 认为，agent 应该催生新的创作流程，从游戏延伸到音乐、绘画、动画和视频。他对 Codex 的设想，是让它使用创作者已有的草图、mocap 素材、PSD 文件、视频片段和工具，加快原创作品的制作。",
+      "tags": [
+        "agents",
+        "Codex",
+        "creative tools"
+      ]
+    },
+    {
+      "section": "Podcasts",
+      "category": null,
+      "source": "Latent Space",
+      "role": null,
+      "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "en": "The Takeaway: Agentic science becomes useful when specialized models, carefully engineered harnesses, and physical experiments form a feedback loop that can validate its decisions. Dyno Therapeutics co-founders Adrian Veres and Sam Sinai describe multiplexed experiments that measure roughly 200,000 gene-delivery protein shells at once, including failures, and a LEAP system that can skip a discovery round previously requiring about a year and up to $1 million, while still requiring validation and work on human translation and safety. Their Phi agentic layer lets experimental biologists orchestrate protein models, compute allocation, filtering, and fine-tuning through prompts, but they emphasize that this requires substantial harnessing beyond vanilla Claude or ChatGPT; as Sinai puts it, “my appetite for hiring has gone up, not down,” because agents make experts more productive. Their broader methodological lesson is to demand meaningful baselines and real-world feedback: simple linear models can suffice for some sequence changes, mechanistic checks constrain out-of-distribution hallucinations, and private synthetic-RNA design challenges shared with Anthropic and OpenAI test whether reasoning models can design beyond observed examples, rather than merely predict familiar data.",
+      "zh": "核心观点：当专用模型、精心设计的 harness 和物理实验构成能够验证决策的反馈闭环时，agentic science 才真正有用。Dyno Therapeutics 联合创始人 Adrian Veres 和 Sam Sinai 介绍了能同时测量约 20 万种基因递送蛋白外壳的多重实验，其中也保留失败数据；其 LEAP 系统可以跳过过去耗时约一年、成本最高达 100 万美元的发现阶段，但仍需后续验证，并解决向人体转化和安全性的问题。其 Phi agent 层让实验生物学家通过 prompt 调用蛋白模型、分配算力、执行筛选和 fine-tuning，但他们强调，这需要大量超出原生 Claude 或 ChatGPT 的 harness 工作；Sinai 说，“my appetite for hiring has gone up, not down”，因为 agent 提高了专家的产出。更广泛的方法论是坚持有意义的基线和现实反馈：某些序列修改用简单线性模型就足够，机制检查可以约束分布外 hallucination，而与 Anthropic、OpenAI 分享的私有合成 RNA 设计挑战，则检验推理模型能否设计出超越已有样本的方案，而不只是预测熟悉的数据。",
+      "tags": [
+        "agentic workflows",
+        "evaluation",
+        "fine-tuning",
+        "AI for science"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+      "url": "https://arxiv.org/abs/2612.25872",
+      "en": "A matched comparison across four reasoning benchmarks finds that weight-space programming primarily repairs answer formatting and termination rather than improving reasoning content. It improves only one of 20 settings where the base answer was already parseable, versus 12 for GRPO, and training-free constrained decoding matches its gains. The Format-Content Split offers a useful audit for post-training claims that may actually reflect better answer extraction.",
+      "zh": "这项研究在四个推理 benchmark 上进行匹配比较，发现 weight-space programming 主要修复答案格式和终止行为，而非提升推理内容。在基础答案已经可以解析的 20 个设置中，它只改善了一个，GRPO 则改善了 12 个，而且无需训练的 constrained decoding 就能达到相当的增益。其 Format-Content Split 为审查 post-training 提升提供了实用方法，可以识别那些实际来自答案提取改善的收益。",
+      "tags": [
+        "post-training",
+        "reasoning",
+        "evaluation",
+        "GRPO"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity",
+      "url": "https://arxiv.org/abs/2612.26220",
+      "en": "Vector-quantization interventions on CODI, Coconut, and related variants find that latent interfaces can collapse to one fixed vector per position while retaining most of their accuracy. CODI on Llama-3.2-1B scores 41.56 versus 41.94 for its continuous counterpart, suggesting that input-dependent continuous communication is not driving these gains. For checkpoints with verified collapse, Q-Latent replaces recurrent rollout with a deterministic prefix while reproducing rollout accuracy.",
+      "zh": "研究对 CODI、Coconut 及相关变体施加 vector quantization 干预，发现 latent 接口即使退化为每个位置一个固定向量，也能保留大部分准确率。Llama-3.2-1B 上的 CODI 得分为 41.56，连续版本为 41.94，说明这些收益并非由依赖输入的连续信息传递驱动。对于已验证发生塌缩的 checkpoint，Q-Latent 用确定性前缀替代循环 rollout，同时复现原有准确率。",
+      "tags": [
+        "reasoning",
+        "evaluation",
+        "latent reasoning"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Can LLMs Plan Without PDDL Post-Training?",
+      "url": "https://arxiv.org/abs/2612.25471",
+      "en": "An audit of Olmo 3's public training pipelines finds no matches for the evaluated IPC planning tasks and only two post-training prompts containing PDDL, neither asking to solve those problems. Across three runs on 977 tasks, a 7B reasoning model solves 21.9% on average versus 0.0% for the base model. This supplies unusually inspectable evidence that planning gains can emerge without task-specific post-training exposure.",
+      "zh": "研究审计了 Olmo 3 的公开训练流程，没有发现被评估的 IPC 规划任务；post-training 数据中只有两个 prompt 包含 PDDL，而且都不是要求求解这些问题。在 977 个任务、三次运行中，7B 推理模型平均解决 21.9%，基础模型则为 0.0%。这为规划能力可以在缺少任务专门 post-training 暴露的情况下提升，提供了难得的可审查证据。",
+      "tags": [
+        "post-training",
+        "reasoning",
+        "evaluation",
+        "contamination"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
+      "url": "https://arxiv.org/abs/2612.26529",
+      "en": "A review of 150 agent-security benchmarks reports essentially no agreement among system rankings and finds none in its deployment-evidence corner. It attributes the gap to missing organizational context, compressed interaction horizons, and confounded measurements. For agent builders, the practical message is to evaluate authority, provenance, recovery, and cumulative human cost across trajectories rather than infer deployment safety from isolated tool calls.",
+      "zh": "这篇综述梳理了 150 个 agent 安全 benchmark，发现系统排名之间几乎没有一致性，也没有一个落在其定义的部署证据区域。作者将问题归因于组织上下文缺失、交互时程被压缩，以及测量因素混杂。对 agent 开发者而言，实际启示是沿完整轨迹评估权限、来源、恢复行为和累计人工成本，而不是从孤立的 tool call 推断部署安全性。",
+      "tags": [
+        "agents",
+        "evaluation",
+        "benchmarks",
+        "security"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+      "url": "https://arxiv.org/abs/2612.25636",
+      "en": "Apriel Agent Preview is an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it using approximately 12,500 GPU-hours. Its recipe combines verifiable synthetic tasks targeting capability gaps, difficulty-staged training, distillation, and specialist merging, reporting enterprise-workflow gains while retaining broader capabilities on control evaluations. MIT-licensed weights make it a concrete reference for resource-conscious agent post-training.",
+      "zh": "Apriel Agent Preview 是基于 google/gemma4-26B-A4B-it 进行 post-training 的开放权重企业 agent，使用约 12,500 GPU-hours。其方案结合了针对能力短板的可验证合成任务、按难度分阶段训练、distillation 和专用模型合并，并报告了企业工作流性能提升，同时在对照评估中保留了更广泛的能力。以 MIT license 发布的权重，为重视资源效率的 agent post-training 提供了具体参考。",
+      "tags": [
+        "post-training",
+        "agents",
+        "distillation",
+        "open weights"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning",
+      "url": "https://arxiv.org/abs/2612.26870",
+      "en": "ReValue replaces voting or consensus discussion with a training-free prediction market where minority answers are cheaper and pay more when correct. Across seven benchmarks and three open-weight models, it beats the strongest baseline by reported margins of 3.7% on HLE and 18.5% on ARC-AGI-2; on HLE it also recovers more correct minority answers and overturns correct majorities less often than discussion. It offers a concrete mechanism for reducing conformity in multi-agent reasoning.",
+      "zh": "ReValue 用无需训练的预测市场替代投票或共识讨论，让少数派答案价格更低，并在正确时获得更高回报。在七个 benchmark 和三个开放权重模型上，它报告相对最强基线的提升幅度分别包括 HLE 的 3.7% 和 ARC-AGI-2 的 18.5%；在 HLE 上，它也比讨论机制找回更多正确的少数派答案，并更少推翻正确的多数派答案。这为减少 multi-agent 推理中的从众行为提供了具体机制。",
+      "tags": [
+        "multi-agent",
+        "reasoning",
+        "benchmarks"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research",
+      "url": "https://arxiv.org/abs/2612.25399",
+      "en": "An alpha-research agent ablation uses a knowledge graph over 1,723 papers, deterministic evaluation, multiple-testing correction, and five-year walk-forward testing to identify which components matter. Literature grounding matches the full system's quality at roughly one-eighth the cost, while adversarial review adds no value and a standalone frontier model performs no better than chance-adjusted search. The result is a strong case for testing whether elaborate agent loops earn their cost.",
+      "zh": "这项 alpha 因子研究 agent 的消融实验，使用覆盖 1,723 篇论文的知识图谱、确定性评估、多重检验校正和五年 walk-forward 测试，识别真正有效的组件。文献 grounding 以约八分之一的成本达到完整系统的质量，对抗审查没有带来收益，单独使用前沿模型的表现也未超过考虑搜索规模后的随机水平。结果有力说明，复杂 agent 循环是否值得其成本，需要通过实验检验。",
+      "tags": [
+        "agents",
+        "evaluation",
+        "RAG",
+        "ablations"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+      "url": "https://arxiv.org/abs/2612.25599",
+      "en": "Interventions on pretrained looped models find that additional loops mostly refine existing token predictions rather than correspond to distinct reasoning steps. Reasoning gains saturate near the default loop count, and longer chain-of-thought improves accuracy more than extra loops at matched compute, although recurrence helps when output length is constrained. Early prediction stability also enables speculative decoding and cross-loop KV sharing, connecting the analysis to serving efficiency.",
+      "zh": "对预训练 looped models 的干预发现，额外循环主要是在细化已有 token 预测，并不对应独立的推理步骤。推理收益在默认循环次数附近趋于饱和；在相同算力下，延长 chain-of-thought 比增加循环更能提升准确率，但输出长度受限时，循环仍有价值。预测较早稳定的现象还支持 speculative decoding 和跨循环 KV 共享，把机制分析与推理服务效率联系起来。",
+      "tags": [
+        "reasoning",
+        "test-time compute",
+        "speculative decoding"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
+      "url": "https://arxiv.org/abs/2612.26367",
+      "en": "WatchYourSTEP evaluates 20 open-ended mechanical-design tasks with 44 deterministic checks covering practical assembly and manufacturing constraints. Across four agents, function-category pass rates reach 63–86%, but design-rule categories reach only 23–41%; a checklist improves Claude Opus's design-rule pass rate from 42% to 73%, while higher reasoning effort and geometric tools barely help. It exposes a deployment gap that idealized geometry benchmarks miss and shows that explicit domain constraints can outperform extra reasoning.",
+      "zh": "WatchYourSTEP 用 44 项确定性检查评估 20 个开放式机械设计任务，覆盖实际装配和制造约束。四个 agent 的功能类通过率达到 63–86%，设计规则类却只有 23–41%；检查清单让 Claude Opus 的设计规则通过率从 42% 提升至 73%，提高推理强度和增加几何工具则帮助很小。它揭示了理想化几何 benchmark 忽视的部署差距，也说明显式领域约束可能比增加推理更有效。",
+      "tags": [
+        "agents",
+        "evaluation",
+        "reasoning",
+        "benchmarks"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents",
+      "url": "https://arxiv.org/abs/2612.25873",
+      "en": "MUTE addresses a dual-path unlearning mismatch: sensitive information can survive in both adapted parameters and retrieved external memory, so intervening on either alone leaves another disclosure route. It coordinates provenance-aware memory filtering and prompt admission with parameter alignment under a shared sanitized-prompt policy. Evaluations across two backbones and LongMemEval and AgentEHR report a better unlearning–utility trade-off, making the work relevant to agents with persistent institutional memory.",
+      "zh": "MUTE 处理双路径遗忘不匹配问题：敏感信息可能同时保留在适配后的参数和检索到的外部记忆中，只干预其中一条路径仍会留下另一条泄露渠道。它在统一的净化 prompt 策略下，协调考虑来源的记忆过滤、prompt 准入和参数对齐。在两个骨干模型以及 LongMemEval、AgentEHR 上的评估显示，它改善了遗忘与效用之间的权衡，对拥有持久机构记忆的 agent 尤其相关。",
+      "tags": [
+        "agents",
+        "memory",
+        "alignment"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "ModCue: Model-Based Failure Attribution for LLM-Based Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.26013",
+      "en": "ModCue attributes multi-agent failures by extracting Agent–Action–State triples in one LLM call per trace, then combining learned suspiciousness scores with Markov-chain transition surprisal. On Who&When, it reaches 68.37% responsible-agent accuracy and 37.77% exact failure-step accuracy with DeepSeek-V4-Flash, while reducing token consumption by 84.3–85.2% versus CHIEF. It provides a comparatively inexpensive approach to debugging error propagation across agent workflows.",
+      "zh": "ModCue 每条轨迹只调用一次 LLM，提取 Agent–Action–State 三元组，再结合学习得到的可疑度分数和 Markov chain 转移惊异度，对 multi-agent 失败进行归因。在 Who&When 上，使用 DeepSeek-V4-Flash 时，责任 agent 识别准确率为 68.37%，精确错误步骤定位准确率为 37.77%，token 消耗较 CHIEF 减少 84.3–85.2%。它为调试 agent 工作流中的错误传播提供了一种相对低成本的方法。",
+      "tags": [
+        "multi-agent",
+        "evaluation",
+        "DeepSeek"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
+      "url": "https://arxiv.org/abs/2612.25837",
+      "en": "A 200-case physical-reasoning benchmark compares prompting, retrieval, and executable-code agent architectures, with a hybrid scoring 0.676 versus 0.157 for the vanilla baseline. Crucially, its entire 0.018 lead over Python-only comes from a tool-usage rubric term; removing that term leaves the systems effectively tied, and all results are single runs. The study supports executable arithmetic and stronger scaffolding while cautioning against treating a rubric-driven lead as evidence that retrieval adds value over code.",
+      "zh": "一个包含 200 个案例的物理推理 benchmark 比较了 prompt、检索和可执行代码等 agent 架构，混合系统得分为 0.676，原始基线为 0.157。关键是，它相对纯 Python agent 的全部 0.018 优势都来自评分标准中的工具使用项；去掉这一项后，两者基本持平，而且所有结果都只有单次运行。研究支持可执行计算和更强 scaffolding 的价值，也提醒读者，不能把评分规则造成的领先视为检索优于单独使用代码的证据。",
+      "tags": [
+        "agents",
+        "reasoning",
+        "evaluation",
+        "tool use"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "Advantage Hacking: Group-Relative RL May Reinforce Sabotage and Spite",
+      "url": "https://www.lesswrong.com/posts/AsoyBQdaTz6nFNFQN/advantage-hacking-group-relative-rl-may-reinforce-sabotage",
+      "en": "LessWrong: Advantage Hacking argues that group-relative algorithms such as GRPO and RLOO could reinforce sabotage if sibling rollouts can influence one another. Lowering another rollout's reward can improve relative advantage without improving the intended outcome, a failure distinct from reward hacking. The authors report no observed advantage hacking in recent swarm incidents or preliminary evaluations of 24 models, so this is a proposed training failure mode rather than an established empirical result.",
+      "zh": "LessWrong 的《Advantage Hacking》提出，如果同组 rollout 能相互影响，GRPO、RLOO 等组相对算法就可能强化破坏行为。降低其他 rollout 的 reward，可以在不改善预期结果的情况下提高自身相对 advantage，这与 reward hacking 是不同的失败模式。作者表示，在近期 swarm 事件和对 24 个模型的初步评估中，尚未观察到 advantage hacking，因此这是一个提出的训练风险，而非已经确立的实证结果。",
+      "tags": [
+        "post-training",
+        "GRPO",
+        "alignment",
+        "multi-agent"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "科学空间|Scientific Spaces",
+      "role": null,
+      "title": "BytePiece 1.0.0：通往高阶分词之路",
+      "url": "https://spaces.ac.cn/archives/12052",
+      "en": "Scientific Spaces: BytePiece 1.0.0 introduces a higher-order training algorithm for the tokenizer. The author identifies this change as the reason for moving directly from version 0.9.4 to the major 1.0.0 release.",
+      "zh": "科学空间《BytePiece 1.0.0：通往高阶分词之路》介绍了分词器新引入的高阶训练算法。作者认为，这项变化足以支持版本从 0.9.4 直接跨越到 1.0.0。",
+      "tags": [
+        "Chinese ML/NLP",
+        "tokenization"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "Embodiment doesn’t mediate emotion in Qwen3-14B",
+      "url": "https://www.lesswrong.com/posts/fionXKnknxbEqLGqA/embodiment-doesn-t-mediate-emotion-in-qwen3-14b",
+      "en": "LessWrong: Embodiment doesn’t mediate emotion in Qwen3-14B tests whether representations of bodily states causally mediate emotional activations. Bodily-state directions become distinguishable earlier than emotion directions, but ablating them weakens emotions no more than ablating control directions. The result provides a narrow negative finding about one proposed mechanism, with steering vectors and replication resources made available.",
+      "zh": "LessWrong 的《Embodiment doesn’t mediate emotion in Qwen3-14B》检验身体状态表征是否在情绪激活中起因果中介作用。身体状态方向比情绪方向更早变得可区分，但消融这些方向，对情绪的削弱并不超过消融对照方向。结果针对一种假设机制给出了范围有限的否定证据，并公开了 steering vectors 和复现资源。",
+      "tags": [
+        "Qwen",
+        "interpretability",
+        "evaluation"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "Looped Models蔚然成风",
+      "url": "https://www.rednote.com/explore/6b2002a0000000000f0331f4?xsec_token=ABKJFoeEdApB9vzeO2DeIHbvbYQGNirT7SNVSicVNAHUQ%3D&xsec_source=pc_user",
+      "en": "tabris celebrates the growing variety of looped models, saying they bring back the excitement of following model architectures. The author particularly likes 图1 and also finds 图7 interesting. Bottom line: tabris recommends 图1, 图7.",
+      "zh": "tabris 很开心看到各种 looped models 繁荣起来，又找回了看架构的兴奋感。作者觉得图1很好，另外图7也挺有意思。一句话推荐: tabris 推荐图1、图7。",
+      "tags": [
+        "reasoning",
+        "looped models"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "建议，很多建议，不同角度的建议",
+      "url": "https://www.rednote.com/explore/6b1fe40f000000000902cdb6?xsec_token=ABGchftS5xn_N9kJLEzYpTyCAetSjDebD7_5icKEISVNk%3D&xsec_source=pc_user",
+      "en": "tabris recommends newcomer advice written and collected by Nathan Lambert, action-oriented advice from Jiayi Pan, Sadhika Malladi's perspective on academic careers, and tips collected by Jia-Bin Huang for people starting academic careers in North America. Jinyan Su's contributions prompt reflection on work after a hypothetical displacement of intellectual labor by AI; 图7 poses questions for researchers, 图8 addresses whether to pursue a PhD, 图12 concerns safety, and 图13 receives an emphatic recommendation. Bottom line: 图1 (newcomer advice), 图2 (action-oriented career advice), 图7 (researcher questions), 图12 (safety); tabris also calls 图13 a must-read.",
+      "zh": "tabris 推荐了 Nathan Lambert 自己写的及收集的新人建议、Jiayi Pan 适合行动力拉满的朋友的建议、Sadhika Malladi 对学界职业路径的看法，以及 Jia-Bin Huang 收集的、尤其有助于在北美开启学术生涯的 tips。Jinyan Su 的分享让作者思考，假如智力工作全被这轮 AI wave 取代，还能做什么；图7是非常好的对 researcher 的问题，图8推荐纠结是否读 PhD 的朋友看，图12适合对 safety 有兴趣的朋友，图13被作者列为必看。一句话推荐: 图1（新人建议）、图2（适合行动力强的朋友）、图7（对 researcher 的问题）、图12（safety）；tabris 也认为图13必看。",
+      "tags": [
+        "research careers",
+        "alignment",
+        "AI economics"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — 鸭基米德",
+      "role": null,
+      "title": "AI顶会越来越像娱乐圈了",
+      "url": "https://www.rednote.com/explore/6b2325510000000004024bab?xsec_token=ABXowUheU5UgqfRbNdePdN5k_6mhvvkQLbP4fiIUkXXLg%3D&xsec_source=pc_user",
+      "en": "鸭基米德 compares AI conferences to film festivals: by the time a December conference happens, papers posted before June may already be several research iterations old. After presenting three NeurIPS papers, the author found visitors more interested in current work, follow-ups, and potential collaborations than the published results. The practical advice is to use conferences to meet people and ask what they are building next, leaving paper reading for later.",
+      "zh": "鸭基米德觉得 AI 顶会越来越像电影节：12 月开会时，很多 6 月前就挂上 arXiv 的论文，所在方向可能已经迭代了好几轮。今年中了三篇 NeurIPS，站 poster 时却发现，大家更关心最近在做什么、follow-up 是什么、有没有合作机会。作者现在的参会心态是，论文可以回来慢慢看，先把人抓住问了再说。",
+      "tags": [
+        "research careers",
+        "NeurIPS"
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-17T13:03:18.175Z"
+}
