@@ -1,0 +1,392 @@
+{
+  "date": "2026-12-18",
+  "headline_en": "Controlled experiments challenge the case for multi-agent systems as builders turn to better evaluation, memory, and governance for persistent agents.",
+  "headline_zh": "多项对照实验重新审视 multi-agent 系统的价值，开发者则把重点转向持续运行的 agent 所需的评测、记忆与治理机制。",
+  "items": [
+    {
+      "section": "X",
+      "category": null,
+      "source": "Claude",
+      "role": null,
+      "title": null,
+      "url": "https://x.com/claudeai/status/2133640163351777650",
+      "en": "Anthropic’s Claude account announced the public beta of Enterprise Frontier Safeguards. Companies building on the Claude Platform can now offer eligible customers zero data retention (ZDR), expanding the deployment options for products handling sensitive data.",
+      "zh": "Anthropic 的 Claude 官方账号宣布 Enterprise Frontier Safeguards 开启公测。基于 Claude Platform 开发产品的企业现在可以为符合条件的客户提供零数据留存（ZDR），为处理敏感数据的产品提供更多部署选择。",
+      "tags": [
+        "Anthropic",
+        "enterprise AI",
+        "data retention"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Josh Woodward",
+      "role": "Google Labs & Gemini VP",
+      "title": null,
+      "url": "https://x.com/joshwoodward/status/2133607757530136822",
+      "en": "Google Labs and Gemini VP Josh Woodward announced a partnership with early-stage VC firm Antler to give thousands of founders direct access to Google DeepMind’s frontier models and early access to Gemini features. The program also offers technical office hours and direct feedback channels with researchers.",
+      "zh": "Google Labs 与 Gemini VP Josh Woodward 宣布与早期投资机构 Antler 合作，为数千名创业者提供 Google DeepMind 前沿模型的直接访问权限，并开放 Gemini 新功能的抢先体验。项目还提供技术答疑和与研究人员直接交流反馈的渠道。",
+      "tags": [
+        "DeepMind",
+        "Gemini",
+        "model access"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Claude",
+      "role": null,
+      "title": null,
+      "url": "https://x.com/claudeai/status/2133624242889687348",
+      "en": "Anthropic’s Claude account announced live spoken translation for two people sharing a phone, now in beta on iPhone and Android for Pro, Max, and Ultra subscribers. Claude also supports dictation in 60 languages and voice mode in 50 across all plans, with non-English languages in beta.",
+      "zh": "Anthropic 的 Claude 官方账号宣布推出双人共用一部手机的实时语音翻译功能，面向 iPhone 和 Android 上的 Pro、Max、Ultra 用户开放测试。所有套餐还支持 60 种语言的语音输入和 50 种语言的语音对话，英语以外的语言均处于测试阶段。",
+      "tags": [
+        "Anthropic",
+        "multilingual",
+        "voice AI"
+      ]
+    },
+    {
+      "section": "Podcasts",
+      "category": null,
+      "source": "Latent Space",
+      "role": null,
+      "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "en": "The Takeaway: Persistent agents work best when their goals match the decisions humans can meaningfully critique, and their execution traces become the raw material for improvement. LangChain founder Harrison Chase and colleague Julia Schottenstein draw on experience serving 7,000 customers to explain why a sales agent might be better organized around outbound outreach than individual accounts: company facts are easy to retrieve, while the unwritten judgment behind a good outreach strategy is easier to teach through feedback that transfers across accounts, and as Chase puts it, “I think you want to align them around what feedback is and how you get feedback.” LangChain is launching Raven One, a specialized trajectory model distilled from larger models that analyzes up to five million tokens of traces at a reported roughly 1/450th of Opus’s cost, while LangSmith Engine already clusters failures, estimates severity, and proposes code fixes, evaluations, and datasets for human review. The company’s own go-to-market agent has roughly 50 skills and three dedicated engineers, tracks business outcomes against execution traces, and illustrates the unresolved problems of enterprise deployment: deciding which credentials background agents should use, preventing private memories from leaking into shared organizational knowledge, and determining whether synchronous work benefits from a generalist while repetitive background work calls for a specialist with accumulated context.",
+      "zh": "核心观点：持续运行的 agent 最适合围绕人类能够有效评价的决策来设定目标，再利用执行轨迹不断改进。LangChain 创始人 Harrison Chase 和同事 Julia Schottenstein 结合服务 7,000 家客户的经验解释，销售 agent 可以按主动拓客流程来划分职责，因为公司信息很容易检索，而优秀拓客策略背后的隐性判断，更适合通过能跨客户复用的反馈来学习，正如 Chase 所说，“我认为目标的设计要围绕反馈是什么，以及如何获得反馈来展开。”LangChain 正推出从更大模型蒸馏而来的专用轨迹模型 Raven One，可分析最多 500 万 token 的执行记录，据介绍成本约为 Opus 的 1/450；LangSmith Engine 已经能对故障聚类、评估严重程度，并提交代码修复方案、评测和数据集供人工审核。LangChain 自用的市场与销售 agent 约有 50 个 skills，由三名工程师专职维护，并将业务成果与执行轨迹关联起来，同时也暴露了企业部署中尚未解决的问题，包括后台 agent 应使用谁的凭证、如何防止私人记忆泄露到组织共享知识中，以及同步任务是否更适合通用 agent，而重复性的后台工作是否更需要能持续积累上下文的专用 agent。",
+      "tags": [
+        "agents",
+        "evaluation",
+        "memory",
+        "distillation"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "What Do Additional Agents Buy? A Controlled Comparison of Single- & Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.28759",
+      "en": "With Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every multi-agent system tested across reasoning, automation, research, and coding, often at up to 3× lower cost and median latency. At matched test-time compute, splitting the same workflow across contexts yielded no advantage on these models. Fresh subagent contexts helped older or weaker backbones overcome early stopping and accuracy plateaus, making model choice central to the architecture decision.",
+      "zh": "在 Sonnet 5 和 Gemini 3.8 Flash 上，经过优化的单 agent 在推理、自动化、研究和编程任务中追平或超过了所有参测的 multi-agent 系统，成本和延迟中位数最低可降至约三分之一。在 test-time compute 相同的条件下，把同一工作流拆到多个上下文中没有带来优势。对于较旧或较弱的模型，子 agent 的独立上下文能缓解提前停止和准确率停滞问题，因此底座模型的选择直接影响架构决策。",
+      "tags": [
+        "multi-agent",
+        "test-time compute",
+        "evaluation",
+        "reasoning"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+      "url": "https://arxiv.org/abs/2612.29399",
+      "en": "CRISP identifies two prerequisites for interpreting chain-of-thought interventions: replaying the original reasoning must reproduce the answer, and the perturbation must actually change what the reasoning implies. At a 128-token answer budget, 30 of 135 model-benchmark pairs failed the first check and another 26 failed the second. All 22 failing pairs retested with 4,096 tokens passed replay validity, showing how an inadequate generation budget can undermine faithfulness measurements.",
+      "zh": "CRISP 指出，解释 chain-of-thought 干预实验需要满足两个前提：回放原始推理链时必须能复现答案，干预也必须真正改变推理链所指向的结论。在答案预算为 128 token 时，135 个模型与 benchmark 组合中有 30 个未通过第一项检查，另有 26 个未通过第二项。将预算提高到 4,096 token 后，重新测试的 22 个失败组合全部通过回放检查，说明生成预算不足会影响推理忠实度的测量。",
+      "tags": [
+        "chain-of-thought",
+        "evaluation",
+        "reasoning",
+        "test-time compute"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Self-Induced Livelock in LLM Agent Harnesses",
+      "url": "https://arxiv.org/abs/2612.29384",
+      "en": "Context compaction can trap coding agents in a loop where rereading one necessary file causes another to disappear, even when a deterministic script replaces the model. The authors reproduced the failure in six released harnesses and correctly predicted 60 of 62 outcomes, with one Hermes run consuming 132 million input tokens without finishing. A progress monitor stopped all 48 held-out scripted loops while allowing all 48 controls to finish, offering a practical safeguard against runaway inference costs.",
+      "zh": "上下文压缩可能让 coding agent 陷入循环，重新读取一个必要文件就会挤掉另一个文件，即使把模型替换成确定性脚本也会发生。研究者在六个已发布的 harness 中复现了这一故障，并准确预测了 62 次测试中的 60 次结果，其中一次 Hermes 运行消耗了 1.32 亿个输入 token 仍未完成任务。进度监控机制拦截了全部 48 个留出测试中的脚本循环，同时让全部 48 个对照任务正常完成，为控制失控的推理成本提供了实用方案。",
+      "tags": [
+        "agents",
+        "context management",
+        "evaluation",
+        "inference cost"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "When Predicting the Environment Hurts Control: Loss Normalization and Target Alignment in Multi-Turn LLM Agents",
+      "url": "https://arxiv.org/abs/2612.28456",
+      "en": "Jointly training agents to predict actions and observations can hurt control because long observations dominate pooled loss, while mismatched observation targets independently impair execution. Across 1,509 preregistered sealed tasks, pooled loss reduced ScienceWorld success by 14.05 percentage points, and aligned targets improved unseen-database SQL performance by 4.48 points over mismatched targets. Three other contrasts were insignificant, but the confirmed results support separately averaging action and observation losses and aligning observations with executed actions.",
+      "zh": "同时训练 agent 预测动作和环境观测可能损害控制能力，因为较长的观测会主导合并计算的 loss，而观测目标错配也会独立影响执行。在 1,509 个预注册的封闭测试任务中，合并 loss 使 ScienceWorld 成功率下降了 14.05 个百分点，对齐的观测目标则使未见数据库上的 SQL 表现比错配目标高出 4.48 个百分点。另外三组对比未达到显著水平，但已确认的结果支持分别计算动作和观测的平均 loss，并确保观测与实际执行的动作对齐。",
+      "tags": [
+        "agents",
+        "post-training",
+        "alignment",
+        "evaluation"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs",
+      "url": "https://arxiv.org/abs/2612.28783",
+      "en": "The authors test whether agents actually use information exchanged through latent channels such as KV caches and hidden states, combining causal ablation, decodability, and attention measurements. Across four channel types, two model families, and seven tasks, removing or shuffling training-free channels left accuracy unchanged. The trained channel carried usable information but never beat simply using the stronger model, challenging claims that lossless state transfer inherently improves collaboration.",
+      "zh": "研究者结合因果消融、可解码性和注意力测量，检验 agent 是否真正利用了通过 KV cache、隐藏状态等潜在通道交换的信息。在四类通道、两个模型家族和七项任务中，移除或打乱无需训练的通道都没有改变准确率。经过训练的通道确实传递了可用信息，但表现始终未超过直接使用更强的模型，这对无损状态传输天然有利于协作的观点提出了质疑。",
+      "tags": [
+        "multi-agent",
+        "evaluation",
+        "KV cache",
+        "reasoning"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "How Much Can Small Language Models Learn on the Job? Measuring the Learning Potential of Notes, Retrieval and LoRA for Tool Use",
+      "url": "https://arxiv.org/abs/2612.28037",
+      "en": "Six 0.8B–1.7B models practiced 1,200 multi-turn tool tasks under perfect feedback using notes, retrieved examples, or LoRA. Fine-tuning delivered gains of up to 56 points on similar unseen tasks, but gains shrank sharply on BFCL, and training on expert answers made every model more likely to call unsuitable tools. Models already capable of succeeding learned just as much on BFCL multi-turn questions from their own successes, suggesting a cheaper supervision strategy for capable small models.",
+      "zh": "六个 0.8B 至 1.7B 的小模型在完美反馈条件下练习了 1,200 个多轮工具调用任务，分别采用笔记、检索示例或 LoRA 学习。Fine-tuning 在相似的未见任务上最高提升了 56 分，但在 BFCL 上的收益大幅缩水，而且使用专家答案训练后，所有模型都更容易调用不合适的工具。对于已经具备一定成功能力的模型，仅从自身成功案例中学习，在 BFCL 多轮问题上也能取得同等收益，为小模型提供了成本更低的监督方案。",
+      "tags": [
+        "tool use",
+        "fine-tuning",
+        "evaluation",
+        "Qwen"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Mitigating Early-Turn Credit Failure in Agentic RL via Rollout-Free Reattribution",
+      "url": "https://arxiv.org/abs/2612.28717",
+      "en": "The paper shows why critic-free RL struggles to assign credit to early actions in long agent trajectories: Monte Carlo estimates become noisy, and terminal rewards weakly reflect individual early decisions. FOLIA measures local influence by removing an observed environment response counterfactually, then combines that signal with hindsight from the final outcome through a confidence gate. The approach targets long-horizon tool-use training without requiring additional rollouts.",
+      "zh": "论文解释了为什么无 critic 的 RL 难以为长轨迹中的早期动作分配信用：Monte Carlo 估计容易被采样噪声主导，而终局奖励与单个早期决策的关联较弱。FOLIA 通过反事实地移除已观察到的环境响应来估计局部影响，再利用置信度门控机制将其与基于最终结果的回溯信号结合。该方法面向长周期工具调用训练，无需额外 rollout。",
+      "tags": [
+        "post-training",
+        "agentic RL",
+        "tool use",
+        "credit assignment"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Verifiable Literature Surveys with an Agent Skill: Evaluation on Three Benchmarks and Refinement from Its Own Traces",
+      "url": "https://arxiv.org/abs/2612.29140",
+      "en": "ACADEMIC-LITERATURE restricts citations to an append-only search ledger and checks numerical claims against evidence files produced by reader subagents. Matching output length erased 60–71% of its advantage over a baseline given the same papers, while its audited reference defect rate was 1.4% versus 5.4% for the same agent without the skill. In 12% of sampled numerical sentences, a cited figure still carried the wrong meaning, exposing the limits of automated number verification.",
+      "zh": "ACADEMIC-LITERATURE 将引用限定在只能追加的检索记录中，并使用阅读子 agent 生成的证据文件核查数字。让获得相同论文的 baseline 写出同等长度的内容后，该 skill 的领先优势消失了 60% 至 71%，但经审核的参考文献错误率为 1.4%，低于同一 agent 不使用该 skill 时的 5.4%。抽样检查发现，12% 含数字的句子仍然误解了所引用数值的含义，揭示了自动数字核验的局限。",
+      "tags": [
+        "agents",
+        "evaluation",
+        "RAG",
+        "hallucination"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Mark Now, Sweep Later: Scheduling Context Edits under Prefix Caching in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.28038",
+      "en": "LazySweep treats obsolete tool results as a rent-or-buy problem, removing them once accumulated cache-read costs reach the cost of recomputing the retained context. Across 7,215 sessions and seven pricing ratios, its cost stayed within 6.8% of the hindsight optimum, compared with gaps of up to 13.5% for tuned fixed schedules. Five preregistered SWE-bench Verified runs found issue resolution within two points of competing policies, making cache-aware scheduling a practical harness optimization.",
+      "zh": "LazySweep 将过期工具结果的清理视为租用与买断之间的权衡，当累计缓存读取成本达到重新计算保留上下文的成本时再执行清理。在 7,215 个会话和七种价格比例下，其成本与事后最优解的差距始终不超过 6.8%，而调优后的固定清理策略最高相差 13.5%。五次预注册的 SWE-bench Verified 实验中，问题解决率与其他策略相差不到两个百分点，说明考虑缓存成本的调度是实用的 harness 优化方向。",
+      "tags": [
+        "agents",
+        "prefix caching",
+        "inference cost"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "Kwen: From Post-Trained Qwen to Fixed-State Recurrence",
+      "url": "https://arxiv.org/abs/2612.28848",
+      "en": "Kwen converts post-trained Qwen3.5 models into fully recurrent networks by replacing attention layers with Kimi Delta Attention variants, transferring compatible parameters, and adapting the new layers under teacher supervision. Kwen 4B averaged 96.5% on RULER across input lengths from 4K to 128K, with a 131 MiB request cache at 128K versus 4,158 MiB for Qwen3.5-4B. Knowledge and mathematics recovered particularly well, while reasoning-intensive capabilities recovered more gradually.",
+      "zh": "Kwen 将完成 post-training 的 Qwen3.5 转换为全循环网络，用 Kimi Delta Attention 的不同变体替换原有层，迁移兼容参数，再通过教师模型监督适配新层。Kwen 4B 在 4K 至 128K 输入长度的 RULER 测试中平均得分为 96.5%，128K 输入时每个请求的缓存仅为 131 MiB，而 Qwen3.5-4B 为 4,158 MiB。知识和数学能力恢复得尤其好，高强度推理能力的恢复则相对缓慢。",
+      "tags": [
+        "Qwen",
+        "KV cache",
+        "distillation",
+        "reasoning"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "ODFuse: Observation-Dependency-Guided Step Fusion for Efficient Tool-Use Agents",
+      "url": "https://arxiv.org/abs/2612.28010",
+      "en": "ODFuse is a prompt-only extension to CodeAct that combines operations when their required evidence is already available and pauses when the next action depends on an unseen result. Across four backbones on AppWorld and MCP-Universe, it reduced steps by 27–78% and cut per-task costs by up to 50% in most settings with limited accuracy loss. It offers a straightforward way to reduce model calls while preserving necessary observation boundaries.",
+      "zh": "ODFuse 是对 CodeAct 的纯 prompt 改进，在所需证据已经齐备时合并操作，下一步依赖尚未看到的结果时则暂停。在 AppWorld 和 MCP-Universe 的四种底座模型上，执行步数减少了 27% 至 78%，多数设置下单任务成本最高下降 50%，准确率损失有限。该方法为减少模型调用次数、同时保留必要的环境观测节点提供了简单方案。",
+      "tags": [
+        "tool use",
+        "agents",
+        "inference cost"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis",
+      "url": "https://arxiv.org/abs/2612.29131",
+      "en": "EvoSynth turns evaluation failures into a hierarchy of increasingly specific capability gaps, then generates targeted training trajectories using an LLM to simulate tool responses without executable environments. With supervised fine-tuning alone, Qwen3-8B achieved reported improvements of 26.80%, 34.31%, 17.24%, and 5.91% on MCP-Universe, MCP-Atlas, Claw-Eval, and Toolathlon respectively. The results make failure-driven synthetic data a promising alternative when interactive training infrastructure is expensive.",
+      "zh": "EvoSynth 将评测失败案例整理成层次化、逐步细化的能力缺口，再用 LLM 模拟工具响应，生成有针对性的训练轨迹，无需搭建可执行环境。仅使用监督 fine-tuning，Qwen3-8B 在 MCP-Universe、MCP-Atlas、Claw-Eval 和 Toolathlon 上报告的提升分别为 26.80%、34.31%、17.24% 和 5.91%。对于交互式训练基础设施成本较高的场景，这些结果显示了基于失败案例合成数据的潜力。",
+      "tags": [
+        "Qwen",
+        "post-training",
+        "tool use",
+        "synthetic data"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "Open-sourcing replications of 12 system card alignment evaluations",
+      "url": "https://www.lesswrong.com/posts/rhvmBRHcZNvhxgSQh/open-sourcing-replications-of-12-system-card-alignment",
+      "en": "LessWrong: Open-sourcing replications of 12 system card alignment evaluations. Researchers working through the Anthropic Fellows Program released safety-research/open_prosaic_evals, a collection of 12 evaluations and accompanying data inspired by frontier model system cards, covering dishonesty, deception, fabrication, and overeagerness. The most consequential design choice is that “they are built from real user data,” with most evaluations drawing on actual coding-agent sessions from SWE-chat to reduce the risk that models recognize artificial tests and change their behavior. The authors also aggregate results using a method similar to Epoch AI’s ECI, with 90% bootstrap intervals, while explicitly limiting the score to a snapshot of the tested models. The suite gives researchers reusable material for studying whether alignment interventions generalize and how evaluation awareness affects measured behavior.",
+      "zh": "LessWrong：《Open-sourcing replications of 12 system card alignment evaluations》。参与 Anthropic Fellows Program 的研究者开源了 safety-research/open_prosaic_evals，包含 12 项参考前沿模型 system card 设计的评测及配套数据，覆盖不诚实、欺骗、捏造和过度迎合等行为。最关键的设计选择是“基于真实用户数据构建”，多数评测取材于 SWE-chat 中真实的 coding agent 会话，以降低模型识别出人为测试并改变行为的风险。作者还采用类似 Epoch AI ECI 的方法汇总结果，并提供 90% bootstrap 区间，明确将总分限定为对本次参测模型的阶段性比较。这套开源资源可用于研究 alignment 干预的泛化能力，以及模型的评测意识如何影响测量结果。",
+      "tags": [
+        "alignment",
+        "evaluation",
+        "Anthropic",
+        "agents"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Anthropic Research",
+      "role": null,
+      "title": "Introducing Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "en": "Anthropic Research: Introducing Claude Conjectures. Anthropic scientists working with Claude searched public scientific datasets for noteworthy patterns and generated “tens of thousands of candidate discoveries in biology.” The company is publishing its most promising hypotheses in an open catalog and offering up to $100 million in grants for scientists to investigate them. The initiative pairs large-scale AI-assisted hypothesis generation with funding for follow-up research, giving independent scientists a way to pursue and test the proposed discoveries.",
+      "zh": "Anthropic Research：《Introducing Claude Conjectures》。Anthropic 科学家与 Claude 合作，在公开科学数据中寻找值得关注的规律，产生了“数万项生物学候选发现”。公司将最有潜力的假设整理为公开目录，并提供最高 1 亿美元的研究资助，支持科学家开展后续探索。这项计划将大规模 AI 辅助假设生成与后续研究经费结合起来，让独立研究人员有机会进一步研究和验证这些候选发现。",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "AI for science"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "The Hacker News",
+      "role": null,
+      "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+      "url": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+      "en": "The Hacker News: Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft. LiteLLM maintainers disclosed five security advisories covering flaws that could allow a caller with “any valid key” to gain administrative control of the AI gateway and read stored secrets, including provider API keys and the gateway’s master key. Because LiteLLM centralizes credentials between applications and model providers, the potential exposure extends across the services connected to a compromised gateway.",
+      "zh": "The Hacker News：《Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft》。LiteLLM 维护者发布了五份安全公告，披露的漏洞可能让持有“任意有效密钥”的调用方获得 AI 网关的管理员权限，并读取其中保存的敏感信息，包括模型供应商 API key 和网关主密钥。由于 LiteLLM 集中管理应用与模型供应商之间的凭证，一旦网关失陷，风险可能波及所有接入的服务。",
+      "tags": [
+        "AI security",
+        "LiteLLM",
+        "infrastructure"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "鸭基米德",
+      "role": null,
+      "title": "大上桌理论：为什么这届年轻人这么着急？",
+      "url": "https://www.rednote.com/explore/6b253145000000000b00759f?xsec_token=ABhzB5Gpm-tTlHsoCBFPrPOrhV_EKpYFL45f6Re1NSbgE%3D&xsec_source=pc_user",
+      "en": "鸭基米德 argues that waiting for an emerging AI field to mature can leave newcomers facing a hiring requirement for experience they never had the resources to acquire. Foundation-model teams ask for large-scale pretraining experience even when university researchers have access to only eight GPUs, explaining the rush into embodied AI. The harder question is how to pick the right opportunity when ten different teams all claim to be building the next big thing.",
+      "zh": "鸭基米德提出“大上桌理论”：等一个 AI 方向的技术路线清晰、大厂开始招人时，点开招聘要求一看，已经需要两年相关经验了。想做基模，人家问有没有大规模预训练经验，可在学校一共就能申请到八张卡，这也就不难理解大家为什么急着在具身智能这桌先坐下。真正难的是，如果同时有十桌人都说自己是下一个大模型，隐去公司名字和后来的结果，你真能挑对那张桌子吗？",
+      "tags": [
+        "AI careers",
+        "frontier labs",
+        "pretraining"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "鸭基米德",
+      "role": null,
+      "title": "AI顶会的游艇派对都是谁在买单",
+      "url": "https://www.rednote.com/explore/6b2483ba000000001003eb84?xsec_token=ABg9dS8t2uDJUTA2jKpOMNh2pHAvFX9k90x0TZjW_ss_E%3D&xsec_source=pc_user",
+      "en": "At NeurIPS in Sydney, 鸭基米德 noticed that many of the lavish side events were sponsored by companies supplying training data, expert annotation, and RL environments, alongside a strong presence from quantitative trading firms. Mercor, Handshake AI, Abaka AI, and AfterQuery booked venues ranging from yachts to the Sydney aquarium, while D. E. Shaw Research was recruiting AI researchers for biology and pharmaceuticals. The sponsorship mix offers an informal signal of where competition for AI talent is strongest.",
+      "zh": "鸭基米德在悉尼 NeurIPS 发现，包船请客的公司里，好多都是给大模型公司提供训练数据、找专家做标注、搭 RL 环境的，另外一大拨就是做量化的。Mercor、Handshake AI、Abaka AI 从港口游轮包到超级游艇，AfterQuery 干脆包了悉尼水族馆，D. E. Shaw Research 则在招生物和制药方向的 AI 研究员。逛逛展台、看看晚上谁在请客，多少能看出来今年谁在抢人。",
+      "tags": [
+        "AI careers",
+        "training data",
+        "RL",
+        "NeurIPS"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "孤篇盖全唐的一期",
+      "url": "https://www.rednote.com/explore/6b2005160000000009015f4c?xsec_token=ABKJFoeEdApB9vzeO2DeIHbuSip3wE1ZWU7Z6yxEuMP4I%3D&xsec_source=pc_user",
+      "en": "tabris finds 图1 the most striking paper in this roundup, though 图6 is the personal favorite, and also praises 图2 and 图3. A friend additionally recommends 图9. Bottom line: tabris recommends 图1, 图6, 图2, 图3.",
+      "zh": "这期图1最惊艳，当然也可能是最近 CV paper 看得少，个人最喜欢的还是图6，图2、图3也都很不错。另外，朋友觉得图9做得也不错。一句话推荐: tabris 推荐图1、图6、图2、图3。",
+      "tags": [
+        "research roundup",
+        "computer vision"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "推些相对热度不高的paper",
+      "url": "https://www.rednote.com/explore/6b2007d0000000001201d25d?xsec_token=ABKJFoeEdApB9vzeO2DeIHbvZ_lJoWC5DtfwuBujD9MBg%3D&xsec_source=pc_user",
+      "en": "tabris rounds up less widely discussed papers, observing that research visibility depends heavily on subject area, with cs.LG and math.OC naturally attracting very different levels of attention. Bottom line: tabris recommends exploring papers beyond the most popular research topics.",
+      "zh": "tabris 推荐了一些相对热度不高的 paper，个人感觉是否热门跟题材关系很大，比如 cs.LG 和 math.OC 的关注度自然是有量级区别的。一句话推荐: tabris 推荐关注热门题材之外的论文。",
+      "tags": [
+        "research roundup",
+        "machine learning"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "主要由学术研究构成的一期blog推荐合集",
+      "url": "https://www.rednote.com/explore/6b1fec15000000002601305e?xsec_token=ABGchftS5xn_N9kJLEzYpTyNQazqH1idssy04SwkvWVtY%3D&xsec_source=pc_user",
+      "en": "tabris curates a collection of research-focused blogs, arguing that good blog posts help papers reach a wider audience and make their central ideas easier to understand. Bottom line: tabris recommends the academic research blog collection.",
+      "zh": "这期 blog 推荐合集主要由学术研究构成，tabris 个人觉得 blog 能帮助 paper 更好地推广，也能让读者更好地理解主旨。一句话推荐: tabris 推荐这期以学术研究为主的 blog 合集。",
+      "tags": [
+        "research roundup",
+        "AI blogs"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "鸭基米德",
+      "role": null,
+      "title": "NeurIPS回来之后大家怎么都疯了",
+      "url": "https://www.rednote.com/explore/6b23e13f0000000028020f38?xsec_token=ABXowUheU5UgqfRbNdePdN5nepZVv2VVUnLq69rMH09bw%3D&xsec_source=pc_user",
+      "en": "鸭基米德 describes how meeting peers at NeurIPS in Sydney exposed widespread career anxiety among AI researchers, including those with multiple top-conference papers and major-company internships. Comparing experiences in person revealed how little those visible achievements guarantee about employment or plans after graduation.",
+      "zh": "鸭基米德观察到，悉尼 NeurIPS 大家线下一对账，才发现原来发了很多篇顶会、去过好几家大厂实习的人，也在焦虑找工作，也不知道毕业之后干嘛。本来以为大家去开会是为了交流最近在做什么 research，结果交流得最充分的是各自的焦虑。",
+      "tags": [
+        "AI careers",
+        "NeurIPS"
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-18T17:02:26.111Z"
+}

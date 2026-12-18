@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-18",
+    "count": 25,
+    "headline_en": "Controlled experiments challenge the case for multi-agent systems as builders turn to better evaluation, memory, and governance for persistent agents.",
+    "generatedAt": "2026-12-18T17:02:26.111Z"
+  },
+  {
     "date": "2026-12-17",
     "count": 23,
     "headline_en": "Agents are becoming more useful in real workflows, while new research tests whether apparent reasoning gains survive stronger baselines and deployment-focused evaluation.",
