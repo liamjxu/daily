@@ -1,0 +1,207 @@
+{
+  "date": "2026-12-19",
+  "headline_en": "Google introduces Gemini Helium as Atlassian makes the case for cheaper, context-aware agents and researchers explore new ways to train and steer models.",
+  "headline_zh": "Google 推出 Gemini Helium，Atlassian 展示如何利用上下文降低 agent 成本，研究者则继续探索模型训练与行为控制的新方法。",
+  "items": [
+    {
+      "section": "X",
+      "category": null,
+      "source": "Josh Woodward",
+      "role": "Google Labs & Gemini VP",
+      "title": null,
+      "url": "https://x.com/joshwoodward/status/2133966794465632637",
+      "en": "Google Labs and Gemini VP Josh Woodward announced Gemini Helium, a new model available in Gemini. He highlighted its speed and accuracy on multi-step tasks and multi-turn interactions.",
+      "zh": "Google Labs 和 Gemini 副总裁 Josh Woodward 宣布，Gemini 上线新模型 Gemini Helium。他特别强调了该模型在多步骤任务和多轮交互中的速度与准确性。",
+      "tags": [
+        "Gemini Helium",
+        "frontier models",
+        "reasoning"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Thibault Sottiaux",
+      "role": "OpenAI Codex & ChatGPT",
+      "title": null,
+      "url": "https://x.com/thsottiaux/status/2134009075126161575",
+      "en": "OpenAI’s Thibault Sottiaux, who works on Codex and ChatGPT, announced that live video and audio are rolling out across all paid ChatGPT plans. He also reported substantial improvements in voice quality and intelligence.",
+      "zh": "负责 OpenAI Codex 和 ChatGPT 的 Thibault Sottiaux 宣布，实时视频和音频功能正逐步向所有 ChatGPT 付费套餐开放。他表示，语音质量和智能水平也有显著提升。",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "multimodal"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Claude",
+      "role": null,
+      "title": null,
+      "url": "https://x.com/claudeai/status/2133949120301912506",
+      "en": "Anthropic’s official Claude account shared how artist Boris Acket used Claude Code to build a 3D simulation for his EINDER installation series. The simulation let him explore how the fabric might move before physically hanging it.",
+      "zh": "Anthropic 的 Claude 官方账号分享了艺术家 Boris Acket 如何用 Claude Code 为其 EINDER 系列装置搭建 3D 模拟环境。他可以在实际悬挂布料之前，预演布料可能呈现的运动效果。",
+      "tags": [
+        "Claude Code",
+        "coding agents",
+        "simulation"
+      ]
+    },
+    {
+      "section": "Podcasts",
+      "category": null,
+      "source": "Latent Space",
+      "role": null,
+      "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "en": "The Takeaway: Atlassian CEO Mike Cannon-Brookes argues that the hardest problems in AI software development are deciding which changes deserve human review, giving agents efficient access to organizational memory, and measuring whether faster coding actually improves team output.\n\nAtlassian’s Agentic Multiplayer Protocol distinguishes four ways people work with agents: pairing on a task, delegating work, exchanging questions and answers, and letting agents act autonomously within predefined loops, with each mode designed to fit familiar applications such as Jira, Trello, Confluence and Loom.\n\nThe most concrete economic argument comes from Teamwork Graph, an eight-year investment now spanning more than 250 billion objects and connections that normalizes information across tools such as GitHub, GitLab and Bitbucket, retrieves permission-aware context, and converts agent sessions into reusable memories, with Cannon-Brookes reporting token savings of 20%, 30% and sometimes over 40% on equivalent tasks.\n\nHis skepticism about fully autonomous software factories comes from experience: overnight agent runs have personally cost him thousands of dollars, and even 99% accuracy can produce unusable results across a thousand iterations, which helps explain why Atlassian’s DX index tracks code survival, token costs and engineering bottlenecks across more than 300,000 engineers and why he insists teams share their failures and techniques openly: “The best wizards share their magic.”",
+      "zh": "核心观点：Atlassian CEO Mike Cannon-Brookes 认为，AI 软件开发最难的几个问题，是判断哪些变更值得人工审核、如何让 agent 高效获取组织记忆，以及如何衡量写代码更快是否真的提升了团队产出。\n\nAtlassian 的 Agentic Multiplayer Protocol 将人与 agent 的协作分为四种模式：共同完成任务、委派工作、来回问答，以及让 agent 在预设循环中自主行动。每种模式都融入 Jira、Trello、Confluence 和 Loom 等用户熟悉的应用。\n\n最有说服力的成本案例来自 Teamwork Graph。Atlassian 已为此投入八年，目前涵盖超过 2500 亿个对象及连接，统一了 GitHub、GitLab 和 Bitbucket 等工具中的信息类型，支持按权限检索上下文，还能将 agent 会话转化为可复用的记忆。Cannon-Brookes 表示，完成相同任务时，token 用量可以节省 20%、30%，部分情况下甚至超过 40%。\n\n他对全自动软件工厂的怀疑源于亲身经历。他曾让 agent 通宵运行，一夜花掉数千美元。即使单次准确率达到 99%，循环一千次后也可能得到完全无法使用的结果。这也解释了为什么 Atlassian 的 DX 指数要追踪超过 30 万名工程师的代码留存率、token 成本和研发瓶颈，以及为什么他坚持团队应该公开分享失败经验和使用技巧。用他的话说，“最好的巫师会分享自己的魔法。”",
+      "tags": [
+        "agents",
+        "agent memory",
+        "compute economics",
+        "evaluation"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Hugging Face - Blog",
+      "role": null,
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "en": "Hugging Face presents a Qwen4 harness adaptation approach that uses a single LoRA adapter for efficient agentic coding across reasoning levels. The central idea is to support different reasoning settings with one shared adapter.",
+      "zh": "Hugging Face 介绍了一种 Qwen4 harness 适配方案，用单个 LoRA adapter 支持不同推理强度下的高效 agentic coding。核心思路是让不同的推理设置共用同一个 adapter。",
+      "tags": [
+        "Qwen",
+        "agents",
+        "fine-tuning",
+        "LoRA"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Hugging Face - Blog",
+      "role": null,
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "url": "https://huggingface.co/blog/smolswarm",
+      "en": "Hugging Face introduces SmolSwarm, an approach to learning collaboration through self-distillation. It connects two active areas of research, multi-agent coordination and distillation-based training.",
+      "zh": "Hugging Face 介绍了 SmolSwarm，一种通过 self-distillation 学习协作的方法，将多 agent 协调和基于蒸馏的训练这两个研究方向联系起来。",
+      "tags": [
+        "multi-agent",
+        "distillation",
+        "post-training"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "Logit-matching steering vectors (at header tokens)",
+      "url": "https://www.lesswrong.com/posts/zAcoSsHPAQvGKY7aE/logit-matching-steering-vectors-at-header-tokens",
+      "en": "Steering vectors trained to match logits and applied exclusively at header tokens reproduced subliminally learned preferences more faithfully than common alternatives in the reported experiments. The method adds the vector at every layer while restricting intervention to header tokens, whereas the comparison methods use mean-difference vectors across prompt tokens at one or more layers. The result makes both the training objective and intervention location worth testing when using activation steering to study learned preferences.",
+      "zh": "实验显示，通过匹配 logits 训练、仅施加于 header token 的 steering vector，能比常见方法更忠实地复现模型通过 subliminal learning 获得的偏好。该方法在每一层加入向量，但只干预 header token；对照方法则在一层或多层的 prompt token 上施加均值差向量。这意味着，用激活干预研究模型习得的偏好时，训练目标和干预位置都值得单独验证。",
+      "tags": [
+        "alignment",
+        "interpretability",
+        "steering",
+        "subliminal learning"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Anthropic Research",
+      "role": null,
+      "title": "Progress on FlashProve: New features and improved efficiency",
+      "url": "https://www.anthropic.com/research/progress-on-flashprove",
+      "en": "Anthropic Research updated FlashProve, its open-source prototype for verifying that an AI provider’s responses are consistent with the model it committed to serving. The release adds a faster prover, longer context support and architecture hiding, alongside progress toward floating-point proofs. Architecture hiding is particularly relevant to model providers seeking to offer verifiable inference while keeping architectural details private.",
+      "zh": "Anthropic Research 更新了开源研究原型 FlashProve，用于验证 AI 服务商返回的结果是否与其承诺提供的模型一致。新版提升了证明生成速度，支持更长的上下文和模型架构隐藏，并在浮点运算证明方面取得进展。对于希望提供可验证推理、同时保留模型架构机密的服务商，架构隐藏尤其值得关注。",
+      "tags": [
+        "Anthropic",
+        "verifiable inference",
+        "model access",
+        "open source"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Hugging Face - Blog",
+      "role": null,
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "en": "Hugging Face maps the AI evaluation ecosystem through three dimensions: expertise, access and openness. The framing puts the conditions under which evaluations are conducted alongside the question of who can perform them.",
+      "zh": "Hugging Face 从专业能力、访问权限和开放程度三个维度梳理 AI 评测生态，关注谁有能力开展评测，以及评测工作需要具备哪些条件。",
+      "tags": [
+        "evaluation",
+        "model access",
+        "openness"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "Towards Scalable Weight-Sparse Models",
+      "url": "https://www.lesswrong.com/posts/vhtTJ6XqwqzaKsFEj/towards-scalable-weight-sparse-models",
+      "en": "SEAM (Sparse wEight Associative Memory) is a weight-sparse sequence architecture designed to keep computational work constant as network width increases. Preliminary experiments report better cross-entropy loss and interpretability scores than data-matched weight-sparse transformers, although dense models remain substantially more efficient at small scales. The researchers expect the efficiency gap to narrow with scale and have released code, trained models and interpretability artifacts.",
+      "zh": "SEAM（Sparse wEight Associative Memory）是一种权重稀疏的序列建模架构，目标是在网络宽度增加时保持计算量为 O(1)。初步实验显示，在训练数据量相同的情况下，SEAM 的交叉熵损失和可解释性评测结果均优于权重稀疏的 transformer，不过小规模下 dense model 的效率仍然高得多。研究者预计这一差距会随着规模扩大而缩小，并已公开代码、训练好的模型和可解释性研究材料。",
+      "tags": [
+        "interpretability",
+        "sparse models",
+        "scaling",
+        "model architecture"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "值得投入更多精力阅读的一期",
+      "url": "https://www.rednote.com/explore/6b1ff2b8000000001100d2ee?xsec_token=ABGchftS5xn_N9kJLEzYpTyNW8RPrQgJ30n66NzeGves0%3D&xsec_source=pc_user",
+      "en": "tabris recommends Lijie (Derrick) Yang’s detailed research notes and open questions (图1), Francis Bach’s accessible theoretical exploration (图2), and a substantial exploratory blog with promising test results (图4). Other highlights include an introduction to compute efficiency (图5), an in-depth safety analysis (图7), an introduction to CellGemma (图9), and a well-structured companion blog that can stand in for its paper (图11). 图12 raises the challenge of balancing general and distinctive skills in training, while 图13 offers an analysis of research sabotage that tabris finds convincing. Bottom line: 图1 (research open questions), 图5 (compute efficiency), 图7 (safety analysis), 图13 (research sabotage)",
+      "zh": "图1 来自 Lijie (Derrick) Yang，记录写得很详尽，遗留的 open questions 也很有意思；图2 是 Francis Bach 一篇非常精彩的理论探索，行文流畅，并不晦涩；图4 是一篇非常好也非常长的探索性 blog，测试结果也很不错。图5 介绍 compute efficiency，图7 对 safety 的解析较为透彻，图9 介绍 CellGemma，图11 是同名 paper 的配套 blog，结构很完整，直接读 blog 就行。图12 讲到培养困境，tabris 还提出了如何平衡技能通用性与独特性的问题；图13 对 research sabotage 的分析也很合理。一句话推荐: 图1（研究中的 open questions）、图5（compute efficiency）、图7（safety 深度解析）、图13（research sabotage）",
+      "tags": [
+        "compute economics",
+        "AI safety",
+        "research",
+        "Chinese ML community"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "个人在本轮最喜欢的封面",
+      "url": "https://www.rednote.com/explore/6b2005d8000000001100df01?xsec_token=ABKJFoeEdApB9vzeO2DeIHbnasLkbA_vp27GZ0D9wqIl8%3D&xsec_source=pc_user",
+      "en": "tabris especially recommends the short, thought-provoking article in 图1 and also finds 图3 and 图7 interesting. A friend recommends 图5. Bottom line: tabris recommends 图1, 图3, 图7",
+      "zh": "图1 很推荐感兴趣的朋友找来读，文章很短，却是很好的思索与讨论。图3 和图7 也挺有意思，朋友推荐了图5。一句话推荐: tabris 推荐图1、图3、图7",
+      "tags": [
+        "Chinese ML community",
+        "research"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — 鸭基米德",
+      "role": null,
+      "title": "中了三篇NeurIPS然后我裂开了",
+      "url": "https://www.rednote.com/explore/6b260d9e000000000b0382e5?xsec_token=ABkDVSbKlPR-0Mn3IErcaHjOMpHfG_3bjv299iFfKrxH8%3D&xsec_source=pc_user",
+      "en": "鸭基米德 reflects on the physical toll of attending conferences after getting three papers accepted at NeurIPS.",
+      "zh": "鸭基米德分享了三篇论文被 NeurIPS 接收后的参会感受，感叹开会还是要有个好身体。",
+      "tags": [
+        "NeurIPS",
+        "Chinese ML community"
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-19T13:01:57.561Z"
+}

@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-19",
+    "count": 13,
+    "headline_en": "Google introduces Gemini Helium as Atlassian makes the case for cheaper, context-aware agents and researchers explore new ways to train and steer models.",
+    "generatedAt": "2026-12-19T13:01:57.561Z"
+  },
+  {
     "date": "2026-12-18",
     "count": 25,
     "headline_en": "Controlled experiments challenge the case for multi-agent systems as builders turn to better evaluation, memory, and governance for persistent agents.",
