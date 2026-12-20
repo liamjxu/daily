@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-20",
+  "headline_en": "The economics of inference and access to frontier models are emerging as central questions for AI builders.",
+  "headline_zh": "推理经济学与前沿模型的访问权限，正成为 AI 开发者关注的核心问题。",
+  "items": [
+    {
+      "section": "X",
+      "category": null,
+      "source": "Sam Altman",
+      "role": "OpenAI CEO",
+      "title": null,
+      "url": "https://x.com/sama/status/2134404866571399541",
+      "en": "OpenAI CEO Sam Altman announced Skydive for Windows. Plus subscribers will also get some access over the holidays. https://t.co/qskTUGHIY3",
+      "zh": "OpenAI CEO Sam Altman 宣布推出 Windows 版 Skydive。假期期间，Plus 用户也将获得部分使用权限。https://t.co/qskTUGHIY3",
+      "tags": [
+        "OpenAI",
+        "Skydive",
+        "model access"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Garry Tan",
+      "role": "Y Combinator President & CEO",
+      "title": null,
+      "url": "https://x.com/garrytan/status/2134507027468845080",
+      "en": "Y Combinator President & CEO Garry Tan argues that reaching the singularity behind closed doors would be deeply harmful. He wants founders and scientists to have access to Model 7, highlighting the potential benefits of distributing frontier capabilities more widely.",
+      "zh": "Y Combinator 总裁兼 CEO Garry Tan 认为，如果技术奇点在封闭环境中到来，后果会非常糟糕。他希望创业者和科学家也能用上 Model 7，让前沿模型的能力惠及更广泛的人群。",
+      "tags": [
+        "model access",
+        "Model 7",
+        "AI strategy"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Thariq",
+      "role": "OpenAI, formerly Claude Code at Anthropic",
+      "title": null,
+      "url": "https://x.com/trq212/status/2134383291226787907",
+      "en": "OpenAI’s Thariq, formerly on Anthropic’s Claude Code team, announced that streamer mode is live. He says the model already rarely outputs sensitive information, so the visible difference may be small. The team is considering hiding pinned chats and custom sections or masking sidebar chat titles down to their first letter.",
+      "zh": "曾参与 Anthropic Claude Code 的 OpenAI 成员 Thariq 宣布，直播模式已经上线。他表示，模型本身就很少输出敏感信息，因此用户可能感受不到明显变化。团队还在考虑隐藏置顶聊天和自定义分区，或让侧边栏的聊天标题只显示首字母。",
+      "tags": [
+        "OpenAI",
+        "privacy",
+        "streamer mode"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Ryo Lu",
+      "role": "Cursor designer",
+      "title": null,
+      "url": "https://x.com/ryolu_/status/2134499713105920390",
+      "en": "Cursor designer Ryo Lu used GPT-6.3 Astra to turn his 日月潭 screensaver into an open-world multiplayer browser game. The [playable demo](https://t.co/8utjl19Zi0) includes cars, boats, live weather, voice acting, side quests, a radio station and a virtual phone with nine apps.",
+      "zh": "Cursor 设计师 Ryo Lu 用 GPT-6.3 Astra 把自己的日月潭屏保做成了一款开放世界多人网页游戏。[在线试玩](https://t.co/8utjl19Zi0)中有汽车、船只、实时天气、角色配音、支线任务、电台，还有一部内置九个应用的虚拟手机。",
+      "tags": [
+        "GPT-6.3 Astra",
+        "AI coding",
+        "games"
+      ]
+    },
+    {
+      "section": "Podcasts",
+      "category": null,
+      "source": "Unsupervised Learning",
+      "role": null,
+      "title": "Ep 100: The State of Compute With Sail CEO Neil Movva",
+      "url": "https://www.youtube.com/@RedpointAI",
+      "en": "The Takeaway: Sail CEO Neil Movva expects most inference to run on non-NVIDIA chips by 2028, even as NVIDIA retains a formidable advantage in training, where the risk of ruining an expensive run makes cheaper hardware a difficult sell.\n\nMovva cites OpenRouter figures showing that open models account for roughly 70% of token volume but only 30% of revenue, a mismatch that makes competing with frontier labs for the same GPU clusters economically unattractive and explains Sail’s strategy in his own words: “The goal is to use different megawatts.”\n\nSail wants to charge per token, retain the freedom to move workloads across chips with complementary strengths in arithmetic, memory bandwidth and networking, and absorb spare capacity from labs that would otherwise have to choose between idle researchers and idle GPUs. Movva has also softened his original bet on asynchronous inference because customers need fast feedback when trying a new provider, although he expects sophisticated users to redesign workflows around cheaper asynchronous processing.\n\nHis skepticism about post-training as a service is equally practical: providers inherit responsibility for a customer’s poorly defined objectives, inadequate data and the limitations of someone else’s pretrained model, while an expected model lifetime of just two to three months means customers may be committing to perpetual retraining.",
+      "zh": "核心结论：Sail CEO Neil Movva 预计，到 2028 年，大部分推理将运行在非 NVIDIA 芯片上。NVIDIA 在训练领域仍将保持显著优势，因为一次昂贵的训练任务如果失败，损失可能很大，很少有人愿意为了节省硬件成本冒这个险。\n\nMovva 引用 OpenRouter 的数据指出，开放模型贡献了约 70% 的 token 用量，却只占 30% 的收入。这样的收入结构决定了，与前沿实验室争抢同一批 GPU 集群在经济上很难划算。用他自己的话说，Sail 的目标是“用上其他来源的电力”。\n\nSail 希望按 token 收费，保留在不同芯片之间调度工作负载的自由，让计算能力、内存带宽和网络互联各有所长的芯片相互配合，同时消化实验室的闲置算力，让它们不必在研究员闲着和 GPU 闲着之间做选择。Movva 也调整了最初对异步推理的押注，因为客户试用新服务时需要快速反馈，不过他预计成熟用户最终会为了降低成本，重新设计工作流以适应异步处理。\n\n他对 post-training 服务的怀疑同样来自实际经验。客户的目标不清晰、数据不足，以及第三方预训练模型自身的局限，最终都可能成为服务商需要解决的问题。再考虑到他预计一个模型的有效寿命只有两到三个月，客户选择这类服务，可能就意味着要持续不断地重新训练。",
+      "tags": [
+        "compute economics",
+        "inference",
+        "post-training",
+        "open-source models"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "tabris 🗝",
+      "role": null,
+      "title": "RL含量略高的一期",
+      "url": "https://www.rednote.com/explore/6b1ff820000000001201d766?xsec_token=ABGchftS5xn_N9kJLEzYpTyAOGA_CW0qRw_p9bcJ1Ln_U%3D&xsec_source=pc_user",
+      "en": "In an RL-heavy reading roundup, tabris highlights a write-up arguing that continuous diffusion can already support the full modern post-training stack while preserving parallel decoding and continuous refinement (图9). Other recommendations include what tabris considers possibly the best beginner-friendly RoPE introduction (图1), a practical field report (图3), an introduction to organizational intelligence (图4), and the blog accompanying Neuron Populations Exhibit Divergent Selectivity with Scale (图7). Bottom line: 图9 (continuous diffusion and post-training), 图7 (neuron selectivity at scale), 图1 (RoPE introduction), 图3 (practical experience).",
+      "zh": "这期 RL 含量略高。图9 是一篇非常好的记录帖，认为 continuous diffusion 已经足够灵活，能够支持完整的现代 post-training 技术栈，同时保留并行解码和连续优化的优势。图1 大概是目前最好的 RoPE introduction，十分新人友好；图3 是非常好的实战记录帖，作者其他不少 blog 也很有意思；图4 介绍 organizational intelligence；图7 是 Neuron Populations Exhibit Divergent Selectivity with Scale 的 blog，研究和文章都非常好。一句话推荐: 图9（continuous diffusion 与 post-training）、图7（规模变化下的神经元选择性）、图1（RoPE 入门）、图3（实战记录）。",
+      "tags": [
+        "post-training",
+        "RL",
+        "continuous diffusion",
+        "RoPE"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "tabris 🗝",
+      "role": null,
+      "title": "decision models是重要的",
+      "url": "https://www.rednote.com/explore/6b200693000000000901e1b6?xsec_token=ABKJFoeEdApB9vzeO2DeIHbmRMcvYP_vda0dUSTmt4QMg%3D&xsec_source=pc_user",
+      "en": "tabris emphasizes the importance of decision models and chose 图1 as the cover for that reason. Bottom line: tabris recommends 图1.",
+      "zh": "decision models 是重要的，正因为它们很重要，所以选了图1 做封面。一句话推荐: tabris 推荐图1。",
+      "tags": [
+        "decision models",
+        "RL"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "鸭基米德",
+      "role": null,
+      "title": "如果hr把100份简历丢给大模型",
+      "url": "https://www.rednote.com/explore/6b2752fc0000000028022a8d?xsec_token=ABKEczbAbnPtOBQaMugkQlnr5pyP_0cgLepITsE3ewHMk%3D&xsec_source=pc_user",
+      "en": "鸭基米德 considers what happens when HR gives an LLM 100 résumés and the first reader of your application is a model.",
+      "zh": "如果 HR 把 100 份简历丢给大模型，万一第一轮看我简历的就是大模型呢？",
+      "tags": [
+        "LLM",
+        "hiring"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "Collaboration in AI Safety Research ought to be a solved problem.",
+      "url": "https://www.lesswrong.com/posts/7QCxReTkKiZNRs4xr/collaboration-in-ai-safety-research-ought-to-be-a-solved",
+      "en": "AI safety research remains fragmented despite an estimated global full-time workforce of just 1,000 to 5,000 people. The author cites AI Safety Observatory figures showing a median team size of 11 within listed organizations and just three across all research units, including independent researchers. The proposed Bubble Connector would help researchers exchange knowledge across groups and reduce the coordination costs inherited from traditional research culture.",
+      "zh": "全球全职从事 AI safety 研究的人数估计只有 1,000 到 5,000 人，但研究力量依然相当分散。作者引用 AI Safety Observatory 的数据指出，在收录的机构中，研究团队规模的中位数为 11 人，算上独立研究者后，所有研究单元的规模中位数只有 3 人。作者提出 Bubble Connector 的构想，希望帮助不同团队交流知识，降低传统科研文化带来的协作成本。",
+      "tags": [
+        "AI safety",
+        "research collaboration"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Hugging Face - Blog",
+      "role": null,
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "en": "Hugging Face announces the open-source release of three compact Phonon text-to-speech models ranging from 12 MB to 22 MB.",
+      "zh": "Hugging Face 宣布开源三款小型 Phonon 文本转语音模型，大小仅为 12 MB 至 22 MB。",
+      "tags": [
+        "open-source models",
+        "TTS",
+        "Phonon"
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-20T13:01:41.696Z"
+}

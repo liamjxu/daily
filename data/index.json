@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-20",
+    "count": 10,
+    "headline_en": "The economics of inference and access to frontier models are emerging as central questions for AI builders.",
+    "generatedAt": "2026-12-20T13:01:41.696Z"
+  },
+  {
     "date": "2026-12-19",
     "count": 13,
     "headline_en": "Google introduces Gemini Helium as Atlassian makes the case for cheaper, context-aware agents and researchers explore new ways to train and steer models.",
