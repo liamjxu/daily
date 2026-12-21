@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-21",
+    "count": 18,
+    "headline_en": "New research shows how smarter agent orchestration, adaptive inference and better post-training can improve reasoning while exposing blind spots in conventional evaluations.",
+    "generatedAt": "2026-12-21T13:02:36.808Z"
+  },
+  {
     "date": "2026-12-20",
     "count": 10,
     "headline_en": "The economics of inference and access to frontier models are emerging as central questions for AI builders.",

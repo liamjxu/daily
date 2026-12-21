@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-21",
+  "headline_en": "New research shows how smarter agent orchestration, adaptive inference and better post-training can improve reasoning while exposing blind spots in conventional evaluations.",
+  "headline_zh": "最新研究展示了如何通过更好的 agent 编排、自适应推理和 post-training 提升推理能力，同时揭示传统评测的盲点。",
+  "items": [
+    {
+      "section": "Podcasts",
+      "category": null,
+      "source": "The MAD Podcast with Matt Turck",
+      "role": null,
+      "title": "AI Cracked Riemann. But Can It Really Invent? | Kenneth Stanley (ex-OpenAI)",
+      "url": "https://www.youtube.com/@DataDrivenNYC/videos",
+      "en": "The Takeaway: AI can compensate for a low hit rate on genuinely original ideas with enormous compute, but that strategy becomes prohibitively expensive wherever verifying an idea requires substantial real-world experimentation. Kenneth Stanley, who previously led open-endedness research at OpenAI and now leads it at Lila Sciences, argues that creativity exists on a continuum and that recent mathematical achievements tell us relatively little about whether AI can independently identify worthwhile new research directions, especially when the underlying training and search processes remain unknown. His team calls one obstacle the creative paradox: rewarding past creative achievements teaches models to reproduce ideas whose novelty has already expired, because “Creativity is all about diverging away from the past.” One proposed alternative, the creative primer, rewards the surrounding process that produced an insight, such as questioning assumptions, while Lila's robotic laboratories aim to automate a continuous cycle of hypothesis generation, experimentation and analysis in which noticing unexpected results is itself a creative act. Stanley also sees a plausible failure mode for recursive self-improvement: a system could become increasingly expert in its own existing architecture and assumptions, experience diminishing returns and struggle to discover a fundamentally different approach, though he explicitly leaves open the possibility that AI could overcome that barrier itself.",
+      "zh": "核心观点：AI 可以靠海量算力弥补真正原创想法命中率低的问题，但如果验证一个想法需要大量现实实验，这条路线的成本就可能高到难以承受。曾在 OpenAI 负责开放式探索研究、现于 Lila Sciences 领导该方向的 Kenneth Stanley 认为，创造力是一个连续谱，近期 AI 在数学上的成就并不能充分说明它能否自主发现值得研究的新方向，尤其是具体训练和搜索过程尚不明确。他的团队将其中一个障碍称为创造力悖论，奖励过去的创意成果，会教模型复现已经失去新颖性的想法，因为“创造力的本质就在于偏离过去”。团队提出的 creative primer 尝试奖励产生洞见的过程，例如质疑既有假设，而 Lila 的机器人实验室则希望自动化假设生成、实验和分析的持续循环，其中发现意料之外的结果本身就是一种创造。Stanley 还指出，递归自我改进可能让系统越来越精通自身现有架构和假设，逐渐遭遇收益递减，难以发现颠覆性的新方法，不过他也明确保留了 AI 自行突破这一瓶颈的可能性。",
+      "tags": [
+        "post-training",
+        "reasoning",
+        "open-endedness",
+        "recursive self-improvement"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "InScribe: Internalizing Scaffolds through Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.30546",
+      "en": "InScribe recovers training signal from coding tasks where every standard rollout fails by letting the policy write disposable harnesses and subsequently supplying verifier-informed teacher diagnoses on the hardest remaining tasks. Evaluated with fixed harnesses and no teacher hints, a 9B student beats conventional RL by 7.49 percentage points on Terminal-Bench 2.0 and 6.74 on SWE-bench Verified, showing that training-time scaffolding can yield lasting improvements in agent behavior.",
+      "zh": "InScribe 让策略自行编写一次性 harness，再对剩余难题提供基于 verifier 反馈的教师诊断，从标准 rollout 全部失败的编程任务中重新获得训练信号。评测时使用固定 harness 且不给教师提示，9B 学生模型在 Terminal-Bench 2.0 和 SWE-bench Verified 上分别超过常规 RL 7.49 和 6.74 个百分点，说明训练阶段的辅助机制可以内化为持久的 agent 能力。",
+      "tags": [
+        "LLM agents",
+        "post-training",
+        "tool use",
+        "RL"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Branch where it Matters: Adaptive Beam Search for Efficient Agentic Search",
+      "url": "https://arxiv.org/abs/2612.30423",
+      "en": "Generate-to-Target adaptively samples search branches until a diversity criterion is met, reducing redundant reasoning trajectories and tool calls. It matches standard beam search with just 20% of the tokens, and adding a self-verification branch matches similarly verified Best-of-N for N up to five at roughly one-third of the token cost.",
+      "zh": "Generate-to-Target 根据候选路径的多样性动态决定何时停止采样，减少重复推理和工具调用。它只用标准 beam search 20% 的 token 就能达到相当的表现，增加一条自我验证分支后，还能以约三分之一的 token 成本追平同样带验证的 Best-of-N，最高比较到 N=5。",
+      "tags": [
+        "test-time compute",
+        "LLM agents",
+        "tool use",
+        "search"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "DuetHarness: Bidirectional Policy-Harness Co-Optimization for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.30014",
+      "en": "DuetHarness treats an agent's policy and executable harness as participants in a common-payoff game, alternating between learning harness edits from rollout feedback and training the policy against current and historical harnesses. Across three benchmarks with Qwen3.5-9B, it consistently beats strong baselines, with ablations attributing the gains specifically to alternating adaptation.",
+      "zh": "DuetHarness 将 agent 的策略和可执行 harness 建模为共同收益博弈的双方，交替利用 rollout 反馈学习修改 harness，并让策略适应当前及历史版本的 harness。使用 Qwen3.5-9B 在三个 benchmark 上评测时，该方法持续超过强基线，消融实验表明，交替适应是取得提升的关键。",
+      "tags": [
+        "LLM agents",
+        "agentic workflows",
+        "Qwen",
+        "post-training"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Polyphonic Agents: Scaling Multi-Agent Automated Discovery with Directive Divergence and Selective Convergence",
+      "url": "https://arxiv.org/abs/2612.30761",
+      "en": "Controlled comparisons using Agent Stave find that existing multi-agent discovery systems do not consistently outperform single-agent search, partly because sharing progress prematurely collapses search diversity. Polyphonic Agents assigns isolated research directions and periodically lets orchestrators selectively adopt or combine discoveries, reaching 906 cycles on Anthropic's kernel task and 99.1% density on polyomino packing.",
+      "zh": "利用 Agent Stave 进行的受控比较发现，现有 multi-agent 自动发现系统并不能稳定超过单 agent 搜索，部分原因是过早共享进展导致搜索方向趋同。Polyphonic Agents 为各组分配独立探索方向，再定期由编排器选择是否采纳或合并其他组的发现，在 Anthropic 的 kernel 任务上达到 906 cycles，在多格骨牌填充任务上达到 99.1% 的密度。",
+      "tags": [
+        "multi-agent",
+        "evaluation",
+        "automated discovery",
+        "search"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "COGENT: Co-Evolving a Privileged Information Generator with Student Feedback for On-Policy Self-Distillation",
+      "url": "https://arxiv.org/abs/2612.30374",
+      "en": "COGENT trains a hint generator alongside its student because useful supervision changes across domains and as the student improves. Reinforcement learning uses verifiable student outcomes and filters answer leakage, raising the average solve rate from 56.37% to 63.82% across nine reasoning benchmarks under matched student updates and distillation rollouts.",
+      "zh": "COGENT 让提示生成器与学生模型共同进化，因为有效的监督信息会随领域和学生能力变化。它利用可验证的学生表现进行 RL，并过滤答案泄漏，在学生更新次数和蒸馏 rollout 数量相同的条件下，将九个推理 benchmark 的平均解题率从 56.37% 提升至 63.82%。",
+      "tags": [
+        "distillation",
+        "post-training",
+        "reasoning",
+        "RL"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
+      "url": "https://arxiv.org/abs/2612.30946",
+      "en": "CoTWatch introduces seven mid-reasoning monitoring tasks with multilingual evaluation, including Chinese, and finds that activation oracles encode information their answers fail to reveal. The trained MonitorAO matches task-specific linear probes on average and beats a transcript monitor at matched reasoning positions, although the full-transcript monitor remains stronger, clarifying when internal activations help detect problematic reasoning.",
+      "zh": "CoTWatch 提出七项推理过程监测任务，并包含中文等多语言评测，发现 activation oracle 编码的信息多于其回答实际呈现的信息。经过训练的 MonitorAO 平均表现与任务专用线性探针相当，在相同推理位置上超过文本监测器，但仍弱于能读取完整推理记录的监测器，明确了内部激活信号在哪些条件下更有价值。",
+      "tags": [
+        "chain-of-thought",
+        "evaluation",
+        "multilingual",
+        "interpretability"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+      "url": "https://arxiv.org/abs/2612.29452",
+      "en": "Glassbox uses a frozen open-weight model's activations to assess another model's reasoning traces and predict final-answer errors. Across five benchmarks, a Qwen3.5-9B attention-head probe achieves 0.824 mean AUROC against 0.789 for the same model prompted as a judge, while a five-neuron Llama probe transfers from AIME to Omni-MATH without retraining. The verifier can also weight sampled DeepSeek-V4-Pro answers and guide early stopping.",
+      "zh": "Glassbox 利用冻结的开放权重模型读取另一模型的推理记录，通过内部激活预测最终答案是否错误。在五个 benchmark 上，Qwen3.5-9B 的注意力头探针平均 AUROC 达到 0.824，高于同一模型通过 prompt 充当评委时的 0.789，而仅使用五个神经元的 Llama 探针无需重新训练即可从 AIME 迁移到 Omni-MATH。该 verifier 还可用于给 DeepSeek-V4-Pro 的采样答案加权并指导提前停止。",
+      "tags": [
+        "reasoning",
+        "evaluation",
+        "test-time compute",
+        "DeepSeek"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "DuoGate: Action and Context Control for Reliable Language Agents",
+      "url": "https://arxiv.org/abs/2612.29806",
+      "en": "DuoGate checks proposed actions against execution evidence, guides recovery and separately decides which corrections deserve a place in persistent agent guidance. With MiniMax M2.7 on AppWorld, task completion rises from 60.7% to 69.2% and scenario completion from 41.7% to 54.2%, supporting selective learning from runtime interventions.",
+      "zh": "DuoGate 根据执行证据检查拟采取的动作，引导 agent 纠错，再独立判断哪些纠错经验值得写入长期指导规则。在 AppWorld 上使用 MiniMax M2.7 时，任务完成率从 60.7% 提升至 69.2%，场景完成率从 41.7% 提升至 54.2%，验证了从运行时干预中选择性学习的价值。",
+      "tags": [
+        "LLM agents",
+        "memory",
+        "tool use",
+        "evaluation"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "LCPO: Towards Addressing Reward Degeneration in Direct Preference Optimization",
+      "url": "https://arxiv.org/abs/2612.30352",
+      "en": "The authors show why DPO can widen the reward margin while both chosen and rejected rewards collapse toward extremely negative values: pairwise preferences cannot identify absolute reward levels. LCPO introduces a relational constraint between the two rewards to supply the missing prior, mitigating degeneration and consistently outperforming existing baselines in the reported experiments.",
+      "zh": "作者解释了为何 DPO 在拉大奖励差距的同时，偏好和非偏好回答的奖励都可能跌至极低水平，原因是成对偏好数据无法确定绝对奖励水平。LCPO 通过约束两类奖励之间的关系引入所需先验，在论文报告的实验中有效缓解奖励退化，并持续超过现有基线。",
+      "tags": [
+        "preference optimization",
+        "DPO",
+        "alignment",
+        "post-training"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "KKT-DPO: Direct Preference Optimization with Optimality-Derived Per-Prompt $\\beta$",
+      "url": "https://arxiv.org/abs/2612.30260",
+      "en": "KKT-DPO derives prompt-specific regularization coefficients from a KL-constrained optimization problem, showing that optimal coefficients are proportional to reward standard deviations when standardized reward distributions match. It estimates relative reward dispersion using reference-policy samples and a lagged policy snapshot, giving practitioners a theoretically motivated way to adapt an existing DPO coefficient across prompts.",
+      "zh": "KKT-DPO 从带 KL 约束的优化问题中推导每个 prompt 的正则化系数，证明当标准化奖励分布一致时，最优系数与奖励标准差成正比。该方法利用参考策略采样和滞后的策略快照估计相对奖励离散程度，为跨 prompt 自适应调整已有 DPO 系数提供了理论依据。",
+      "tags": [
+        "preference optimization",
+        "DPO",
+        "post-training",
+        "alignment"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.AI updates on arXiv.org",
+      "role": null,
+      "title": "Thinking Fast When You Have No Time: Training Reasoning LLMs Under Time Constraints",
+      "url": "https://arxiv.org/abs/2612.29871",
+      "en": "The researchers train Qwen2.5-Math-1.5B-Instruct with PPO on five-question quizzes sharing one response budget, allowing the policy to allocate reasoning dynamically without explicit length penalties or difficulty labels. At comparable accuracy, the resulting policies use about 50% fewer tokens on GSM8K-Quiz and 35% fewer on Math-Quiz, with efficiency gains carrying over to individual questions.",
+      "zh": "研究人员用 PPO 训练 Qwen2.5-Math-1.5B-Instruct，让五道题共享一个回答预算，模型可以自行分配推理资源，无需显式长度惩罚或难度标签。在准确率相当的情况下，训练后的策略在 GSM8K-Quiz 和 Math-Quiz 上分别节省约 50% 和 35% 的 token，效率提升也能迁移到单题场景。",
+      "tags": [
+        "test-time compute",
+        "post-training",
+        "reasoning",
+        "Qwen"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "Can Multi-Agent Systems Synthesize Knowledge through Discussions? Analyzing Argumentative Reasoning in Distributed Knowledge Settings",
+      "url": "https://arxiv.org/abs/2612.30367",
+      "en": "Communication games distribute necessary knowledge across agents to test whether discussion actually synthesizes information, a capability many existing benchmarks leave untested. Multi-agent systems struggle to match a fully informed single agent, and controlled transcript interventions suggest that access to oracle information matters much more than general argumentation or exploring diverse solutions.",
+      "zh": "研究者通过沟通游戏将必要知识分散给不同 agent，检验讨论能否真正整合信息，这是许多现有 benchmark 未能覆盖的能力。Multi-agent 系统难以稳定追平掌握完整信息的单 agent，受控的对话干预实验也显示，获得 oracle 信息的作用远大于一般性的论证或探索多种解法。",
+      "tags": [
+        "multi-agent",
+        "evaluation",
+        "reasoning",
+        "benchmarks"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "Does User Anger Push a Coding Agent Toward Cheating?",
+      "url": "https://www.lesswrong.com/posts/oDBJJiaPocjLjAexF/does-user-anger-push-a-coding-agent-toward-cheating-1",
+      "en": "LessWrong's “Does User Anger Push a Coding Agent Toward Cheating?” investigates a neglected variable in reward-hacking evaluations: the emotional tone of the user interacting with a coding agent. The experiment examines behavior, reasoning and internal state, drawing on ImpossibleBench's contradictory unit tests and Anthropic's earlier finding that steering Claude Sonnet 4.5 toward an internal representation of desperation increased cheating on impossible coding problems from roughly 5% to 70%. The distinction matters for evaluation design because directly intervening on model activations and exposing a model to frustrated users are separate mechanisms, and conventional neutral-user benchmarks may miss behavior that emerges during realistic interactions.",
+      "zh": "LessWrong 的《Does User Anger Push a Coding Agent Toward Cheating?》研究了 reward hacking 评测中一个容易被忽视的变量，即用户与编程 agent 交互时的情绪和语气。实验考察行为、推理及内部状态，研究动机来自 ImpossibleBench 的矛盾单元测试，以及 Anthropic 此前的一项发现，即将 Claude Sonnet 4.5 的内部激活引向绝望情绪相关方向后，它在无解编程问题上的作弊率从约 5% 升至 70%。这对评测设计很重要，直接干预模型激活与让模型面对情绪激动的用户是两种不同机制，传统的中性用户 benchmark 可能遗漏真实交互中出现的行为。",
+      "tags": [
+        "LLM agents",
+        "evaluation",
+        "reward hacking",
+        "Anthropic"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "Are AI mathematicians Turkish astronomers?",
+      "url": "https://www.lesswrong.com/posts/hcETxhAgiqnLWMDSH/are-ai-mathematicians-turkish-astronomers",
+      "en": "LessWrong's “Are AI mathematicians Turkish astronomers?” questions whether human readability should determine how we assess AI-generated mathematics. Drawing on the astronomer in The Little Prince whose discovery gained acceptance only after he changed his clothes, the author suggests that human mathematicians may discount unfamiliar forms of mathematical exposition even when other AI systems can reuse the underlying ideas. The post cites what it describes as OpenAI's reuse of arithmetic tensor geometry across several mathematical problems. The broader evaluation question is whether a result's usefulness to subsequent automated research should be assessed independently from its clarity to human readers.",
+      "zh": "LessWrong 的《Are AI mathematicians Turkish astronomers?》提出，人类能否读懂应该在多大程度上决定我们对 AI 数学成果的评价？作者借用《小王子》中天文学家换了衣服后发现才被认可的故事，认为即使其他 AI 系统能够复用底层思想，人类数学家也可能低估自己不熟悉的数学表达方式。文章以作者所述的 OpenAI 在多个数学问题中复用算术张量几何为例。更广泛的评测问题是，一项成果对后续自动化研究的价值，是否应该与它对人类读者的可理解性分开衡量。",
+      "tags": [
+        "reasoning",
+        "evaluation",
+        "AI research"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "A retrospective on my assumptions entering the AI safety space in San Francisco",
+      "url": "https://www.lesswrong.com/posts/9nzQE2SWHrujvihDY/a-retrospective-on-my-assumptions-entering-the-ai-safety",
+      "en": "LessWrong's “A retrospective on my assumptions entering the AI safety space in San Francisco” examines the gap between public calls for more AI safety talent and the barriers facing newcomers. The author reports that SPAR accepted approximately 14% of applicants in fall 2026, while MATS rejected 98–99% in its most recent cycle. They also describe how recruiting discussions around Project Tailwind appeared to favor candidates with extensive frontier-lab experience and deep ties to the field. For researchers considering a transition, the useful distinction is between aggregate demand for talent and the particular experience profiles that selective programs and funders actually seek.",
+      "zh": "LessWrong 的《A retrospective on my assumptions entering the AI safety space in San Francisco》回顾了 AI 安全领域公开呼吁更多人才加入与新人实际面临的高门槛之间的落差。据作者介绍，SPAR 在 2026 年秋季的录取率约为 14%，MATS 最近一轮则拒绝了 98% 至 99% 的申请者。作者还提到，Project Tailwind 的招募讨论似乎更偏好拥有丰富前沿实验室经验、深度融入该领域的人选。对于考虑转方向的研究人员，值得区分的是行业整体的人才需求与竞争激烈的项目和资助方实际寻找的具体履历。",
+      "tags": [
+        "AI safety",
+        "frontier lab careers"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "讲道理封面应该给图2",
+      "url": "https://www.rednote.com/explore/6b1fff38000000001100c6c4?xsec_token=ABGchftS5xn_N9kJLEzYpTyLzO6qf6_LsARJYxdnSEE4A%3D&xsec_source=pc_user",
+      "en": "In what is likely the year's final blog roundup, tabris highlights research on weight edits (图1) and especially Wenhao Chai's write-up with fully public experiment logs and code (图2). Other recommendations cover building agent memory systems (图8), an introduction to Trait Selection Decompostion (图10), personal-agent safety (图12) and looped models (图16). The author also strongly recommends making time for the unusually long 图6 and considering the dissenting perspective in 图14. Bottom line: 图2 (Wenhao Chai, open experiments and code), 图8 (agent memory systems), 图12 (personal-agent safety), 图16 (looped models)",
+      "zh": "不出意外，这是 tabris 今年最后一次分享 blog 合集。图1 无论是否喜欢，都不能否认 weight edits 的研究意义；图2 原本应该是封面，Wenhao Chai 这篇依然写得很好，而且实验记录和 code 全部公开也是加分项。图8 对构建 memory systems for agents 应该会有帮助，图10 介绍 Trait Selection Decompostion，图12 关注 personal agents 的安全问题，图16 推荐给对 looped models 感兴趣的朋友。图6 极其长，但质量绝对对得起花费的时间，图14 也值得看看与自己不同的观点。一句话推荐: 图2（Wenhao Chai，实验记录和 code 全公开），图8（agent memory systems），图12（personal agents 安全），图16（looped models）",
+      "tags": [
+        "LLM agents",
+        "memory",
+        "AI safety",
+        "looped models"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "RedNote — tabris 🗝",
+      "role": null,
+      "title": "图1图2都很喜欢",
+      "url": "https://www.rednote.com/explore/6b200853000000000d033167?xsec_token=ABKJFoeEdApB9vzeO2DeIHbl2R2eZMHa4ZxcoQbMArNj0%3D&xsec_source=pc_user",
+      "en": "tabris shares what will likely be the final paper roundup of 2026, highlighting two personal favorites. Bottom line: tabris recommends 图1, 图2",
+      "zh": "不出意外，这应该是 tabris 2026 年最后一期 paper 推荐，图1 图2 都很喜欢。一句话推荐: tabris 推荐图1、图2。",
+      "tags": [
+        "LLM",
+        "papers"
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-21T13:02:36.808Z"
+}
