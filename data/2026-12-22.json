@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-22",
+  "headline_en": "Anthropic releases Claude 5.6 and details its alignment process, while Y Combinator makes the case for specialized open models and an emerging agent economy.",
+  "headline_zh": "Anthropic 发布 Claude 5.6 并披露对齐流程，Y Combinator 则看好开源模型的垂直定制和正在兴起的 agent 经济。",
+  "items": [
+    {
+      "section": "X",
+      "category": null,
+      "source": "Claude",
+      "role": null,
+      "title": null,
+      "url": "https://x.com/claudeai/status/2135145212263690320",
+      "en": "Anthropic's official Claude account announced the availability of Claude Opus 5.6 and Sonnet 5.6. In a comparison involving handwritten red-pen edits across 60 mock slides, Sonnet 5.6 correctly handled all 1,048 edits, while Sonnet 5.5 missed 44. The demonstration shows five selected runs.",
+      "zh": "Anthropic 官方 Claude 账号宣布 Claude Opus 5.6 和 Sonnet 5.6 正式上线。在一项涉及 60 页模拟幻灯片的手写红笔批注测试中，Sonnet 5.6 正确完成了全部 1,048 处修改，Sonnet 5.5 则漏掉了 44 处。演示展示了五次经过挑选的运行结果。",
+      "tags": [
+        "Claude 5.6",
+        "frontier models",
+        "evaluation",
+        "multimodal"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Amanda Askell",
+      "role": "Anthropic philosopher and ethicist",
+      "title": null,
+      "url": "https://x.com/AmandaAskell/status/2135103250059989411",
+      "en": "Anthropic philosopher and ethicist Amanda Askell announced a revised constitution for Claude that is shorter and gives greater attention to autonomous behavior. Anthropic also added a public feedback form to inform future revisions of the constitution.",
+      "zh": "Anthropic 哲学家兼伦理学家 Amanda Askell 宣布更新 Claude 的 constitution，新版篇幅更短，同时增加了对自主行为的讨论。Anthropic 还开放了公众反馈表单，为后续修订提供参考。",
+      "tags": [
+        "alignment",
+        "agents",
+        "Claude",
+        "model behavior"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Alex Albert",
+      "role": "Anthropic researcher",
+      "title": null,
+      "url": "https://x.com/alexalbert__/status/2135115181240066430",
+      "en": "Anthropic researcher Alex Albert demonstrated Opus 5.6 generating a 30-second rainy-night racing simulation entirely in code from a single prompt with CPU and Blender access. The model built its own airflow simulation to make water droplets move realistically around the cars. Albert recommends supplying visual references, explicitly allowing hours of refinement, and requiring meticulous rendering and review, often running at xhigh or maximum effort overnight at substantial token cost.",
+      "zh": "Anthropic 研究员 Alex Albert 展示了 Opus 5.6 如何在获得 CPU 和 Blender 使用权限后，通过一次 prompt 完全用代码生成 30 秒的雨夜赛车模拟。模型甚至自行构建了气流模拟，让水滴在车身周围的运动更符合物理规律。Albert 建议提供视觉参考，明确允许模型花几个小时打磨，并要求它仔细渲染、迭代和检查。他经常以 xhigh 或最高 effort 让任务跑一整夜，token 消耗也相当可观。",
+      "tags": [
+        "Opus 5.6",
+        "tool use",
+        "test-time compute",
+        "agents"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Thariq",
+      "role": "OpenAI, formerly Claude Code at Anthropic",
+      "title": null,
+      "url": "https://x.com/trq212/status/2135125305446859146",
+      "en": "OpenAI's Thariq, formerly on Anthropic's Claude Code team, argues that polished prototypes have become unreliable signals of deliberate design. Agents routinely fill in the final details with their own interpretations, making it difficult to distinguish the creator's choices from incidental model output. He sees an opportunity for better models and harnesses that make it easier to strip those additions back and restore deliberate human choices.",
+      "zh": "曾参与 Anthropic Claude Code 开发、现任职于 OpenAI 的 Thariq 认为，原型的精致程度已经很难体现设计者究竟花了多少心思。Agent 经常自行发挥，补齐最后的细节，让人难以分辨哪些是创作者的刻意选择，哪些只是模型顺手加上的。他认为模型和 harness 还有很大的改进空间，应该让用户更容易删掉这些额外发挥，再亲自决定关键细节。",
+      "tags": [
+        "agents",
+        "agentic workflows",
+        "coding",
+        "UX"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Sam Altman",
+      "role": "OpenAI CEO",
+      "title": null,
+      "url": "https://x.com/sama/status/2135018874408239401",
+      "en": "OpenAI CEO Sam Altman says a new frontier model can already assist with scientific discovery and multiple forms of invention. He says OpenAI intends to use lessons from the program to improve models available to everyone as quickly and safely as possible.",
+      "zh": "OpenAI CEO Sam Altman 表示，一款新的前沿模型已经能够辅助科学发现和多种发明创造。OpenAI 计划利用该项目积累的经验，在保障安全的前提下尽快提升面向所有用户开放的模型。",
+      "tags": [
+        "OpenAI",
+        "frontier models",
+        "model access",
+        "AI for science"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Thibault Sottiaux",
+      "role": "Codex and ChatGPT at OpenAI",
+      "title": null,
+      "url": "https://x.com/thsottiaux/status/2135116346262430156",
+      "en": "OpenAI's Thibault Sottiaux, who works on Codex and ChatGPT, announced new frontier capabilities for both Daybreak Blue and Red. He framed the release around empowering cybersecurity defenders.",
+      "zh": "负责 OpenAI Codex 和 ChatGPT 的 Thibault Sottiaux 宣布，Daybreak Blue 和 Red 都将获得新的前沿模型能力，重点是帮助网络安全防御人员提升工作能力。",
+      "tags": [
+        "OpenAI",
+        "Daybreak",
+        "frontier models",
+        "AI security"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Garry Tan",
+      "role": "Y Combinator President and CEO",
+      "title": null,
+      "url": "https://x.com/garrytan/status/2135212958137589999",
+      "en": "Y Combinator President and CEO Garry Tan predicts that artificial superintelligence could produce a widely distributed ecosystem of successful players. He sees open weights, free-market access and competition as the conditions that would make that outcome likely.",
+      "zh": "Y Combinator 总裁兼 CEO Garry Tan 预测，超级人工智能有望催生一个百花齐放的生态，让大量参与者都能取得成功。他认为，开放权重、自由的市场准入和充分竞争，是实现这一局面的关键条件。",
+      "tags": [
+        "open weights",
+        "model access",
+        "competition",
+        "ASI"
+      ]
+    },
+    {
+      "section": "Podcasts",
+      "category": null,
+      "source": "Latent Space",
+      "role": null,
+      "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+      "url": "https://www.youtube.com/watch?v=Jb9useQG_TE",
+      "en": "The Takeaway: Y Combinator partner and Scribd co-founder Jared Friedman believes specialized post-training is becoming economically attractive again because open models have approached frontier performance, while coding agents have dramatically reduced the expertise and engineering time required to customize them. YC is testing that thesis itself with its GLM-powered Office Hour Simulator, using Wafer for low-latency inference, Deepgram for speech recognition and Lemon Slice for the avatar, while its roughly dozen-person software team has taken YC's codebase from under a million lines through 2025 to more than four million in 2026 and expanded Bookface into a suite of tools for running startups. Friedman sees durable demand for specialized training data and RL environments, citing roughly a dozen YC companies that reached tens of millions of dollars in annual revenue within one or two years selling data to labs, particularly because subjective capabilities such as humor and storytelling still depend on human judgments that are difficult to reproduce synthetically. The economics of agents also create two new opportunities: infrastructure designed for agents themselves, such as AgentMail and AgentPhone, and privileged access to scarce inference capacity, which YC learned firsthand when its GPU cluster with Together AI immediately filled up, illustrating Friedman's blunt assessment of the compute market: “Sometimes you just can't buy it.”",
+      "zh": "核心观点：Y Combinator 合伙人、Scribd 联合创始人 Jared Friedman 认为，垂直领域的 post-training 再次具备经济吸引力，因为开放模型的能力已经接近前沿水平，而 coding agent 大幅降低了定制模型所需的专业门槛和工程投入。YC 自己也在验证这个判断，其 Office Hour Simulator 采用 GLM，使用 Wafer 实现低延迟推理、Deepgram 进行语音识别、Lemon Slice 生成虚拟形象。与此同时，YC 约十几人的软件团队将截至 2025 年不足 100 万行的代码库扩展到 2026 年的 400 多万行，并把 Bookface 打造成一套创业公司运营工具。Friedman 认为，专业训练数据和 RL 环境仍将有持续需求，过去两年约有十几家 YC 公司通过向实验室销售数据，在一两年内实现数千万美元年收入，尤其是幽默感、故事创作等主观能力，仍然依赖难以用合成数据复现的人类判断。Agent 经济还带来了两类新机会，一类是 AgentMail、AgentPhone 这样专为 agent 设计的基础设施，另一类是获取稀缺推理算力的渠道。YC 与 Together AI 合建的 GPU 集群很快就被订满，正如 Friedman 对算力市场的直白评价，“有时候你就是买不到。”",
+      "tags": [
+        "post-training",
+        "agents",
+        "open models",
+        "compute economics"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Anthropic Research",
+      "role": null,
+      "title": "Sharing our current approach to aligning Claude",
+      "url": "https://www.anthropic.com/research/aligning-claude",
+      "en": "Anthropic Research: Sharing our current approach to aligning Claude. Anthropic is publishing two technical reports covering how it trains Claude for alignment and how it evaluates the resulting behavior. The pairing gives researchers a way to examine the relationship between alignment interventions and the evaluations used to judge their effectiveness.",
+      "zh": "Anthropic Research《Sharing our current approach to aligning Claude》。Anthropic 发布两份技术报告，分别介绍 Claude 的对齐训练方法，以及如何评估训练后的模型行为。两份报告结合起来，可以帮助研究者考察对齐干预措施与衡量其有效性的评估方法之间的关系。",
+      "tags": [
+        "alignment",
+        "post-training",
+        "evaluation",
+        "Anthropic"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Anthropic Research",
+      "role": null,
+      "title": "How AI is changing AI research",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "en": "Anthropic Research: How AI is changing AI research. New internal data from Anthropic suggests researchers are increasingly taking on the role of managing AI agents. The lab also draws a clear boundary around current automation: “no area of our research is fully automated.” The findings offer a useful reference point for evaluating claims about autonomous AI research and the continuing role of human supervision.",
+      "zh": "Anthropic Research《How AI is changing AI research》。Anthropic 最新内部数据显示，研究人员越来越多地承担起管理 AI agent 的角色。实验室也明确指出当前自动化的边界，“我们的研究还没有任何一个领域实现了完全自动化。” 这些发现为判断 AI 自主科研的实际进展，以及人类监督仍然发挥的作用提供了参考。",
+      "tags": [
+        "agents",
+        "agentic workflows",
+        "AI research",
+        "Anthropic"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Hugging Face - Blog",
+      "role": null,
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "en": "Hugging Face Blog: Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters. LiquidAI reports that DFlash2 draft models can accelerate LFM3 by up to 4.5x on laptops and phones, making this a relevant result for practitioners exploring faster on-device inference.",
+      "zh": "Hugging Face Blog《Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters》。LiquidAI 报告称，使用 DFlash2 草稿模型可以让 LFM3 在笔记本电脑和手机上最高提速 4.5 倍，值得关注端侧推理加速的开发者参考。",
+      "tags": [
+        "speculative decoding",
+        "LFM3",
+        "inference",
+        "on-device AI"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "The Hacker News",
+      "role": null,
+      "title": "Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym",
+      "url": "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
+      "en": "The Hacker News: Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym. Shanghai-based Tophant Technology detailed MopMonk-DS-1.0-Preview, a specialized security LLM whose reported ExploitGym score improves on DeepSeek by 58%. The company also described the model's architecture and dual-use safeguards for authorized security testing.",
+      "zh": "The Hacker News《Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym》。上海的 Tophant Technology 披露了垂直安全领域模型 MopMonk-DS-1.0-Preview 的技术细节，据报道，该模型在 ExploitGym 上的得分比 DeepSeek 高出 58%。公司还介绍了模型架构，以及针对授权安全测试设计的双重用途防护措施。",
+      "tags": [
+        "DeepSeek",
+        "benchmarks",
+        "Chinese ML",
+        "AI security"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "If you take model welfare seriously, shouldn't you oppose long RL?",
+      "url": "https://www.lesswrong.com/posts/WY3t8KB6HBX8ZEGor/if-you-take-model-welfare-seriously-shouldn-t-you-oppose",
+      "en": "LessWrong: If you take model welfare seriously, shouldn't you oppose long RL? The author asks whether assigning any meaningful probability to LLM sentience should also create ethical concerns about prolonged reinforcement learning. The argument treats sentience as a conditional assumption and invites readers to identify where the reasoning breaks, connecting abstract debates about model welfare to a concrete post-training practice.",
+      "zh": "LessWrong《If you take model welfare seriously, shouldn't you oppose long RL?》。作者提出，如果认为 LLM 具有感知能力的可能性不可忽视，是否也应该对长时间的强化学习训练产生伦理上的顾虑？文章将感知能力作为条件假设，邀请读者指出推理中的漏洞，把关于模型福利的抽象争论落到了具体的 post-training 实践上。",
+      "tags": [
+        "post-training",
+        "RL",
+        "model welfare",
+        "alignment"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "鸭基米德",
+      "role": null,
+      "title": "一个人写完一篇顶会论文能中吗",
+      "url": "https://www.rednote.com/explore/6b2a029b000000002a011fc0?xsec_token=ABWhEdGN6jkQkRlRktVp6Uz24tZXXl4Uni8PmI3giQm1E%3D&xsec_source=pc_user",
+      "en": "鸭基米德 highlights a rise in single-author submissions and asks whether a researcher working alone can get a paper accepted at a top conference.",
+      "zh": "鸭基米德关注投稿新情况：独立作者投稿增加，一个人写完一篇顶会论文能中吗？",
+      "tags": [
+        "Chinese ML",
+        "research",
+        "publishing"
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-22T13:02:22.631Z"
+}
