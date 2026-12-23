@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-23",
+  "headline_en": "NVIDIA outlines a strategy for near-frontier open models, specialized post-training and tighter control of compute, while Claude expands into 3D design and experimental physics.",
+  "headline_zh": "NVIDIA 公布围绕近前沿开源模型、专业化 post-training 和算力管控的战略，Claude 则进一步拓展到 3D 设计和实验物理。",
+  "items": [
+    {
+      "section": "X",
+      "category": null,
+      "source": "Claude",
+      "role": null,
+      "title": null,
+      "url": "https://x.com/claudeai/status/2135497814029594905",
+      "en": "Anthropic’s Claude account announced that Claude 3D Builds is now in beta for Pro, Max and Ultra subscribers (https://t.co/Wk4ItJgoO3). Examples include an interactive wall-mounted LED display case that users can pull apart to inspect its assembly (https://t.co/dyWX3tTu24) and a chess set concealed inside The Odyssey (https://t.co/PKdN5G5pul).",
+      "zh": "Anthropic 的 Claude 官方账号宣布，Claude 3D Builds 已向 Pro、Max 和 Ultra 订阅用户开放 beta 测试（https://t.co/Wk4ItJgoO3）。演示案例包括可交互拆解、查看装配结构的壁挂式 LED 展示柜（https://t.co/dyWX3tTu24），以及藏在《The Odyssey》书中的国际象棋套装（https://t.co/PKdN5G5pul）。",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "3D design"
+      ]
+    },
+    {
+      "section": "X",
+      "category": null,
+      "source": "Garry Tan",
+      "role": "Y Combinator President & CEO",
+      "title": null,
+      "url": "https://x.com/garrytan/status/2135385866281607333",
+      "en": "Y Combinator President & CEO Garry Tan says a new AI model found numerous bugs in code he had proudly written with what he considered the best available model just three months earlier. His experience suggests that revisiting AI-assisted code with newer models can be a useful review practice.",
+      "zh": "Y Combinator 总裁兼 CEO Garry Tan 表示，新模型在他三个月前与当时自认为最强的 AI 合写、且颇为满意的代码中找出了大量 bug。这段经历提示开发者，定期用新模型复查此前 AI 辅助编写的代码，可能很有价值。",
+      "tags": [
+        "AI coding",
+        "code review"
+      ]
+    },
+    {
+      "section": "Podcasts",
+      "category": null,
+      "source": "No Priors",
+      "role": null,
+      "title": "A Conversation with Jensen Huang: Rebuilding Trust Through Action",
+      "url": "https://www.youtube.com/@NoPriorsPodcast",
+      "en": "The Takeaway: NVIDIA CEO Jensen Huang is betting that a near-frontier open foundation model, combined with specialized post-training by partners, can outperform general-purpose frontier models in individual domains while giving more companies control over their own AI capabilities. Huang says NVIDIA will build the core with Nemotron 4, while partners including Perplexity, Mistral and Cognition contribute domain expertise through fine-tuning and reinforcement learning, and he describes Mistral 5 as built on Nemotron 4, capturing the strategy in one line: “Our goal is to be close, but through that post training, to be super.” Cybersecurity illustrates the economics behind that bet: Huang argues that roughly 99% of routine corporate cybersecurity work should run on free, open models equipped with the right tools and supporting software, allowing defenders to deploy large numbers of models affordably while reserving expensive frontier systems for particularly demanding work. NVIDIA is also preparing a substantial change to how it distributes compute, continuing outright sales to highly trusted partners while retaining ownership and renting equipment where downstream export compliance is uncertain, a move Huang says would enable lifetime tracking of hardware, reduce customers’ upfront capital requirements and extend NVIDIA’s recurring revenue, alongside a new board-level compliance structure and closer cooperation with the US government on end-use concerns.",
+      "zh": "核心观点：NVIDIA CEO Jensen Huang 押注接近前沿水平的开源基础模型，结合合作伙伴的专业化 post-training，有望在特定领域超越通用前沿模型，同时让更多企业掌握自己的 AI 能力。Huang 表示，NVIDIA 将以 Nemotron 4 打造基础模型，由 Perplexity、Mistral 和 Cognition 等合作伙伴通过 fine-tuning 和强化学习注入领域专长。他还透露 Mistral 5 基于 Nemotron 4 构建，并用一句话概括这套战略：“我们的目标是先接近前沿，再通过 post-training 做到超一流。”网络安全体现了这套策略背后的经济逻辑。Huang 认为，企业约 99% 的日常网络安全工作应该交给配备适当工具和配套软件的免费开放模型，让防守方能够以低成本大规模部署模型，把昂贵的前沿系统留给特别棘手的任务。NVIDIA 还计划大幅调整算力分发模式，继续向高度可信的合作伙伴直接销售设备，对下游出口合规存在疑问的场景则保留设备所有权，改为出租。Huang 表示，这能让 NVIDIA 在硬件整个生命周期内追踪设备，降低客户的前期资本投入，并延长自身获取经常性收入的周期。公司还将建立直接向董事会汇报的合规体系，并就最终用途风险与美国政府加强合作。",
+      "tags": [
+        "post-training",
+        "open-source",
+        "Nemotron 4",
+        "compute economics"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "Anthropic Research",
+      "role": null,
+      "title": "Will Claude discover dark matter? No, but it can help (a lot)",
+      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "en": "Anthropic Research: Will Claude discover dark matter? No, but it can help (a lot). UC Berkeley theoretical particle physics professor Ben Safdi describes how his team is using Claude to accelerate development of the Cal Axion LC (CAL) experiment, which aims to investigate the microscopic nature of dark matter. The work offers a concrete example of an LLM supporting the development of a scientific experiment.",
+      "zh": "Anthropic Research《Will Claude discover dark matter? No, but it can help (a lot)》：UC Berkeley 理论粒子物理学教授 Ben Safdi 介绍了团队如何利用 Claude 加速 Cal Axion LC（CAL）实验的研发，探索暗物质的微观本质。这是一个 LLM 参与科学实验研发的具体案例。",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "AI for science"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "Be Seeing You",
+      "url": "https://www.lesswrong.com/posts/oPrPW89cdAaotMyAp/be-seeing-you",
+      "en": "LessWrong’s “Be Seeing You” extends a human-versus-AI cost comparison to visual tasks relevant to office work and robotics. Earlier analysis found that once AI matched human performance on intellectual tasks, it generally did so at a small fraction of the human cost. The new analysis asks whether that pattern also holds for vision and examines parallels between biological and neural-network visual processing.",
+      "zh": "LessWrong 的《Be Seeing You》将人类与 AI 的成本对比扩展到办公和机器人应用中的视觉任务。作者此前发现，一旦 AI 在智力任务上达到人类水平，其成本通常只有人工的一小部分。这篇文章进一步探讨视觉任务是否也符合这一规律，并分析生物视觉与神经网络视觉处理之间的相似之处。",
+      "tags": [
+        "evaluation",
+        "AI economics",
+        "vision",
+        "robotics"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "The learning theory-many body correspondence: Part 6",
+      "url": "https://www.lesswrong.com/posts/6GEdozxgZySwuFYxW/the-learning-theory-many-body-correspondence-part-6",
+      "en": "LessWrong applies effective Hamiltonians from many-body physics to study which intermediate representations a Bayesian posterior favors. A toy grammatical-agreement model illustrates how observing every possible output can reveal one bit about a two-bit program while leaving each original parameter individually undetermined. The example highlights the distinction between learning a function and identifying its internal representation.",
+      "zh": "LessWrong 借用多体物理中的有效 Hamiltonian，研究贝叶斯后验偏好哪些中间表征。一个模拟语法一致性的简单模型表明，即使观察所有可能的输出，也可能只获得关于一个两比特程序的一比特信息，而两个原始参数各自的取值仍然无法确定。这个例子揭示了学会函数和识别其内部表征之间的区别。",
+      "tags": [
+        "learning theory",
+        "representations",
+        "Bayesian inference"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "Digital Minds in 2026: A Year in Review - Digital Minds Newsletter #7",
+      "url": "https://www.lesswrong.com/posts/iWxNwsQpheAg9yXPF/digital-minds-in-2026-a-year-in-review-digital-minds",
+      "en": "The Digital Minds Newsletter’s 2026 review highlights increasingly visible differences in how AI developers approach model welfare. Anthropic’s updated Claude Constitution explicitly acknowledges uncertainty about Claude’s consciousness and moral status and incorporates concern for its wellbeing into model development. The review also surveys debates over AI rights, personhood and how these considerations should influence system design.",
+      "zh": "Digital Minds Newsletter 的 2026 年度回顾指出，各家 AI 开发机构在模型福祉问题上的立场分歧日益明显。Anthropic 更新后的 Claude Constitution 明确承认 Claude 是否具有意识及道德地位仍存在不确定性，并将对其福祉的关注纳入模型开发。文章还梳理了围绕 AI 权利、人格地位，以及这些考量应如何影响系统设计的争论。",
+      "tags": [
+        "Anthropic",
+        "AI welfare",
+        "AI consciousness"
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-23T13:07:38.164Z"
+}
