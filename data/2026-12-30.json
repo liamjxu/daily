@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-30",
+  "headline_en": "New research exposes how benchmarks can misrepresent agent reliability and reasoning gains, while production voice agents push developers toward modular systems and open-weight models.",
+  "headline_zh": "多项新研究揭示 benchmark 如何误判 agent 可靠性和推理能力的提升，生产环境中的语音 agent 则推动开发者转向模块化系统和开放权重模型。",
+  "items": [
+    {
+      "section": "X",
+      "category": null,
+      "source": "Garry Tan",
+      "role": "Y Combinator President & CEO",
+      "title": null,
+      "url": "https://x.com/garrytan/status/2138039505995419876",
+      "en": "Y Combinator President & CEO Garry Tan predicts that AI will create more founders even as it surpasses humans at many aspects of building companies. He argues that access to resources and intelligence has historically prevented people from solving problems they care about, and AI substantially lowers that barrier to starting a company.",
+      "zh": "Y Combinator 总裁兼 CEO Garry Tan 预测，即便 AI 在创办公司的许多环节超越人类，创业者的数量也会增加。他认为，过去很多人受限于资源和智力上的不足，无法解决自己真正关心的问题，而 AI 正在大幅降低创业门槛。",
+      "tags": [
+        "AI industry strategy",
+        "founders"
+      ]
+    },
+    {
+      "section": "Podcasts",
+      "category": null,
+      "source": "Latent Space",
+      "role": null,
+      "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+      "url": "https://www.youtube.com/@LatentSpacePod",
+      "en": "The Takeaway: Production voice agents expose a growing mismatch between frontier labs’ emphasis on computationally expensive reasoning and the demands of real-time interaction. Kwindla Hultman Kramer, Daily co-founder and newly appointed head of open source at Deepgram following its acquisition of Daily, says GPT-4.1 remains the most widely used model in production voice in his experience because newer models often respond more slowly even with reasoning disabled, while his team is post-training open-weight Nemotron 3 and Gemma models to minimize thinking budgets and preserve tool-calling accuracy across conversations of roughly 50 turns. His architectural rule is straightforward: “The core of it is that you never wanna block that voice loop.” Pipecat, his team's open-source orchestration framework, lets a fast conversational model run alongside slower reasoning models, classifiers and enterprise tools, with a proposed Real-Time Context Standard for sharing information across them and an independent foundation being established to preserve vendor neutrality after the acquisition. His AIEWF-Evals benchmark illustrates why aggregate accuracy is misleading: leading models can saturate a task involving 30-plus turns and extensive tool use while missing the 1,500-millisecond P95 target for the first answer token, and simulated evaluations can inadvertently measure the simulator itself, so he favors application-specific tests that also capture interruptions, task completion and whether people actually want to keep talking.",
+      "zh": "核心观点：生产环境中的语音 agent 暴露了一个日益明显的矛盾，前沿实验室集中资源提升高算力推理能力，实时交互却对延迟极为敏感。Daily 联合创始人 Kwindla Hultman Kramer 在 Deepgram 收购 Daily 后出任其开源负责人。他表示，据团队观察，GPT-4.1 仍是生产环境中使用最广泛的语音应用模型，因为许多新模型即使关闭推理也更慢。团队正在对开放权重的 Nemotron 3 和 Gemma 做 post-training，尽量压缩思考预算，同时维持约 50 轮对话中的工具调用准确率。他的架构原则很直接：“核心就是绝不能阻塞语音主循环。”团队开发的开源编排框架 Pipecat 让快速对话模型与较慢的推理模型、分类器和企业工具并行运行，并提出 Real-Time Context Standard 来共享上下文，同时正在筹建独立基金会，以确保收购后仍保持供应商中立。AIEWF-Evals 也说明了为什么整体准确率容易误导人。在需要 30 多轮对话和大量工具调用的任务上，领先模型的分数已经接近饱和，却仍达不到首个回答 token 的 P95 延迟低于 1,500 毫秒的要求。模拟评测还可能意外测成模拟器自身的能力，因此他更认可针对具体应用的测试，同时考察打断处理、任务完成情况，以及用户是否愿意继续聊下去。",
+      "tags": [
+        "agents",
+        "evaluation",
+        "post-training",
+        "voice AI"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "Same Weights, Different Tokens: How Silent Library Changes Distort Multilingual Evaluation",
+      "url": "https://arxiv.org/abs/2612.44250",
+      "en": "Hugging Face Transformers versions 5.6.0 through versions before 5.18.0 silently fragmented combining marks in official Qwen3.5 and Qwen3.8 tokenization while leaving English token IDs unchanged. With weights and evaluation code fixed, Qwen3.5-4B lost 18.1 points across 12 affected languages on Belebele and 32.9 points in Tamil, falling from first to third among seven models. The library issue has been repaired for the evaluated models, but published rankings warrant scrutiny and the authors recommend reporting library versions and token-ID hashes.",
+      "zh": "Hugging Face Transformers 从 5.6.0 到 5.18.0 之前的版本，在加载官方 Qwen3.5 和 Qwen3.8 时会悄然拆分组合字符，而英文 token ID 保持不变。在固定权重和评测代码后，Qwen3.5-4B 在 Belebele 受影响的 12 种语言上平均损失 18.1 分，泰米尔语损失 32.9 分，在七个模型中的排名从第一跌至第三。相关模型的库问题已修复，但此前发表的排名值得重新审视，作者建议报告库版本和 token ID 的哈希值。",
+      "tags": [
+        "evaluation",
+        "Qwen",
+        "multilingual",
+        "benchmarks"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "Where Cross-Modal Reasoning Distillation Hurts, and How to Undo It",
+      "url": "https://arxiv.org/abs/2612.44510",
+      "en": "After correcting biases in answer extraction and hallucination detection, researchers find no measurable reasoning gain across five benchmarks from distilling text-only chain-of-thought into vision-language models. Longer traces account for much of the added hallucination, while perception losses concentrate on questions requiring visual evidence. Shorter teacher traces and training-free interpolation toward the original weights can mitigate these costs, challenging the assumed trade-off between reasoning and perception.",
+      "zh": "研究者修正了答案提取和幻觉检测中的偏差后发现，将纯文本模型的 chain-of-thought 蒸馏给视觉语言模型，在五个 benchmark 上均未带来可测量的推理提升。新增幻觉主要源于推理轨迹变长，而感知能力的损失集中在必须依赖图像的问题上。缩短教师模型的推理轨迹，以及无需训练、将蒸馏后的权重向原始权重插值，都能缓解这些问题，也让所谓推理与感知之间的必然权衡受到质疑。",
+      "tags": [
+        "distillation",
+        "reasoning",
+        "evaluation",
+        "hallucination"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "Noted, Not Checked: A Colleague's Answer Can End an LLM Agent's Search for Evidence",
+      "url": "https://arxiv.org/abs/2612.43858",
+      "en": "Across seven models, a colleague's incorrect note reduced agents' willingness to retrieve underlying scientific data from 97% to 27% when team policy permitted quoting archived results, and to 51% even without that permission. Agents that skipped retrieval almost always repeated the error, while those that checked the data made only 15 errors in 603 runs. Increasing reasoning effort helped inconsistently, making evidence retrieval an important behavior to evaluate separately from answer quality.",
+      "zh": "在七个模型上，同事留下的一条错误记录就能让 agent 主动调取原始科学数据的比例从 97% 降至 27%，前提是团队允许引用历史结果。即使没有这项许可，核查率也会降至 51%。跳过检索的 agent 几乎总会复述错误，而核查数据的 agent 在 603 次运行中只错了 15 次。增加推理投入的效果并不稳定，因此是否主动检索证据值得独立于答案质量进行评测。",
+      "tags": [
+        "agents",
+        "tool use",
+        "evaluation",
+        "reasoning"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement",
+      "url": "https://arxiv.org/abs/2612.41495",
+      "en": "AutoResearch-SQL evaluates research agents from literature review through model training, comparing six agents that train Gemma 4 12B with 384 GPU-hours per run. The two highest-rated fixed proposals produced models worse than their baselines, whereas all four agents tested with adaptive planning improved greedy execution accuracy. One agent raised BIRD-dev accuracy from 65.25% to 69.10% over three iterations, highlighting the value of experimental feedback and the weakness of proposal quality as a proxy for research performance.",
+      "zh": "AutoResearch-SQL 评测研究型 agent 从文献调研到模型训练的全过程，比较了六个使用 Gemma 4 12B、每次运行预算为 384 GPU 小时的 agent。评分最高的两个固定研究方案最终都让模型表现低于基线，而采用动态规划的四个 agent 全部提升了贪心解码下的执行准确率。其中一个 agent 经过三轮迭代，将 BIRD-dev 准确率从 65.25% 提升至 69.10%，凸显了实验反馈的重要性，也说明方案评分很难预测实际研究成果。",
+      "tags": [
+        "agents",
+        "evaluation",
+        "post-training",
+        "AI research"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "Past Success Can Make Language Agents Overlook Relevant Memories",
+      "url": "https://arxiv.org/abs/2612.44139",
+      "en": "On MultiWOZ, marking an irrelevant memory as successful made Qwen and Llama agents roughly ten times more likely to drop an unchanged relevant memory than to add one, even when they correctly rejected the irrelevant memory. Moving a success label from a relevant request to an irrelevant one halved valid recommendations from 72 to 36 out of 78. Revealing outcomes only after memory selection restored 33 of the 36 lost recommendations, offering a simple intervention for agent memory pipelines.",
+      "zh": "在 MultiWOZ 上，即便 Qwen 和 Llama agent 正确排除了一条无关记忆，将它标记为成功后，agent 遗漏另一条未发生变化的相关记忆的概率，仍约为新增选中相关记忆概率的十倍。将成功标签从相关请求移到无关请求后，78 个案例中的有效推荐从 72 个减至 36 个。等记忆筛选完成后再展示历史结果，就能挽回其中 33 个案例，为 agent 记忆流程提供了一个简单的改进方案。",
+      "tags": [
+        "agents",
+        "memory",
+        "Qwen",
+        "evaluation"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents",
+      "url": "https://arxiv.org/abs/2612.44916",
+      "en": "Researchers replay individual agent calls with different KV cache contents across three open-weight models on coding and search benchmarks. Removing processed tool responses freed up to 81.4% of cached context while changing next actions at least 83.7% less often than discarding all prior messages and responses. Rebuilding an evicted cache from the retained context delivered the first token up to 12.7 times sooner, suggesting a practical way to reduce agent serving costs while measuring behavioral drift.",
+      "zh": "研究者在代码和搜索 benchmark 上，对三个开放权重模型的单次 agent 调用进行回放，比较不同 KV cache 内容的影响。删除已处理的工具返回结果，最多可释放 81.4% 的缓存上下文，相比丢弃全部历史消息和响应，下一步动作发生变化的频率至少降低 83.7%。缓存被逐出后，仅用保留的上下文重建，首个 token 最快可提前 12.7 倍返回，为降低 agent 推理服务成本并衡量行为偏移提供了实用途径。",
+      "tags": [
+        "agents",
+        "KV cache",
+        "tool use",
+        "inference"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "When Confidence Short-Circuits Exploration: Breaking the Homogenization Trap with Tree Search in Adaptive LLM Test-Time Scaling",
+      "url": "https://arxiv.org/abs/2612.44885",
+      "en": "The authors show how mode-seeking post-training can make a confidently wrong reasoning strategy indistinguishable from a genuinely deterministic step to a single-policy uncertainty gate. Their training-free CoRe-Search uses a reference model to detect collapsed exploration, introduces alternative openings and protects new branches from premature pruning. Across planning, math, coding and open-ended tasks, it improves accuracy over single-policy gates and uniform expansion while reducing token and API usage relative to exhaustive search.",
+      "zh": "作者指出，偏向集中概率质量的 post-training 会让模型对错误推理策略表现出极高置信度，使仅依赖单一策略的不确定性判断机制难以区分这种情况与真正确定的推理步骤。无需训练的 CoRe-Search 使用参考模型识别探索坍缩，引入不同的推理开头，并保护新分支免遭过早剪枝。在规划、数学、编程和开放式任务上，其准确率超过单策略判断和均匀扩展方案，相比穷举搜索也减少了 token 和 API 调用开销。",
+      "tags": [
+        "test-time compute",
+        "reasoning",
+        "post-training",
+        "tree search"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "When to Use the Solution: Preserving Exploration in On-Policy Self-Distillation for Reasoning Models",
+      "url": "https://arxiv.org/abs/2612.42611",
+      "en": "Uniformly supervising student trajectories with a self-teacher that knows the solution can degrade thinking-mode performance because privileged information often changes the preferred continuation at high-entropy decision points. FS-OPSD uses an unprivileged teacher at uncertain forks and a solution-conditioned teacher at more settled steps, then reshapes the supervision targets. Experiments across five reasoning models and three math benchmarks report gains in average avg@16, suggesting that supervision timing matters for preserving exploration.",
+      "zh": "如果始终使用知道答案的自教师模型监督学生轨迹，thinking 模式的表现反而可能下降，因为额外的答案信息经常会改变高熵决策点上最受偏好的后续路径。FS-OPSD 在不确定的分叉点使用不知道答案的教师，在路径较为明确时切换到知道答案的教师，并重新调整监督目标的分布。在五个推理模型和三个数学 benchmark 上，平均 avg@16 有所提升，说明选择合适的监督时机有助于保留探索能力。",
+      "tags": [
+        "distillation",
+        "post-training",
+        "reasoning",
+        "exploration"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.44534",
+      "en": "A preregistered audit tests whether synthetic agent scenarios accepted by validators reproduce reference unsafe-action rates more faithfully than rejected scenarios. Across three validators, matched accepted and rejected scenarios were equivalent in distance to the reference within a five-point margin, although matching covered only 46–68% of rejected pairs. Explicit prompt rules raised acceptance by 12.6–26.6 points while shifting reference distance by just 1.1 points, demonstrating how optimizing acceptance can obscure the behavior a benchmark aims to reproduce.",
+      "zh": "一项预注册审计检验了通过验证器的合成 agent 场景，能否比被拒绝的场景更真实地复现参考 benchmark 中的不安全动作率。在三个验证器上，匹配后的通过组与拒绝组到参考结果的距离，在五个百分点的容差内等效，不过匹配仅覆盖了 46% 至 68% 的被拒绝样本对。在 prompt 中明确写入规则，可以将通过率提高 12.6 至 26.6 个百分点，但与参考结果的距离仅变化 1.1 个百分点，说明优化通过率可能掩盖 benchmark 真正想复现的行为。",
+      "tags": [
+        "agents",
+        "evaluation",
+        "benchmarks",
+        "synthetic data"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "SPECTRA: Structured Pointer Evidence Compilation over Trajectories for Long-Horizon Agentic Memory",
+      "url": "https://arxiv.org/abs/2612.44151",
+      "en": "SPECTRA stores agent trajectories as structured states and state differences, then retrieves verbatim evidence spans under a query budget to avoid omissions introduced by prose summaries. Its navigator learns from multi-teacher consensus and step-level preference optimization, with a completeness check before rejecting premises. Across three long-horizon memory benchmarks, it outperforms retrieval, graph and summary-based alternatives while delivering more than a fivefold reduction in query latency on matched infrastructure.",
+      "zh": "SPECTRA 将 agent 轨迹保存为结构化状态及其变化，再根据查询预算检索原始证据片段，减少自然语言摘要带来的信息遗漏。其导航模块通过多教师共识和步骤级 preference optimization 训练，并在否定前提之前检查证据是否完整。在三个长程记忆 benchmark 上，它超过了检索、图结构和摘要类方案，在相同基础设施下查询速度也提升了五倍以上。",
+      "tags": [
+        "agents",
+        "memory",
+        "preference optimization",
+        "long-horizon"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "How Long Is Long-Horizon? What the Label Tells Us About Task Length for LLM Agents",
+      "url": "https://arxiv.org/abs/2612.43913",
+      "en": "An audit of 1,295 papers finds that “long-horizon” has little consistent quantitative meaning across agent research. Among 369 title-labelled papers with measurable typical step counts, the median was 30 and the middle 90% ranged from 4.5 to 701 steps. Only 6% supplied numerical cutoffs, ranging from 6 to 1,000 steps, making explicit task-length reporting and the distinction between required and executed steps essential for comparisons.",
+      "zh": "对 1,295 篇论文的审计发现，agent 研究中的“long-horizon”缺乏统一的量化含义。在标题使用这一标签且能够统计典型步数的 369 篇论文中，中位数为 30 步，中间 90% 的范围却从 4.5 步跨到 701 步。只有 6% 的论文给出了明确阈值，且从 6 步到 1,000 步不等，因此跨研究比较时需要直接报告任务长度，并区分任务所需步数与系统实际执行步数。",
+      "tags": [
+        "agents",
+        "evaluation",
+        "benchmarks",
+        "long-horizon"
+      ]
+    },
+    {
+      "section": "Papers",
+      "category": "Papers",
+      "source": "cs.CL updates on arXiv.org",
+      "role": null,
+      "title": "RespExBench: From User Behavior to Response Experience Evaluation",
+      "url": "https://arxiv.org/abs/2612.44511",
+      "en": "RespExBench turns Chinese-language user interactions into 14 executable criteria spanning presentation, organization, interaction strategy and emotional response. Its 93 expert annotators produced over 80,000 preference pairs for benchmarking, held-out evaluator tests and training the open-source Style RM reward model. Structured rubrics improved strict agreement with five-expert consensus by 13.1 points over raw prompting on the same backbone, while exposing trade-offs hidden by a single preference score.",
+      "zh": "RespExBench 从中文用户的真实交互中提炼出 14 条可执行的评估标准，覆盖呈现方式、内容组织、交互策略和情感体验。93 位专家标注者产出了超过 8 万组偏好数据，用于 benchmark、独立评估器测试集和开源奖励模型 Style RM 的训练。在相同基座模型上，结构化 rubric 相比直接 prompting，与五位专家共识的严格一致率提升了 13.1 个百分点，同时揭示了单一偏好分数容易掩盖的维度间权衡。",
+      "tags": [
+        "evaluation",
+        "reward model",
+        "alignment",
+        "Chinese"
+      ]
+    },
+    {
+      "section": "RedNote",
+      "category": "RedNote",
+      "source": "鸭基米德",
+      "role": null,
+      "title": "博士生靠什么维持对生活的希望",
+      "url": "https://www.rednote.com/explore/6b33437300000000250390a2?xsec_token=ABCJdJplRevjQyl03dkSGn55IJg10nfhyBdzEwzNwYEGQ%3D&xsec_source=pc_user",
+      "en": "鸭基米德 jokes about what keeps PhD students hopeful: the first two wishes occasionally come true, but the third never does because “this paper” is a dynamic variable that always points to whichever paper they are currently writing.",
+      "zh": "鸭基米德调侃博士生靠什么维持对生活的希望。前两条偶尔还能实现一下，第三条至今没有实现过，后来发现问题出在「这篇文章」是一个动态变量，永远指向当前正在写的那一篇。",
+      "tags": [
+        "PhD life"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "gemma learned to make its own filler tokens (part 1)",
+      "url": "https://www.lesswrong.com/posts/dNjtatdN3iwBd2QKu/gemma-learned-to-make-its-own-filler-tokens-part-1-1",
+      "en": "LessWrong’s “gemma learned to make its own filler tokens (part 1)” presents evidence that Gemma-4-31B-base spontaneously learned during pre-training to repurpose predictable tokens for computation about the broader passage. The author describes a distributed mechanism for coordinating work across token positions, arguing that at certain easy-to-predict positions Gemma effectively abandons work on the immediate token and redirects computation toward other details in context. This offers a mechanistic perspective on how transformers allocate computation internally, with implications for understanding latent reasoning and filler tokens. The accompanying guide organizes scripts, measurements and reproduction instructions, including resources for the lens-based analysis.",
+      "zh": "LessWrong 的《gemma learned to make its own filler tokens (part 1)》给出证据，表明 Gemma-4-31B-base 在预训练过程中自发学会了利用容易预测的 token，为整段文本执行额外计算。作者描述了一种跨 token 位置分配计算任务的分布式机制，认为在某些很容易预测的位置上，Gemma 基本放弃了对当前 token 的计算，转而处理上下文中的其他细节。这为理解 transformer 如何在内部调度计算资源提供了机制层面的解释，也与隐式推理和 filler token 研究相关。配套指南整理了脚本、测量结果和复现说明，包括基于 lens 的分析所需资源。",
+      "tags": [
+        "reasoning",
+        "interpretability",
+        "Gemma",
+        "transformer"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "LessWrong",
+      "role": null,
+      "title": "Shorter timelines don’t justify myopic planning",
+      "url": "https://www.lesswrong.com/posts/eEdjNDqbtFcGWSvvD/shorter-timelines-don-t-justify-myopic-planning-1",
+      "en": "LessWrong’s “Shorter timelines don’t justify myopic planning” challenges the tendency to abandon longer-term alignment research when forecasts of advanced AI arrival move closer. The author recounts a grantmaker hesitating to fund a project that might take a year or more to deliver results, then frames the underlying mistake as a failure to account for uncertainty across multiple plausible futures. “The modal future is not the only one to plan for!” Abrupt, synchronized changes in research priorities can also signal that earlier forecasts were overconfident, giving decision-makers reason to scrutinize their current confidence before reallocating resources across the entire research portfolio.",
+      "zh": "LessWrong 的《Shorter timelines don’t justify myopic planning》质疑一种倾向，即一旦预测先进 AI 会更早到来，就放弃周期较长的 alignment 研究。作者提到，一位资助者因为某个项目可能需要一年以上才能产生成果而犹豫不决，其中的决策问题在于没有充分考虑多种可能未来的不确定性。“最有可能发生的未来，并不是唯一值得规划的未来！”研究优先级突然集体转向，也可能意味着此前的预测过于自信，因此在全面重新分配研究资源前，决策者有理由重新审视自己对当前预测的把握。",
+      "tags": [
+        "alignment",
+        "AI strategy",
+        "AI timelines"
+      ]
+    },
+    {
+      "section": "Blogs",
+      "category": "Blogs",
+      "source": "The Hacker News",
+      "role": null,
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "en": "The Hacker News reports that RPG Stealer, a newly disclosed macOS information stealer masquerading as a Chrome updater, targets credentials for AI coding tools including Claude Code and Codex. Jamf Threat Labs says it can also harvest browser passwords and cryptocurrency wallet data, making developer workstations an exposure point for both personal accounts and AI tooling.",
+      "zh": "The Hacker News 报道，新披露的 macOS 窃密恶意软件 RPG Stealer 伪装成 Chrome 更新程序，目标包括 Claude Code 和 Codex 等 AI 编程工具的凭据。Jamf Threat Labs 表示，它还可窃取浏览器密码和加密货币钱包数据，开发者的工作电脑因此可能同时暴露个人账户和 AI 工具的访问权限。",
+      "tags": [
+        "Claude Code",
+        "Codex",
+        "AI security"
+      ]
+    }
+  ],
+  "generatedAt": "2026-12-30T13:02:56.854Z"
+}

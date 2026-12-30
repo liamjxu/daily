@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-30",
+    "count": 18,
+    "headline_en": "New research exposes how benchmarks can misrepresent agent reliability and reasoning gains, while production voice agents push developers toward modular systems and open-weight models.",
+    "generatedAt": "2026-12-30T13:02:56.854Z"
+  },
+  {
     "date": "2026-12-28",
     "count": 4,
     "headline_en": "The economics of inference favor alternative chips and distributed compute, while Claude and Mistral expose practical challenges in model reliability and agent security.",
